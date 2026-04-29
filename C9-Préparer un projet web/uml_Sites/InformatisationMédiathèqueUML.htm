@@ -1,0 +1,483 @@
+
+<!-- saved from url=(0048)http://www.epi.asso.fr/revue/articles/a0509b.htm -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+
+<meta http-equiv="Content-Language" content="fr">
+<title>Informatisation d'une médiathèque à travers la norme UML</title>
+<meta name="Author" content="Boubker Sbihi">
+<meta name="Copyright" content="Association EPI">
+<meta name="Ref-epi" content="a0509b">
+<meta name="Classification" content="ENSEIGNEMENT, INFORMATIQUE, TICE, FORMATION">
+<meta name="subject" content="L&#39;objectif de cet article est de proposer une informatisation à travers une application décentralisée sur différents postes qui a pour but la gestion d&#39;une médiathèque exploitée par un nombre important d&#39;utilisateurs. Ce travail a été fait à travers le langage de la modélisation unifié UML. Ce choix est justifié par le fait que l&#39;UML présente la fusion de plus de 250 méthodes orientées objets et que c&#39;est la norme incontournable dans le domaine de la modélisation orientée objet.">
+<meta name="keywords" content="EPI, ENSEIGNEMENT, INFORMATIQUE, TICE, Informatisation, Analyse, Conception, Médiathèque, UML">
+<style type="text/css">
+a:link {text-decoration: none;color: #0000FF;}
+a:visited {text-decoration: none;color: #0000DD;}
+a:hover {text-decoration: underline; color: #0000FF;}
+</style>
+</head>
+
+
+
+<!--
+
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=windows-1252">
+<META NAME="Generator" CONTENT="Microsoft Word 97">
+<TITLE>L'implémentation en UML de la notion de vue et points de vue issue de la méthode VBOOM</TITLE>
+<META NAME="Template" CONTENT="C:\office97\Modèles\EPI_0Web.dot">
+</HEAD>
+
+-->
+
+
+<body text="#003090" bgcolor="#FFFFFB">
+
+
+<!--AK 10/09/2005-->
+
+<a name="HAUT"></a><a name="DEBUT"></a>
+
+<center><table border="0" width="90%">
+<tbody><tr>
+<td>
+
+
+<p align="CENTER"><font size="5"><b>Informatisation d'une médiathèque <br>
+à travers la norme UML</b></font> </p>
+<p align="CENTER"><font size="4"><b>Boubker Sbihi</b></font></p>
+<p align="JUSTIFY"><font size="4"><b>Résumé&nbsp;:</b></font> L'objectif de cet article est de proposer une informatisation à travers une application décentralisée sur différents postes qui a pour but la gestion d'une médiathèque exploitée par un nombre important d'utilisateurs. </p>
+<p align="JUSTIFY">Ce travail a été fait à travers le langage de la modélisation unifié UML. Ce choix est justifié par le fait que l'UML présente la fusion de plus de 250 méthodes orientées objets et que c'est la norme incontournable dans le domaine de la modélisation orientée objet. </p>
+<p align="JUSTIFY">La modélisation en UML de cette médiathèque a été suivie d'une mise en oeuvre d'une application qui tourne sur des machines en réseau et qui va desservir les différents utilisateurs de ce système. </p>
+<p align="JUSTIFY">Notre travail donc, consistera à modéliser le système médiathèque et à rendre l'application simple à manipuler de façon a permettre aux responsables la bonne gestion sur les niveaux&nbsp;: insertion, mise à jour, et la recherche des emprunts et des adhérents.</p>
+<p align="JUSTIFY"><font size="4"><b>Mots-clés&nbsp;:</b></font> Informatisation, Analyse, Conception, Médiathèque, UML. </p>
+<p align="JUSTIFY"><font size="5"><b>1. Le Système médiathèque</b></font> </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;La médiathèque est un endroit de base essentiel dans chaque établissement universitaire. Cet espace contient toutes sortes de médias qui aident les étudiants dans leurs travaux d'études.<a name="Appel_Note9"></a> Dans ce contexte, une bonne gestion des ressources (livres, films, dvd, cd...), nécessaire pour faciliter aux utilisateurs l'exploitation de ces éléments&nbsp;<a href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Note9">[9]</a><b>.</b></p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;L'informatisation du système médiathèque à pour objectif la recherche, le recueil, la saisie, le traitement, le stockage et la communication de l'information permettant ainsi l'automatisation de certaines fonctions telles que&nbsp;: l'indexation, la sauvegarde et la recherche multicritères de l'information. </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cette prise en charge informatisée permet un allégement considérable de la charge de travail et une plus grande souplesse par rapport au traitement manuel de l'information. Les principales tâches que réalise le système médiathèque sont présentées dans la figure suivante (Figure 1)&nbsp;:</p>
+<p align="CENTER"><img src="./InformatisationMédiathèqueUML_files/a0509b01.gif" width="600" height="389"></p>
+<p align="CENTER"><font size="2"><i><b>Figure 1</b>&nbsp;: Les principales tâches du Système Médiathèque</i></font></p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cette application doit permettre aux utilisateurs donc, d'insérer des données, de les consulter, de les modifier, de les mettre à jour, et de les rechercher dans la base de données selon des critères différents. Sur le plan technique, elle doit facilement être exploitable, évolutive et extensible. </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;En effet, le système informatique qu'on veut élaborer doit présenter un certain nombre de qualités qui garantiront l'utilisation optimale de ce dernier et permettront une facilité de gestion et d'exploitation. Les qualités visées par notre système sont présentées dans la figure suivante (Figure2)&nbsp;:</p>
+<p align="CENTER"><img src="./InformatisationMédiathèqueUML_files/a0509b02.gif" width="600" height="380"></p>
+<p align="CENTER"><font size="2"><i><b>Figure 2&nbsp;:</b> Les principales qualités du système médiathèque</i></font> </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Afin de réaliser un système de qualité, une analyse et une conception normalisée selon la norme de modélisation universellement reconnue polyvalente et performante, s'avèrent nécessaires. En effet, Cette modélisation purement orientée objet permettra de représenter des concepts abstraits, de limiter les ambiguïtés en partant d'un langage commun, au vocabulaire précis, indépendant des langages orientés objet, et enfin nous facilitera l'analyse en simplifiant la comparaison et l'évaluation de solutions.</p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Il est tout à fait possible de produire un code syntaxiquement juste en adoptant une approche objet. En effet la programmation orientée objet implique une conception abstraite d'un modèle objet et en second plan l'implémentation à l'aide d'un langage orienté objet tel que Java et C++. </p>
+<p><font size="4"><b>2. La présentation d'une médiathèque</b></font> </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Notre médiathèque contient un certain nombre de documents disponibles à la consultation ou à l'emprunt&nbsp;; les personnes désirant emprunter des ouvrages pour une durée et à un tarif donnés doivent s'inscrire en tant que client<!--A NAME="Appel_Note9"-->&nbsp;<!--A HREF="#Note9"-->[9]. </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;L'inscription des clients consiste à remplir une fiche sur laquelle sont notées les informations concernant le client telles que son nom, son prénom ainsi que son adresse. Les clients peuvent choisir de payer à chaque emprunt effectué (type «&nbsp;à tarif normal&nbsp;» ou «&nbsp;à tarif réduit&nbsp;») ou de régler une cotisation annuelle (type «&nbsp;abonné&nbsp;»). En plus du tarif, ce type conditionne les critères d'emprunt suivants&nbsp;: le nombre de documents empruntables et la durée de prêt. Dans le cas «&nbsp;tarif réduit&nbsp;», un justificatif est demandé à l'inscription, puis à chaque date anniversaire&nbsp;; les cas à prévoir sont&nbsp;: étudiant/scolaire, carte vermeil et carte «&nbsp;à caractère social&nbsp;». </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Les documents disponibles sont des CD audio, des K7 vidéo ou des livres. Chaque document est repéré par un code unique et une localisation (salle/rayon) dans la médiathèque. Certains documents ne peuvent pas être empruntés, mais uniquement consultés sur place. </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Les informations communes aux documents sont les suivantes&nbsp;: le titre, l'auteur (écrivain, groupe ou metteur en scène) et l'année d'édition. Enfin, afin de disposer de statistiques d'utilisation, on souhaite connaître le nombre d'emprunts effectués pour les différents types et genres de documents... </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Les CD ont un genre musical («&nbsp;classique&nbsp;», «&nbsp;variétés françaises&nbsp;», «&nbsp;variétés internationales&nbsp;», «&nbsp;compilation&nbsp;»...), une classification dans ce genre (par exemple, «&nbsp;opéra&nbsp;» pour le genre «&nbsp;classique&nbsp;», ou «&nbsp;rock&nbsp;» pour le genre «&nbsp;compilation&nbsp;»). </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Les K7 ont un genre («&nbsp;documentaire&nbsp;», «&nbsp;comédie&nbsp;»...), une durée d'émission et une mention légale de diffusion (restrictions d'usage)&nbsp;; cette mention devra être disponible lors de l'emprunt de la K7 pour permettre un éventuel contrôle. </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Les livres possèdent un genre («&nbsp;roman&nbsp;», «&nbsp;policier&nbsp;»...) et un nombre de pages.</p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Les genres précisés sont libres&nbsp;; ils sont donnés aux clients à titre indicatif pour aider au choix lors d'un emprunt. </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Chaque sortie de documents entraîne la constitution d'une fiche d'emprunt. Sur cette fiche sont notés, le client emprunteur, la date de début du prêt et pour chaque document emprunté, la date limite de restitution. Les durées de prêt dépendent du type de document et de la catégorie du client.</p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Le système de gestion doit prévoir toute opération d'ajout et de suppression de clients et de documents. Les informations les concernant ne sont pas construites par le système (par exemple, la localisation des documents dans les locaux), mais supposées fournies lors de l'invocation de ces opérations. D'autre part, les formats de la plupart des informations sont libres (chaînes de caractères)&nbsp;; le système devra toutefois veiller à la cohérence des informations stockées (impossibilité d'avoir deux clients ou deux documents avec le même nom, emprunter deux fois le même document, etc.). </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;L'emprunt d'un document par un client obéit à certaines règles&nbsp;: </p>
+
+<ul>
+<li><p align="JUSTIFY">Un client ne peut pas emprunter plus d'un certain nombre de documents fixé par son type (par exemple, 2 pour le type «&nbsp;à tarif réduit&nbsp;», 5 pour le type «&nbsp;à tarif normal&nbsp;» et 10 pour le type «&nbsp;abonné&nbsp;»). Dès que ce nombre maximal est atteint pour un client donné, tout nouveau prêt devra être impossible. </p></li>
+</ul>
+
+
+<ul>
+<li><p align="JUSTIFY">Tout client qui n'a pas restitué un document avant sa date limite de restitution ne pourra plus faire de nouvel emprunt tant qu'il n'aura pas régularisé sa situation, ceci même si le nombre maximal d'emprunts n'est pas atteint. Pour ce faire, à chaque demande d'emprunt, on vérifie s'il est à jour dans ses restitutions&nbsp;; si ce n'est pas le cas, l'emprunt n'est pas autorisé et le client est marqué de telle manière qu'il ne puisse plus emprunter de nouveaux documents. De plus, l'ensemble des fiches emprunt est parcouru chaque jour afin de repérer s'il existe des documents pour lesquels la date limite de restitution est dépassée&nbsp;; pour chacune de ces fiches trouvées, le client concerné est marqué comme précédemment et la médiathèque envoie une lettre de rappel. </p></li>
+<li><p align="JUSTIFY">Le tarif des emprunts dépend du document et du client. Le tarif du document est fixé par son type (par exemple, 0, 5 pour un livre, 1 pour un CD audio et 1, 5 pour une K7 vidéo). La règle pour les clients «&nbsp;à tarif normal&nbsp;» est de payer le montant fixé pour chaque document emprunté (indiqué auparavant). Le tarif appliqué aux clients «&nbsp;à tarif réduit&nbsp;» est la moitié du «&nbsp;tarif normal&nbsp;». Les «&nbsp;abonnés&nbsp;» réglant une cotisation annuelle empruntent les documents gratuitement. </p></li>
+<li><p align="JUSTIFY">La durée des emprunts dépend du document et du client. Chaque type de document est empruntable pour une durée dite nominale (par exemple, 2 semaines pour une K7 vidéo, 4 semaines pour un CD audio et 6 semaines pour un livre). Ensuite, la durée de prêt est modifiée selon le type de client (par exemple, aucun changement – la durée nominale – pour un client à tarif normal, la moitié de cette durée pour un client à tarif réduit et le double de cette durée pour un abonné).</p></li>
+</ul>
+
+<p><font size="4"><b>3. Le langage de Modélisation Unifié UML</b></font></p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Durant la première moitié des années 90, il y'avait une cinquantaine de méthodes objet. Cette variance découle de la grande vitalité du paradigme objet et d'autre part de la multitude d'interprétations qu'il offre. Chaque méthode possédait ses propres avantages et ses caractéristiques. Dans le tableau qui suit (Tableau 1), nous présentons les éléments qui se sont dégagés de l'expérience de mise en oeuvre des différentes méthodes dans un effort de leur unification. </p>
+<p align="CENTER"></p><center><table border="" cellspacing="1" cellpadding="5" width="80%">
+<tbody><tr><td width="24%" valign="TOP" height="29">
+<p align="CENTER"><b>Méthode</b></p></td>
+<td width="76%" valign="TOP" height="29">
+<p align="CENTER"><b>Caractéristique</b></p></td>
+</tr>
+<tr><td width="24%" valign="TOP">
+<p><font size="2"><b>Booch</b></font></p></td>
+<td width="76%" valign="TOP">
+<p><font size="2">Sous-systèmes</font></p></td>
+</tr>
+<tr><td width="24%" valign="TOP">
+<p><font size="2"><b>Embley</b></font></p></td>
+<td width="76%" valign="TOP">
+<p><font size="2">Classes singletons et objets composites</font></p></td>
+</tr>
+<tr><td width="24%" valign="TOP">
+<p><font size="2"><b>Fusion</b></font></p></td>
+<td width="76%" valign="TOP">
+<p><font size="2">Description des opérations, numérotation des messages</font></p></td>
+</tr>
+<tr><td width="24%" valign="TOP">
+<p><font size="2"><b>Gamma</b></font> </p></td>
+<td width="76%" valign="TOP">
+<p><font size="2">Frameworks, patterns et notes</font></p></td>
+</tr>
+<tr><td width="24%" valign="TOP">
+<p><font size="2"><b>Harel</b></font></p></td>
+<td width="76%" valign="TOP">
+<p><font size="2">Automates à états</font></p></td>
+</tr>
+<tr><td width="24%" valign="TOP">
+<p><font size="2"><b>OOSE</b></font></p></td>
+<td width="76%" valign="TOP">
+<p><font size="2">Cas d'utilisation (use cases)</font></p></td>
+</tr>
+<tr><td width="24%" valign="TOP">
+<p><font size="2"><b>Meyer</b></font></p></td>
+<td width="76%" valign="TOP">
+<p><font size="2">Pré- et post-conditions</font></p></td>
+</tr>
+<tr><td width="24%" valign="TOP">
+<p><font size="2"><b>Odell</b></font></p></td>
+<td width="76%" valign="TOP">
+<p><font size="2">Classification dynamique, éclairage sur les événements</font></p></td>
+</tr>
+<tr><td width="24%" valign="TOP">
+<p><font size="2"><b>OMT</b></font></p></td>
+<td width="76%" valign="TOP">
+<p><font size="2">Associations</font></p></td>
+</tr>
+<tr><td width="24%" valign="TOP">
+<p><font size="2"><b>Shlaer-Mellor</b></font></p></td>
+<td width="76%" valign="TOP">
+<p><font size="2">Cycle de vie des objets</font></p></td>
+</tr>
+<tr><td width="24%" valign="TOP">
+<p><font size="2"><b>Wirfs-Brock</b></font></p></td>
+<td width="76%" valign="TOP">
+<p><font size="2">Responsabilités (CRC)</font></p></td>
+</tr>
+</tbody></table>
+<font size="2"><i><b>Tableau 1</b>&nbsp;: Les principaux éléments des célèbres méthodes orientées objets</i></font> </center><p></p>
+
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cependant&nbsp;; cette diversité méthodologique avait pour conséquence de créer une confusion et de limiter le progrès des méthodes en plaçant les utilisateurs dans une panoplie de choix. </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;En 1994, Jim Rumbaugh (OMT&nbsp;: Object Modeling Technique) et GradyBooch (BOOCH) décidèrent de proposer une méthode unique en unifiant leurs travaux, ce qui donna naissance à la méthode unifiée (<i>Unified method</i>) .</p>
+<p align="JUSTIFY"><a name="Appel_Note4"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ainsi, les deux variantes des méthodes BOOCH et OMT appelées respectivement Booch'93 et OMT-2, se sont rapprochées de façon considérable à tel point que les variations subsistantes sont devenues minimes&nbsp;<a href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Note4">[4]</a>. </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Une année plus tard, ils ont été accompagné par Ivar Jacobson, le créateur des cas d'utilisation (<i>use cases) pour créer l'UML.</i>.<a name="Appel_Note10"></a><a name="Appel_Note12"></a> La méthode unifiée se transforma donc en UML (Unified Modeling Language For Object Oriented Development)&nbsp;<a href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Note10">[10]</a><a href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Note12">[12]</a>.</p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;La version 1.1 soumise à l'OMG (object management group) en septembre 1997 fut acceptée à l'unanimité et devint de ce fait un standard. Des transformations continuelles furent effectuées pour supprimer les incohérences, apporter des améliorations et ajouter de nouveaux concepts.</p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;En effet, la version 1.2 a apporté un remaniement de la forme par rapport à la version 1.1 mais aucun ajout d'ordre technique ne fut introduit.</p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;La version 1.3 a apporté de nombreux changements, que ce soit en terme de correction ou d'ajout. Ainsi, il y a eu modification des associations entre cas d'utilisation, simplification des stéréotypes, changement d'éléments des graphes d'activités et des automates d'états...</p>
+<p align="JUSTIFY"><a name="Appel_Note1"></a><a name="Appel_Note2"></a><a name="Appel_Note3"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;La version 2.0&nbsp;<a href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Note1">[1]</a><a href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Note2">[2]</a><a href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Note3">[3]</a> a apporté des améliorations tout en ajoutant le dixième diagramme appelé diagramme d'architecture et l'ajout de la notion de profils. La figure suivante (Figure 3) montre l'historique de l'UML. </p>
+<p align="CENTER"><img src="./InformatisationMédiathèqueUML_files/a0509b03.gif" border="1" width="472" height="388"></p>
+<p align="CENTER"><font size="2"><i><b>Figure 3&nbsp;:</b> L'évolution de la norme UML</i></font></p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;UML, qui est le résultat de la fusion de plusieurs méthodes orientées objet est devenu sans conteste le langage de référence en terme de modélisation objet pour le développement de tout type de systèmes d'information base de données, e-business, application web, systèmes d'information d'entreprise...</p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Avec une seule représentation subjective, UML fournit un moyen astucieux permettant de représenter diverses projections d'une même représentation grâce à ces différents diagrammes. </p>
+<p align="JUSTIFY">En effet, il couvre l'aspect statique et dynamique d'un système selon ses différents diagrammes. </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Il définit pour cela dix diagrammes qui sont subdivisés en&nbsp;des vues statiques (qui représentent «&nbsp;physiquement&nbsp;» le système à modéliser au moyen de diagrammes d'objets, de classes, de cas d'utilisation, de composants, de déploiement et enfin d'architecture) et des vues dynamiques (qui montrent le fonctionnement du système au moyen de diagrammes de séquence, de collaboration, d'états transitions et d'activités). </p>
+<p align="JUSTIFY"><a name="Appel_Note15"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;La figure suivante (Figure 4)&nbsp;<a href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Note15">[15]</a> montre les différents diagrammes de l'UML dans sa dernière version. </p>
+<p align="CENTER"><img src="./InformatisationMédiathèqueUML_files/a0509b04.gif" width="600" height="345"></p>
+<p align="CENTER"><font size="2"><i><b>Figure 4&nbsp;:</b> Les différents diagrammes d'UML</i></font></p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;L'avantage d'UML par rapport aux autres méthodes Booch, OMT, OOSE, c'est qu'il est plus expressif, plus propre et plus uniforme. Il supprime toutes les différences non nécessaires de notation et de terminologie qui obscurcissent les similarités de base de ces différentes approches. </p>
+<p align="JUSTIFY"><!--A NAME="Appel_Note12"-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;UML définit ces diagrammes&nbsp;<!--A HREF="#Note12"-->[12] pour représenter les différents points de vue de la modélisation. Ils permettent de spécifier, de construire, de documenter, de visualiser et de manipuler les systèmes informatiques, sachant bien que les diagrammes sont des "&nbsp;vues&nbsp;" qui permettent d'isoler certaines parties des modèles pour les rendre plus aisément compréhensibles. Les utilisations des diagrammes statiques de l'UML sont représentées dans le tableau suivant&nbsp;(Tableau 2)&nbsp;: </p>
+<p align="CENTER"><table border="" cellspacing="1" cellpadding="5" width="90%">
+<tbody><tr><td width="43%" valign="TOP" height="29">
+<p align="CENTER"><b>Les diagrammes</b></p></td>
+<td width="57%" valign="TOP" height="29">
+<p align="CENTER"><b>Leur représentation</b></p></td>
+</tr>
+<tr><td width="43%" valign="TOP" height="15">
+<p><font size="2"><b>Les diagrammes de Cas d'utilisation&nbsp;</b></font></p></td>
+<td width="57%" valign="TOP" height="15">
+<p><font size="2">Représentent les fonctions du système</font> </p></td>
+</tr>
+<tr><td width="43%" valign="TOP" height="19">
+<p><font size="2"><b>Les diagrammes de Classes&nbsp;</b></font></p></td>
+<td width="57%" valign="TOP" height="19">
+<p><font size="2">Représentent des classes et leurs relations</font> </p></td>
+</tr>
+<tr><td width="43%" valign="TOP" height="26">
+<p><font size="2"><b>Les diagrammes d'Objets&nbsp;</b></font></p></td>
+<td width="57%" valign="TOP" height="26">
+<p><font size="2">Représentent les objets et leurs relations</font> </p></td>
+</tr>
+<tr><td width="43%" valign="TOP" height="29">
+<p><font size="2"><b>Les diagrammes de Composants&nbsp;</b></font></p></td>
+<td width="57%" valign="TOP" height="29">
+<p><font size="2">Décrivent les composants physiques</font> </p></td>
+</tr>
+<tr><td width="43%" valign="TOP" height="29">
+<p><font size="2"><b>Les diagrammes de Déploiement&nbsp;</b></font></p></td>
+<td width="57%" valign="TOP" height="29">
+<p><font size="2">Déploient les composants sur les matériels.</font></p></td>
+</tr>
+<tr><td width="43%" valign="TOP" height="26">
+<p><font size="2"><b>Les diagrammes d'architectures</b></font> </p></td>
+<td width="57%" valign="TOP" height="26">
+<p><font size="2">Décrivent l'architecture du système a réaliser</font> </p></td>
+</tr>
+</tbody></table>
+
+<font size="2"><i><b>Tableau 2&nbsp;:</b> Les six diagrammes de la modélisation statique de l'UML</i></font> </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tandis que les utilisations des diagrammes dynamiques de l'UML sont représentées dans le tableau suivant&nbsp;(Tableau 3)&nbsp;: </p>
+
+<p align="CENTER"><table border="" cellspacing="1" cellpadding="5" width="90%">
+<tbody><tr><td width="43%" valign="TOP" height="26">
+<p align="CENTER"><b>Les diagrammes</b></p></td>
+<td width="57%" valign="TOP" height="26">
+<p align="CENTER"><b>Leur représentation</b></p></td>
+</tr>
+<tr><td width="43%" valign="TOP" height="29">
+<p><font size="2"><b>Les diagrammes de Séquences</b></font></p></td>
+<td width="57%" valign="TOP" height="29">
+<p><font size="2">Représentent les objets et de leurs interactions</font> </p></td>
+</tr>
+<tr><td width="43%" valign="TOP" height="14">
+<p><font size="2"><b>Les diagrammes de Collaborations</b></font></p></td>
+<td width="57%" valign="TOP" height="14">
+<p><font size="2">Représentent spatialement les objets et les liens</font> </p></td>
+</tr>
+<tr><td width="43%" valign="TOP" height="23">
+<p><font size="2"><b>Les diagrammes d'États-Transitions</b></font></p></td>
+<td width="57%" valign="TOP" height="23">
+<p><font size="2">Modélisent le comportement d'une classe</font> </p></td>
+</tr>
+<tr><td width="43%" valign="TOP" height="15">
+<p><font size="2"><b>Les diagrammes d'Activités</b></font> </p></td>
+<td width="57%" valign="TOP" height="15">
+<p><font size="2">Expriment le comportement d'une opération</font> </p></td>
+</tr>
+</tbody></table>
+<font size="2"><i><b>Tableau 3&nbsp;:</b> Les quatre diagrammes de la modélisation dynamique de l'UML</i></font> </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;L'OMG a été doté de la nouvelle version de son langage de modélisation d'un modèle d'architecture.<!--A NAME="Appel_Note1"--> Le méta- modèle d'architecture de UML 2.0&nbsp;<!--A HREF="#Note1"-->[1] permet de définir les spécifications des composants, ainsi que l'architecture de l'application que l'on désire développer. En effet, UML 2.0 spécifie un composant comme étant une unité modulaire, réutilisable, qui interagit avec son environnement par l'intermédiaire de points d'interactions appelés ports. Les ports sont typés par les interfaces&nbsp;: celles-ci contiennent un ensemble d'opérations et de contraintes&nbsp;; les ports peuvent être fournis ou requis.</p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Le standard UML permet aux informaticiens de concevoir des plans de systèmes afin de gérer et développer efficacement les solutions informatiques. Bon nombre d'outils atelier logiciel supportent aujourd'hui ce standard international de modélisation et de développement tel que la société Rational Software IBM Software Group, dont font partie les auteurs originaux d'UML. Il existe également les outils GDPro, ObjectTeam, Objecteering, OpenTool, Rational Rose, Rhapsody, STP, Visio, Visual Modeler... </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ces outils aideront à implémenter le diagramme de classes qui est le modèle de base pour la construction d'un logiciel du moment qu'il peut directement être traduit dans les différents langages de programmation tel que Java ou C++. Le modèle objet qui représente les briques du logiciel peut être directement déduit à partir du modèle de classes. </p>
+<p><font size="4"><b>4. L'analyse des cas d'utilisations</b></font> </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;La première étape consiste à bien comprendre le système à étudier pour mieux délimiter le système à étudier.<a name="Appel_Note5"></a><a name="Appel_Note6"></a><a name="Appel_Note7"></a> La méthode générale&nbsp;<a href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Note5">[5]</a><a href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Note6">[6]</a><a href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Note7">[7]</a> qu'on a adopté consiste à&nbsp;: </p>
+
+<ul>
+<li><p align="JUSTIFY">Retrouver les acteurs qui interagissent avec le système. </p></li>
+<li><p align="JUSTIFY">Rechercher les fonctionnalités du système par l'utilisation des «&nbsp;cas d'utilisation&nbsp;» </p></li>
+</ul>
+
+
+
+<ul>
+<li><p align="JUSTIFY">Rechercher les différentes classes métier et leurs associations. </p></li>
+</ul>
+
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;La figure suivante (Figure 5) montre la méthodologie adoptée et basée sur l'UML pour trouver les classes métier de notre système médiathèque. </p>
+<p align="CENTER"><img src="./InformatisationMédiathèqueUML_files/a0509b05.gif" width="600" height="96"></p>
+<p align="CENTER"><font size="2"><i><b>Figure 5&nbsp;:</b> La méthodologie adoptée basée sur l'UML</i></font> </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;La médiathèque est un système qui permet la consultation ou l'emprunt d'un certain nombre de documents. Les adhérents à ce système qui veulent emprunter des ouvrages pour une durée et un tarif précis doivent s'inscrire en tant que client. </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dans notre étude des cas de ce système, on doit prévoir toutes les opérations entrantes dans les fonctionnalités des bibliothécaires puisqu'ils sont les seuls pouvant entraîner des modifications aux données du système. </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;On a procédé de façon à présenter généralement les cas d'utilisations du système et leurs acteurs, cette présentation fera l'objet du tableau suivant (Tableau 4). </p>
+<p align="CENTER"></p><center><table border="" cellspacing="1" cellpadding="5" width="80%">
+<tbody><tr><td width="20%" valign="MIDDLE">
+<p align="CENTER"><b>Acteur</b></p></td>
+<td width="80%" valign="MIDDLE">
+<p align="CENTER"><b>Rôles</b></p></td>
+</tr>
+<tr><td width="20%" valign="MIDDLE" rowspan="11" height="23">
+<p align="JUSTIFY"><font size="2"><b>Bibliothécaire</b></font></p></td>
+<td width="80%" valign="TOP" height="23">
+<p align="CENTER"><font size="2"><b>Gestion des prêts</b></font></p></td>
+</tr>
+<tr><td width="80%" valign="TOP" height="134">
+<p><font size="2"><b>1. Enregistrer les prêts&nbsp;:</b><br>
+- Entrer et vérifier ID<br>
+- Vérifier le compte de l'adhérent s'il est bloqué<br>
+- Vérifier le nombre des exemplaires empruntés par cet adhérent<br>
+- Vérifier la disponibilité du support (non emprunté ou non réservé)<br>
+- Enregistrer le prêt</font></p></td>
+</tr>
+<tr><td width="80%" valign="TOP" height="103">
+<p><font size="2"><b>2. Enregistrer les restitutions</b><br>
+- Entrer et vérifier ID<br>
+- Débloquer le compte dans le cas d'un compte bloqué<br>
+- Confirmer la restitution</font></p></td>
+</tr>
+<tr><td width="80%" valign="TOP" height="104">
+
+<p><font size="2"><b>3. Envoyer un avertissement</b><br>
+- Demander la liste des adhérents ayant dépassé le délai<br>
+- Envoyer l'avertissement à l'adhérent<br>
+- Bloquer le compte de l'adhérent</font></p></td>
+</tr>
+<tr><td width="80%" valign="TOP" height="25">
+<p align="CENTER"><font size="2"><b>Gestion des Inscriptions</b></font></p></td>
+</tr>
+<tr><td width="80%" valign="TOP" height="71">
+<p><font size="2"><b>1. Inscription d'un adhérent</b><br>
+- Recevoir les informations concernant l'adhérent<br>
+- Enregistrer les informations<br>
+- Envoyer carte adhérent<i>.</i></font></p></td>
+</tr>
+
+<tr><td width="80%" valign="TOP" height="64">
+<p><font size="2"><b>2. Suppression d'un adhérent</b><br>
+- Recevoir une demande de des inscription<br>
+- Expiration du délai de l'inutilisation du système</font></p></td>
+</tr>
+<tr><td width="80%" valign="TOP" height="38">
+<p><font size="2"><b>3. filtrer les adhérents ayant dépassé le délai</b><br>
+- Retirer adhérent</font></p></td>
+</tr>
+<tr><td width="80%" valign="TOP" height="66">
+<p><font size="2"><b>4. Modifier les informations d'un adhérent</b><br>
+- Recevoir les informations<br>
+- Mise à jour du compte</font> </p></td>
+</tr>
+<tr><td width="80%" valign="TOP" height="21">
+<p align="CENTER"><font size="2"><b>Gestion des documents</b></font></p></td>
+</tr>
+<tr><td width="80%" valign="TOP" height="54">
+<p><font size="2">- Ajouter Document<br>
+- Retirer Document</font></p></td>
+</tr>
+<tr><td width="20%" valign="MIDDLE" rowspan="3" height="53">
+<p align="JUSTIFY"><font size="2"><b>Adhérent</b></font></p></td>
+<td width="80%" valign="TOP" height="53">
+<p><font size="2"><b>1. Consulter<br>
+-</b> Demander la liste des supports non encore empruntés</font></p></td>
+</tr>
+<tr><td width="80%" valign="TOP" height="94">
+<p><font size="2"><b>2. Réserver</b><br>
+- Entrer ID<br>
+- Remplir le formulaire de réservation<br>
+- Envoyer le formulaire</font></p></td>
+</tr>
+<tr><td width="80%" valign="TOP" height="89">
+<p><font size="2"><b>3. Restitution ouvrage</b><br>
+- Entrer ID<br>
+- Remplir le formulaire de restitution<br>
+- Envoyer le formulaire</font></p></td>
+</tr>
+<tr><td width="20%" valign="MIDDLE" height="27">
+<p align="JUSTIFY"><font size="2"><b>Comptable</b></font> </p></td>
+<td width="80%" valign="TOP" height="27">
+<p><font size="2"><b>1. Gérer les comptes de la bibliothèque</b></font> </p></td>
+</tr>
+</tbody></table>
+</center><p></p>
+
+<p align="CENTER"><font size="2"><i><b>Tableau 4&nbsp;:</b> Les acteurs du système médiathèque et leurs responsabilités</i></font></p>
+<table><tbody><tr><td valign="TOP">
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Les cas d'utilisation décrivent les fonctionnalités fournies par le système à un acteur du système. Ils sont utilisés par les clients, les concepteurs, les développeurs, et les testeurs. </p>
+<p align="JUSTIFY"><a name="Appel_Note8"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Un cas d'utilisation est une description générique d'une utilisation du système et joue le rôle des scénarios de merise&nbsp;<a href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Note8">[8]</a>. Les fonctionnalités d'un système sont décrites donc dans le modèle des cas d'utilisations par un ensemble de cas d'utilisation. Les cas d'utilisation supportent la notion d'Extension qui permet d'ajouter des cas d'utilisation pour gérer des cas spéciaux d'un cas d'utilisation. Le diagramme des cas d'utilisations est présenté dans la figure suivante comme suit&nbsp;(Figure 6)&nbsp;: </p>
+</td><td>
+<img src="./InformatisationMédiathèqueUML_files/a0509b06.gif" width="506" height="596"><p align="CENTER"><font size="2"><i><b>Figure 6&nbsp;:</b> Le diagramme des cas d'utilisations du système médiathèque</i></font> </p>
+</td></tr>
+</tbody></table>
+
+<p><font size="4"><b>5. Les diagrammes de séquences</b></font> </p>
+<p align="JUSTIFY"><!--A NAME="Appel_Note15"-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;L'objectif du diagramme de séquences&nbsp;<!--A HREF="#Note15"-->[15] est de montrer les interactions entre les objets du système sur une échelle de temps. Il est surtout utilisé pour étudier les interactions qui dépendent du temps (problèmes de synchronisation, d'ordonnancement...). </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;On distingue deux opérations à exécuter&nbsp;:</p>
+
+<ul>
+<li><p align="JUSTIFY">La première est l'opération emprunter.</p></li>
+<li><p align="JUSTIFY">La seconde est l'opération restituer. </p></li>
+</ul>
+
+<p align="JUSTIFY"><b>L'opération emprunter&nbsp;</b></p>
+
+<ul>
+<li><p align="JUSTIFY"> Lors d'un emprunt une création d'une instance de Fiche Emprunt est faite par le système</p></li>
+<li><p align="JUSTIFY">L'adhérent fournit son identification et le titre de l'oeuvre a emprunté. </p></li>
+<li><p align="JUSTIFY">Le bibliothécaire vérifie si l'emprunt est possible </p></li>
+<li><p align="JUSTIFY">Le bibliothécaire crée d'une fiche d'emprunt </p></li>
+<li><p align="JUSTIFY">Le bibliothécaire détermine de la durée du prêt.</p></li>
+<li><p align="JUSTIFY">Le bibliothécaire incrémente le nombre d'Emprunts effectués par l'adhérent</p></li>
+<li><p align="JUSTIFY">Le bibliothécaire décrémente le nombre d'exemplaires empruntés de l'oeuvre.</p></li>
+<li><p align="JUSTIFY">Le bibliothécaire envoie l'exemplaire à l'adhérent.</p></li>
+</ul>
+
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;La figure suivante (Figure 7) montre le diagramme de séquences de l'opération emprunt&nbsp;:</p>
+<p align="CENTER"><img src="./InformatisationMédiathèqueUML_files/a0509b07.gif" border="0" width="579" height="629"></p>
+<p align="CENTER"><font size="2"><i><b>Figure&nbsp;7&nbsp;:</b> Le diagramme de séquences de l'opération emprunt</i></font></p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;La deuxième et dernière opération que notre système médiathèque utilise est celle de la restitution des emprunts. </p>
+<p align="JUSTIFY"><u><b>L'opération restituer</b></u></p>
+
+<ul>
+<li><p align="JUSTIFY">L'adhérent restitue l'oeuvre qu'il a empruntée. </p></li>
+<li><p align="JUSTIFY">Le bibliothécaire cherche la fiche d'emprunt relative à l'oeuvre restituée.</p></li>
+<li><p align="JUSTIFY">Le bibliothécaire incrémente le nombre d'exemplaires. </p></li>
+<li><p align="JUSTIFY">Le bibliothécaire décrémente le nombre d'emprunts de l'adhérent.</p></li>
+<li><p align="JUSTIFY">Le bibliothécaire détruit la fiche d'emprunt.</p></li>
+</ul>
+
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;La figure suivante (Figure 8) montre le diagramme de séquences de l'opération emprunt&nbsp;:</p>
+<p align="CENTER"><img src="./InformatisationMédiathèqueUML_files/a0509b08.gif" width="561" height="525"></p>
+<p align="CENTER"><font size="2"><i><b>Figure&nbsp;8&nbsp;:</b> Le diagramme de séquences de l'opération restituer</i></font></p>
+<p><font size="4"><b>6. Le diagramme de Classes</b></font> </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Le diagramme de classes donne une vue statique du système logiciel puisqu'il décrit les types et leurs objets de ce dernier. Typiquement, il met en relation des classes mais aussi des interfaces, des types de données, des types énumérés. C'est donc est un réseau statique de classes et d'associations. En partant des classes et des associations trouvées précédemment, il faut construire un schéma sous forme de représentation graphique dans lequel les classes seront représentées par des rectangles et les associations par des traits pleins. Il faut ajouter à ce schéma des informations concernant les classes et leurs associations. Le diagramme de classes simplifié est donné dans la figure suivante (Figure 9) </p>
+<p align="CENTER"><img src="./InformatisationMédiathèqueUML_files/a0509b09.gif" width="702" height="447"></p>
+<p align="CENTER"><font size="2"><i><b>Figure&nbsp;9&nbsp;:</b> Le diagramme de classes du système médiathèque</i></font></p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Notre diagramme de classes comprend également deux classes interface. La première, Empruntable, donne le comportement (ensemble d'opérations) des documents vis-à-vis de l'emprunt (le tarif et la durée de prêt en fonction du type de document)&nbsp;; la seconde, Emprunteur, donne le comportement des clients vis à vis de l'emprunt d'un type de document (le nombre maximal de documents en fonction du type de client et de modificateurs du comportement dit «&nbsp;nominal&nbsp;» du document en ce qui concerne la durée et le tarif). </p>
+<p><font size="4"><b>7. Les Diagrammes d'états de transitions</b></font> </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;À partir du diagramme de classes établi dans un premier temps, il s'avère nécessaire de construire un diagramme de transitions d'états (DTE) pour certaines classes afin de montrer leurs utilisations. Ce diagramme permet de compléter la liste des opérations d'une classe (événements extérieurs et traitements internes). Les états initiaux et terminaux sont distingués. Il ne faut conserver que les états ayant une certaine stabilité dans le temps ou bien les états pendant lesquels de nombreuses et/ou importantes actions sont effectuées. Les états de type en train de, en cours de, etc. sont très intéressants&nbsp;; par exemple pour un document, l'état en retard est intéressant puisque le système évolue suite à la survenue d'un événement. Les transitions d'états font suite à des évènements internes ou externes&nbsp;; dans le premier cas, c'est une action interne à l'objet qui déclenche l'évènement. Les actions associées aux évènements sont supposées atomiques. Les diagrammes d'états transitions de la fiche d'emprunt, documents et clients sont présentés respectivement dans les figures suivantes (Figure 10, 11,12) </p>
+<p align="CENTER"><img src="./InformatisationMédiathèqueUML_files/a0509b10.gif" width="344" height="292"></p>
+<p align="CENTER"><font size="2"><i><b>Figure 10&nbsp;:</b> Le DET du fiche emprunt</i></font></p>
+<p align="CENTER"><img src="./InformatisationMédiathèqueUML_files/a0509b11.gif" width="424" height="271"></p>
+<p align="CENTER"><font size="2"><i><b>Figure&nbsp;11&nbsp;:</b> Le DET des documents</i></font></p>
+<p align="CENTER"><img src="./InformatisationMédiathèqueUML_files/a0509b12.gif" width="442" height="357"></p>
+<p align="CENTER"><font size="2"><i><b>Figure&nbsp;12&nbsp;:</b> Le DET des clients</i></font></p>
+<p><font size="4"><b>Conclusion</b></font> </p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;L'approche présentée dans cet article a pour intérêt de modéliser selon la norme UML un système médiathèque. Cette approche nous a permis à la fois d'utiliser la norme universelle et de profiter de la multitude des Ateliers de génie logiciel d'UML afin de créer une application purement orientée objets. Cette manière de faire rend possible l'utilisation de la majorité des langages orientés objets que l'on désire. Dans notre cas on a utilisé l'outil rational rose et on a généré du code avec le langage Java qui représente un certain nombre d'avantages tels que la simplicité, l'orientation objet, la portabilité et la sécurité.</p>
+<p align="JUSTIFY">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Le travail présenté dans cet article fait partie d'un projet dont l'objectif est de définir une méthodologie de développement basé sur l'UML et intégrant les composants définis dans la norme UML 2.0. Parmi les travaux qui restent à entamer, nous pouvons citer&nbsp;:</p>
+
+<ul>
+<li><p align="JUSTIFY">la définition de la notion de composant pour une médiathèque&nbsp;;</p></li>
+<li><p align="JUSTIFY">l'élaboration d'une base de patrons de conception pour réaliser et implémenter ce système&nbsp;;</p></li>
+<li><p align="JUSTIFY">l'utilisation d'autres AGL UML pour générer d'autres langages&nbsp;; </p></li>
+<li><p align="JUSTIFY">l'utilisation d'un middleware pour créer des applications client/serveur avec des langages différents. </p></li>
+</ul>
+
+<p align="RIGHT">Juillet 2005</p>
+<p align="RIGHT"><b>Boubker Sbihi</b></p>
+<p align="RIGHT">École des Sciences de l'Information <br>
+BP 6204 Agdal, Rabat, MAROC<br>
+<a href="mailto:Bsbihi@esi.ac.ma">Bsbihi@esi.ac.ma</a></p>
+<p align="JUSTIFY"><font size="4"><b>Bibliographie</b></font> </p>
+<p align="JUSTIFY"><a name="Note1" href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Appel_Note1">[1]</a>&nbsp;UML 2.0 superstructure final adopted specification. Object Management Group, document ptc/03-08-02, août 2003.</p>
+<p align="JUSTIFY"><a name="Note2" href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Appel_Note2">[2]</a>&nbsp;UML 2.0, OCL 2nd revised submission. Object Management Group, document ad/03-01-07, janvier 2003.</p>
+<p align="JUSTIFY"><a name="Note3" href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Appel_Note3">[3]</a>&nbsp;Meta-Object Facility MOF, version 1.4. Object Management Group, document formal/2002-04-03, avril 2002.</p>
+<p align="JUSTIFY"><a name="Note4" href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Appel_Note4">[4]</a>&nbsp;Unified Modeling Language 2.0, <a href="http://www.omg.org/uml" target="_blank">http://www.OMG.org/uml</a>.</p>
+<p align="JUSTIFY"><a name="Note5" href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Appel_Note5">[5]</a>&nbsp;CORBA Component Model, version 3.0. Object Management Group, document formal/2002-06-65, juin 2002.</p>
+<p align="JUSTIFY"><a name="Note6" href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Appel_Note6">[6]</a>&nbsp;U2 Partners, UML, version 2.0, <a href="http://www.u2-partners.org/" target="_blank">http://www.U2-Partners.org</a>.</p>
+<p align="JUSTIFY"><a name="Note7" href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Appel_Note7">[7]</a>&nbsp;MDA Guide, version 1.0, version 2.0, document OMG&nbsp;: <a href="http://www.omg.org/mda" target="_blank">http://www.OMG.org/mda</a>.</p>
+<p align="JUSTIFY"><a name="Note8" href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Appel_Note8">[8]</a>&nbsp;A. Hair, U_VBOOM&nbsp;: Unified Analysis and Design Process Based on the Viewpoint Concept. ICEIS (3) 2004&nbsp;: 217-224.</p>
+<p align="JUSTIFY"><a name="Note9" href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Appel_Note9">[9]</a>&nbsp;<a href="http://www.mediatheque.cg68.fr/3reso/3page_informatique/La%20proc%E9dure%20d'informatisation.pdf" target="_blank">http://www.mediatheque.cg68.fr/3reso/3page_informatique/<br>La&nbsp;procédure&nbsp;d'informatisation.pdf</a>.</p>
+<p align="JUSTIFY"><a name="Note10" href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Appel_Note10">[10]</a>&nbsp;N. Lopez, J. Migueis, E. Pichon , Intégrer UML dans vos projets par ISBN 2-212-08952-X, Editions Eyrolles, 2002.</p>
+<p align="JUSTIFY"><!--A NAME="Note11" HREF="#Appel_Note11"-->[11]&nbsp;G. Booch, J. Rumbaugh, I. Jacobson, The UML reference manual, ISBN 0-201-30998-X Addison-Wesley,, 2003.</p>
+<p align="JUSTIFY"><a name="Note12" href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Appel_Note12">[12]</a>&nbsp;G. Booch, J. Rumbaugh, I. Jacobson, The Unified Software Development Process, ISBN 0-201-57169-2, Addison-Wesley,,2002.</p>
+<p align="JUSTIFY"><!--A NAME="Note13" HREF="#Appel_Note13"-->[13]&nbsp;N. Tawbi et H. Yahyaoui, Génie Logiciel IFT-16859 Partie 2, Avril 1999.</p>
+<p align="JUSTIFY"><!--A NAME="Note14" HREF="#Appel_Note14"-->[14]&nbsp;P. Leblanc, Implementation of the UML Testing Profile and Production of Executable Test Cases , White Paper Telelogic, <a href="http://www.telelogic.com/" target="_blank">www.telelogic.com</a>, janv. 2004. </p>
+<p align="JUSTIFY"><a name="Note15" href="http://www.epi.asso.fr/revue/articles/a0509b.htm#Appel_Note15">[15]</a>&nbsp;B. Sbihi, The integration of the points of view notion in UML<i>.</i> <i>Act The IADIS Applied Computing 2004 conference</i>, Lisbon, Portugal 2004. </p>
+<p align="JUSTIFY"><!--A NAME="Note16" HREF="#Appel_Note16"-->[16]&nbsp;B. Sbihi, La modélisation par les réseaux de pétri du mécanisme de filtrage UML&nbsp;; WONTIC'05, Workshop sur les Technologies de l'Information et de la communication, Kénitra, Maroc, 24-25 juin 2005. </p>
+<p><font size="2">___________________<br>
+Association EPI<br>
+Septembre 2005</font></p>
+
+
+</td>
+</tr>
+</tbody></table>
+</center>
+
+<a name="BAS"></a><a name="FIN"></a>
+
+<p></p><center><table border="3" cellspacing="3" cellpadding="10">
+<tbody><tr><td>
+<a href="http://www.epi.asso.fr/accueil.htm"><img src="./InformatisationMédiathèqueUML_files/epired.gif" width="47" height="36" border="0" alt="Accueil" align="BOTTOM"></a>
+<!--
+</TD><TD>
+<A HREF="../docsom.htm#a0509b">Rapports et Documents</A>
+</TD><TD>
+<A HREF="../editic.htm#a0509b">Informatique et TIC</A>
+</TD><TD>
+<A HREF="../../linux0.htm#a0509b">Linux et Logiciels libres</A>
+-->
+</td><td>
+<a href="http://www.epi.asso.fr/revue/articsom.htm#a0509b">Articles</a>
+</td></tr>
+</tbody></table></center>
+
+
+
+
+
+</body></html>

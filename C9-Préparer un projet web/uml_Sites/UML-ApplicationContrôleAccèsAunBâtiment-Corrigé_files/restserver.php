@@ -1,0 +1,1 @@
+fb_sharepro_render([{"url":"http:\/\/mrproof.blogspot.com\/2010\/09\/corrige-etude-de-cas-application-de.html","normalized_url":"http:\/\/mrproof.blogspot.com\/2010\/09\/corrige-etude-de-cas-application-de.html","share_count":21,"like_count":0,"comment_count":0,"total_count":21,"click_count":0,"comments_fbid":10150330771159102,"commentsbox_count":0}]);

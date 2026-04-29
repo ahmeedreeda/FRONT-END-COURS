@@ -1,0 +1,49 @@
+
+import React, { useState } from 'react';
+//Methede nombre two2
+function List33(props){
+    const lil=props.listt
+    const [nom,setNom]=useState('')
+    const [type,setType]=useState('')
+    const [resu,setResu]=useState(lil)
+   
+ function handelChange(e){
+        (e.target.id.toUpperCase() === "n".toUpperCase())?
+        setNom(e.target.value):
+        setType(e.target.value);
+    }
+        
+    function ajouter(nn,tt){
+  
+            lil.push({type:tt,nom:nn})
+            setResu(lil)
+            
+         }
+function ajouter(){
+  
+            lil.push({type:type,nom:nom})
+            setResu(lil)
+            
+         }
+       return(
+              
+           <div>
+            <h1>//Methede nombre two 2 </h1>
+               <ul>
+              {
+               lil.map(function(mmm){
+              return <ul> 
+                 <li>{mmm.nom}</li>
+                 <li>{mmm.type}</li>
+                 </ul>
+               })
+
+              }
+               </ul>
+            Nom: <input type={"text"} id="n" value={nom} onChange={handelChange}/>
+            Type: <input type={"text"} id="t" value={type} onChange={handelChange}/>
+            <br/> <button onClick={ajouter}> ajouter</button>
+           </div>
+       )
+   }
+   export default List33

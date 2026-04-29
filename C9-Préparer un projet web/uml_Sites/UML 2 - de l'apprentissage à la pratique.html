@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:og="http://ogp.me/ns#">
+<head>
+	<meta charset="iso-8859-1" />
+	<title>UML 2 - de l'apprentissage à la pratique</title>
+	<meta name="generator" content="developpez-com" />
+	<meta name="description" content="UML 2 - de l'apprentissage à la pratique" />
+	<meta name="keywords" content="uml, modélisation, objet, diagramme, classe, état-transition, activité, interaction, composants, déploiement" />
+	<script type="text/javascript" src="http://www.developpez.com/template/scripts/jquery-1.7.2.js"></script>
+	<script async type="text/javascript" src="http://www.developpez.com/ws/pageview/"></script>
+	<link rel="shortcut icon" type="image/x-icon" href="/template/favicon.ico" />
+	<link rel="image_src" href="http://www.developpez.com/facebook-icon.png" />
+	<link rel="stylesheet" type="text/css" href="/template/gabarit.css?1444132802" />
+	<link rel="stylesheet" type="text/css" media="print" href="/template/printer.css" />
+	<link rel="stylesheet" type="text/css" media="screen" href="http://www.developpez.com/template/kit/developpez-kit-generation.css" />
+	<link rel="stylesheet" type="text/css" media="screen" href="http://www.developpez.com/template/kit/code.css" />
+	<link rel="stylesheet" type="text/css" media="screen" href="http://www.developpez.com/template/kit/lightbox.2.51.css" />
+	<script type="text/javascript" src="http://www.developpez.com/template/kit/developpez-kit-generation.js"></script>
+	<script type="text/javascript" src="http://www.developpez.com/template/kit/lightbox.2.51.js"></script>
+	<script type="text/javascript" src="/template/kit/fonctions-kit.js"></script>
+	<meta name="author" content="Laurent AUDIBERT" />
+	<!--[if lt IE 7]>
+	<script src="/template/ie7/IE7.js" type="text/javascript"></script>
+	<![endif]-->
+
+	<!--[if IE 6]>
+	<link rel="stylesheet" type="text/css" href="/template/gabarit-ie6.css" />
+	<![endif]-->
+
+	<!--[if IE 7]>
+	<link rel="stylesheet" type="text/css" href="/template/gabarit-ie7.css" />
+	<![endif]-->
+
+	<!--[if lt IE 9]>
+	<script type="text/javascript" src="/template/kit/html5_ie.js"></script>
+	<![endif]-->
+	<!--[if IE 9]><link rel="stylesheet" type="text/css" href="http://www.developpez.com/template/kit/ie9.css" /><![endif]-->
+	<!--[if IE 8]><link rel="stylesheet" type="text/css" href="http://www.developpez.com/template/kit/ie8.css" /><![endif]-->
+	<!--[if lt IE 9]><link rel="stylesheet" type="text/css" href="http://www.developpez.com/template/kit/ie.css" /><![endif]-->
+	<!--[if IE 7]><link rel="stylesheet" type="text/css" href="http://www.developpez.com/template/kit/ie7.css" /><![endif]-->
+	<!--[if lte IE 6]><link rel="stylesheet" type="text/css" href="http://www.developpez.com/template/kit/ie6.css" /><![endif]-->
+	<!--[if lt IE 9]><script type="text/javascript" src="http://www.developpez.com/template/kit/html5_ie.js"></script><![endif]-->
+
+</head>
+<body>
+<header>
+
+<div id="gabarit_recherche">
+
+<script>
+  (function() {
+    var cx = '000462451456271969647:i5w4qgpxrno';
+    var gcse = document.createElement('script');
+    gcse.type = 'text/javascript';
+    gcse.async = true;
+    gcse.src = (document.location.protocol == 'https:' ? 'https:' : 'http:') +
+        '//cse.google.com/cse.js?cx=' + cx;
+    var s = document.getElementsByTagName('script')[0];
+    s.parentNode.insertBefore(gcse, s);
+  })();
+</script>
+<gcse:search></gcse:search>
+
+</div>
+
+<div id="gabarit_superieur">
+	<nav>
+	<ul>
+		<li><a href="http://www.developpez.net/forums/" title="">Forums</a></li>
+		<li><a href="http://general.developpez.com/cours/" title="">Tutoriels</a></li>
+		<li><a href="http://magazine.developpez.com/" title="">Magazine</a></li>
+		<li><a href="http://general.developpez.com/faq/" title="">FAQs</a></li>
+		<li><a href="http://www.developpez.net/forums/blogs/" title="">Blogs</a></li>
+		<li><a href="http://chat.developpez.com/" title="">Chat</a></li>
+		<li><a href="http://www.developpez.com/newsletter/">Newsletter</a></li>
+		<li><a href="http://etudes.developpez.com/">Études</a></li>
+		<li><a href="http://emploi.developpez.com/" title="">Emploi</a></li>
+		<li><a href="http://club.developpez.com/">Club</a></li>
+		<li><a href="http://club.developpez.com/contacts/" title="">Contacts</a></li>
+	</ul>
+	</nav>
+</div>
+<div style="position: relative; clear: both; float: right; top: -2px; width: 745px; margin-top: 10px; margin-right: 5px; background-color: #E1E1E2">
+<div id="gabarit_pub0"></div><div id="lo12nn0l" style="display: inline-block; width: 728px; height: 90px"></div>
+</div>
+
+<div id="gabarit_logo">
+	<a href="http://www.developpez.com" title="Accueil Developpez.com"><img src="/template/images/logo.png" alt=""/></a>
+</div>
+
+<nav>
+
+<div id="gabarit_mobile">
+	<img src="/template/images/logo-mobile.png" alt="">
+	<div>Developpez.com - <strong>UML</strong></div>
+	<ul>
+		<li><a href="http://www.developpez.net/forums/f253/general-developpement/conception/modelisation/uml/">Forums</a></li>
+		<li><span>Autre rubrique</span></li>
+	</ul>
+</div>
+
+<div id="gabarit_menu_mobile">
+	<div>X</div>
+	<p>Choisissez <span>d'abord la catégorie</span><span>ensuite la rubrique</span> :</p>
+	<ul><li></li></ul>
+</div>
+
+<ul id="gabarit_menu">
+	<li><a href="http://www.developpez.com" data-idrub="1" data-niv="1">Accueil<span class="gabarit_tooltip">Actualités IT Pro</span></a>
+			</li>
+	<li><a href="http://alm.developpez.com" data-idrub="42" data-niv="1" class="gabarit_selection">ALM<span class="gabarit_tooltip">Cycle de vie du logiciel</span></a>
+			<ul class="gabarit_sousmenu">
+				<li><a href="http://alm.developpez.com" data-idrub="42" data-niv="2">ALM</a></li>
+				<li><a href="http://merise.developpez.com" data-idrub="43" data-niv="2">Merise</a></li>
+				<li><a href="http://uml.developpez.com" data-idrub="12" data-niv="2">UML</a></li>
+			</ul></li>
+	<li><a href="http://java.developpez.com" data-idrub="4" data-niv="1">Java<span class="gabarit_tooltip">Plateforme et langage Java</span></a>
+			<ul class="gabarit_sousmenu">
+				<li><a href="http://java.developpez.com" data-idrub="4" data-niv="2">Java</a></li>
+				<li><a href="http://javaweb.developpez.com" data-idrub="97" data-niv="2">Java Web</a></li>
+				<li><a href="http://spring.developpez.com" data-idrub="87" data-niv="2">Spring</a></li>
+				<li><a href="http://android.developpez.com" data-idrub="95" data-niv="2">Android</a></li>
+				<li><a href="http://eclipse.developpez.com" data-idrub="55" data-niv="2">Eclipse</a></li>
+				<li><a href="http://netbeans.developpez.com" data-idrub="66" data-niv="2">NetBeans</a></li>
+			</ul></li>
+	<li><a href="http://dotnet.developpez.com" data-idrub="20" data-niv="1">.NET<span class="gabarit_tooltip">Microsoft Framework .NET</span></a>
+			<ul class="gabarit_sousmenu">
+				<li><a href="http://dotnet.developpez.com" data-idrub="20" data-niv="2">Microsoft DotNET</a></li>
+				<li><a href="http://dotnet.developpez.com/visual-studio/" data-idrub="84" data-niv="2">Visual Studio</a></li>
+				<li><a href="http://dotnet.developpez.com/aspnet/" data-idrub="83" data-niv="2">ASP.NET</a></li>
+				<li><a href="http://dotnet.developpez.com/csharp/" data-idrub="81" data-niv="2">C#</a></li>
+				<li><a href="http://dotnet.developpez.com/vbnet/" data-idrub="82" data-niv="2">VB.NET</a></li>
+				<li><a href="http://windowsphone.developpez.com" data-idrub="105" data-niv="2">Windows Phone</a></li>
+				<li><a href="http://windows-azure.developpez.com" data-idrub="107" data-niv="2">Microsoft Azure</a></li>
+			</ul></li>
+	<li><a href="http://web.developpez.com" data-idrub="8" data-niv="1">Dév. Web<span class="gabarit_tooltip">Développement Web et Webmarketing</span></a>
+			<ul class="gabarit_sousmenu">
+				<li><a href="http://web.developpez.com" data-idrub="8" data-niv="2">Développement Web</a></li>
+				<li><a href="http://ajax.developpez.com" data-idrub="85" data-niv="2">AJAX</a></li>
+				<li><a href="http://apache.developpez.com" data-idrub="71" data-niv="2">Apache</a></li>
+				<li><a href="http://asp.developpez.com" data-idrub="10" data-niv="2">ASP</a></li>
+				<li><a href="http://css.developpez.com" data-idrub="51" data-niv="2">CSS</a></li>
+				<li><a href="http://dart.developpez.com" data-idrub="125" data-niv="2">Dart</a></li>
+				<li><a href="http://flash.developpez.com" data-idrub="41" data-niv="2">Flash / Flex</a></li>
+				<li><a href="http://javascript.developpez.com" data-idrub="45" data-niv="2">JavaScript</a></li>
+				<li><a href="http://php.developpez.com" data-idrub="9" data-niv="2">PHP</a></li>
+				<li><a href="http://ruby.developpez.com" data-idrub="53" data-niv="2">Ruby &amp; Rails</a></li>
+				<li><a href="http://typescript.developpez.com" data-idrub="127" data-niv="2">TypeScript</a></li>
+				<li><a href="http://web-semantique.developpez.com" data-idrub="111" data-niv="2">Web sémantique</a></li>
+				<li><a href="http://webmarketing.developpez.com" data-idrub="80" data-niv="2">Webmarketing</a></li>
+				<li><a href="http://xhtml.developpez.com" data-idrub="50" data-niv="2">(X)HTML</a></li>
+			</ul></li>
+	<li><a href="http://edi.developpez.com" data-idrub="90" data-niv="1">EDI<span class="gabarit_tooltip">Environnements de Développement Intégré</span></a>
+			<ul class="gabarit_sousmenu">
+				<li><a href="http://edi.developpez.com" data-idrub="90" data-niv="2">EDI</a></li>
+				<li><a href="http://4d.developpez.com" data-idrub="39" data-niv="2">4D</a></li>
+				<li><a href="http://delphi.developpez.com" data-idrub="2" data-niv="2">Delphi</a></li>
+				<li><a href="http://eclipse.developpez.com" data-idrub="55" data-niv="2">Eclipse</a></li>
+				<li><a href="http://labview.developpez.com" data-idrub="72" data-niv="2">LabVIEW</a></li>
+				<li><a href="http://netbeans.developpez.com" data-idrub="66" data-niv="2">NetBeans</a></li>
+				<li><a href="http://matlab.developpez.com" data-idrub="58" data-niv="2">MATLAB</a></li>
+				<li><a href="http://scilab.developpez.com" data-idrub="120" data-niv="2">Scilab</a></li>
+				<li><a href="http://dotnet.developpez.com/visual-studio/" data-idrub="84" data-niv="2">Visual Studio</a></li>
+				<li><a href="http://wind.developpez.com" data-idrub="74" data-niv="2">WinDev</a></li>
+				<li><a href="http://vb.developpez.com" data-idrub="5" data-niv="2">Visual Basic 6</a></li>
+				<li><a href="http://lazarus.developpez.com" data-idrub="96" data-niv="2">Lazarus</a></li>
+				<li><a href="http://qt-creator.developpez.com" data-idrub="109" data-niv="2">Qt Creator</a></li>
+			</ul></li>
+	<li><a href="http://programmation.developpez.com" data-idrub="119" data-niv="1">Programmation<span class="gabarit_tooltip">Programmation et langages de programmation applicatifs</span></a>
+			<ul class="gabarit_sousmenu">
+				<li><a href="http://programmation.developpez.com" data-idrub="119" data-niv="2">Programmation</a></li>
+				<li><a href="http://algo.developpez.com" data-idrub="47" data-niv="2">Débuter - Algorithmique</a></li>
+				<li><a href="http://jeux.developpez.com" data-idrub="38" data-niv="2">2D - 3D - Jeux</a></li>
+				<li><a href="http://asm.developpez.com" data-idrub="16" data-niv="2">Assembleur</a></li>
+				<li><a href="http://c.developpez.com" data-idrub="3" data-niv="2">C</a></li>
+				<li><a href="http://cpp.developpez.com" data-idrub="59" data-niv="2">C++</a></li>
+				<li><a href="http://go.developpez.com" data-idrub="124" data-niv="2">Go</a></li>
+				<li><a href="http://objective-c.developpez.com" data-idrub="117" data-niv="2">Objective C</a></li>
+				<li><a href="http://pascal.developpez.com" data-idrub="7" data-niv="2">Pascal</a></li>
+				<li><a href="http://perl.developpez.com" data-idrub="29" data-niv="2">Perl</a></li>
+				<li><a href="http://python.developpez.com" data-idrub="27" data-niv="2">Python</a></li>
+				<li><a href="http://swift.developpez.com" data-idrub="128" data-niv="2">Swift</a></li>
+				<li><a href="http://qt.developpez.com" data-idrub="65" data-niv="2">Qt</a></li>
+				<li><a href="http://xml.developpez.com" data-idrub="11" data-niv="2">XML</a></li>
+				<li><a href="http://general.developpez.com/cours/" data-idrub="21" data-niv="2">Autres</a></li>
+			</ul></li>
+	<li><a href="http://sgbd.developpez.com" data-idrub="13" data-niv="1">SGBD<span class="gabarit_tooltip">Systèmes de Gestion de Bases de Données</span></a>
+			<ul class="gabarit_sousmenu">
+				<li><a href="http://sgbd.developpez.com" data-idrub="13" data-niv="2">SGBD &amp; SQL</a></li>
+				<li><a href="http://4d.developpez.com" data-idrub="39" data-niv="2">4D</a></li>
+				<li><a href="http://access.developpez.com" data-idrub="19" data-niv="2">Access</a></li>
+				<li><a href="http://big-data.developpez.com" data-idrub="126" data-niv="2">Big Data</a></li>
+				<li><a href="http://db2.developpez.com" data-idrub="36" data-niv="2">DB2</a></li>
+				<li><a href="http://firebird.developpez.com" data-idrub="73" data-niv="2">Firebird</a></li>
+				<li><a href="http://interbase.developpez.com" data-idrub="32" data-niv="2">InterBase</a></li>
+				<li><a href="http://mysql.developpez.com" data-idrub="31" data-niv="2">MySQL</a></li>
+				<li><a href="http://nosql.developpez.com" data-idrub="114" data-niv="2">NoSQL</a></li>
+				<li><a href="http://postgresql.developpez.com" data-idrub="33" data-niv="2">PostgreSQL</a></li>
+				<li><a href="http://oracle.developpez.com" data-idrub="25" data-niv="2">Oracle</a></li>
+				<li><a href="http://sybase.developpez.com" data-idrub="37" data-niv="2">Sybase</a></li>
+				<li><a href="http://sqlserver.developpez.com" data-idrub="34" data-niv="2">SQL-Server</a></li>
+			</ul></li>
+	<li><a href="http://office.developpez.com" data-idrub="54" data-niv="1">Office<span class="gabarit_tooltip">Bureautique pour l'entreprise</span></a>
+			<ul class="gabarit_sousmenu">
+				<li><a href="http://office.developpez.com" data-idrub="54" data-niv="2">Microsoft Office</a></li>
+				<li><a href="http://access.developpez.com" data-idrub="19" data-niv="2">Access</a></li>
+				<li><a href="http://excel.developpez.com" data-idrub="75" data-niv="2">Excel</a></li>
+				<li><a href="http://word.developpez.com" data-idrub="76" data-niv="2">Word</a></li>
+				<li><a href="http://outlook.developpez.com" data-idrub="77" data-niv="2">Outlook</a></li>
+				<li><a href="http://powerpoint.developpez.com" data-idrub="78" data-niv="2">PowerPoint</a></li>
+				<li><a href="http://sharepoint.developpez.com" data-idrub="79" data-niv="2">SharePoint</a></li>
+				<li><a href="http://project.developpez.com" data-idrub="99" data-niv="2">Microsoft Project</a></li>
+				<li><a href="http://openoffice-libreoffice.developpez.com" data-idrub="116" data-niv="2">OpenOffice &amp; LibreOffice</a></li>
+			</ul></li>
+	<li><a href="http://solutions-entreprise.developpez.com" data-idrub="86" data-niv="1">Solutions d&#039;entreprise<span class="gabarit_tooltip">Autres logiciels pour l'entreprise</span></a>
+			<ul class="gabarit_sousmenu">
+				<li><a href="http://solutions-entreprise.developpez.com" data-idrub="86" data-niv="2">Solutions d&#039;entreprise</a></li>
+				<li><a href="http://big-data.developpez.com" data-idrub="126" data-niv="2">Big Data</a></li>
+				<li><a href="http://business-intelligence.developpez.com" data-idrub="61" data-niv="2">Business Intelligence</a></li>
+				<li><a href="http://solutions-entreprise.developpez.com/erp-pgi/presentation-erp-pgi/" data-idrub="91" data-niv="2">ERP / PGI</a></li>
+				<li><a href="http://crm.developpez.com" data-idrub="92" data-niv="2">CRM</a></li>
+				<li><a href="http://sas.developpez.com" data-idrub="93" data-niv="2">SAS</a></li>
+				<li><a href="http://cloud-computing.developpez.com" data-idrub="103" data-niv="2">Cloud Computing</a></li>
+				<li><a href="http://sap.developpez.com" data-idrub="106" data-niv="2">SAP</a></li>
+				<li><a href="http://www.developpez.net/forums/f1664/systemes/windows/windows-serveur/biztalk-server/" data-idrub="115" data-niv="2">Microsoft BizTalk Server</a></li>
+				<li><a href="http://talend.developpez.com" data-idrub="118" data-niv="2">Talend</a></li>
+			</ul></li>
+	<li><a href="http://applications.developpez.com" data-idrub="88" data-niv="1">Applications<span class="gabarit_tooltip">Applications logicielles</span></a>
+			<ul class="gabarit_sousmenu">
+				<li><a href="http://applications.developpez.com" data-idrub="88" data-niv="2">Applications</a></li>
+				<li><a href="http://open-source.developpez.com" data-idrub="121" data-niv="2">Libres &amp; Open Source</a></li>
+				<li><a href="http://openoffice-libreoffice.developpez.com" data-idrub="116" data-niv="2">OpenOffice &amp; LibreOffice</a></li>
+				<li><a href="http://portail-projets.developpez.com" data-idrub="98" data-niv="2">Projets</a></li>
+			</ul></li>
+	<li><a href="http://mobiles.developpez.com" data-idrub="94" data-niv="1">Mobiles<span class="gabarit_tooltip">Logiciels et matériels mobiles</span></a>
+			<ul class="gabarit_sousmenu">
+				<li><a href="http://mobiles.developpez.com" data-idrub="94" data-niv="2">Mobiles</a></li>
+				<li><a href="http://android.developpez.com" data-idrub="95" data-niv="2">Android</a></li>
+				<li><a href="http://ios.developpez.com" data-idrub="101" data-niv="2">iOS</a></li>
+				<li><a href="http://windowsphone.developpez.com" data-idrub="105" data-niv="2">Windows Phone</a></li>
+			</ul></li>
+	<li><a href="http://systeme.developpez.com" data-idrub="30" data-niv="1">Systèmes<span class="gabarit_tooltip">Logiciels et matériels systèmes</span></a>
+			<ul class="gabarit_sousmenu">
+				<li><a href="http://systeme.developpez.com" data-idrub="30" data-niv="2">Systèmes</a></li>
+				<li><a href="http://windows.developpez.com" data-idrub="17" data-niv="2">Windows</a></li>
+				<li><a href="http://linux.developpez.com" data-idrub="18" data-niv="2">Linux</a></li>
+				<li><a href="http://securite.developpez.com" data-idrub="40" data-niv="2">Sécurité</a></li>
+				<li><a href="http://hardware.developpez.com" data-idrub="64" data-niv="2">PC</a></li>
+				<li><a href="http://mac.developpez.com" data-idrub="57" data-niv="2">Mac</a></li>
+				<li><a href="http://raspberry-pi.developpez.com" data-idrub="131" data-niv="2">Raspberry Pi</a></li>
+				<li><a href="http://reseau.developpez.com" data-idrub="70" data-niv="2">Réseau</a></li>
+				<li><a href="http://green-it.developpez.com" data-idrub="104" data-niv="2">Green IT</a></li>
+				<li><a href="http://embarque.developpez.com" data-idrub="110" data-niv="2">Systèmes Embarqués</a></li>
+				<li><a href="http://virtualisation.developpez.com" data-idrub="108" data-niv="2">Virtualisation</a></li>
+			</ul></li>
+</ul>
+
+<ul id="gabarit_barre1">
+	<li><a href="http://alm.developpez.com">ALM</a></li>
+	<li><a href="http://merise.developpez.com">Merise</a></li>
+	<li class="gabarit_selection"><a href="http://uml.developpez.com">UML</a></li>
+</ul>
+
+<div id="gabarit_barre2">
+	<div class="gabarit_social"><a href="http://www.facebook.com/pages/UML/118650264817555" target="_blank"><img src="/template/images/facebook.png" alt="Facebook" title="Retrouver Developpez sur Facebook" /></a></div>
+	<div class="gabarit_social"><a href="http://twitter.com/#!/UML_DVP/" target="_blank"><img src="/template/images/twitter.png" alt="Twitter" title="Retrouver Developpez sur Twitter" /></a></div>
+	<div class="gabarit_social"><a href="http://uml.developpez.com/index/rss" target="_blank"><img src="/template/images/rss.png" alt="RSS" title="Flux RSS" /></a></div>
+	<ul>
+		<li><a href="http://uml.developpez.com">ACCUEIL UML</a></li>
+		<li><a href="http://www.developpez.net/forums/f253/general-developpement/conception/modelisation/uml/">FORUM UML</a></li>
+		<li><a href="http://uml.developpez.com/faq/">F.A.Q UML</a></li>
+		<li><a href="http://uml.developpez.com/cours/">TUTORIELS UML</a></li>
+		<li><a href="http://uml.developpez.com/livres/">LIVRES UML</a></li>
+		<li><a href="http://uml.developpez.com/telecharger/index/categorie/449/UML">OUTILS UML</a></li>
+	</ul>
+</div>
+
+</nav>
+</header>
+<section>
+
+<div class="contenuPage">		<article class="ArticleComplet" itemscope itemtype="http://schema.org/Article">
+<meta itemprop="genre" content="informatique"/>
+<meta itemprop="inLanguage" content="fr-FR"/>
+		
+<header class="EnteteTitres">
+<h1 class="titre-article" itemprop="name">UML 2</h1>
+<h2 class="soustitre-article">
+    <b>De l'apprentissage à la pratique</b>
+  </h2>
+</header><nav class="nav-sommaire ArticleHorsLigne"><header><h1 class="TitreHeader StopArrondi ToggleGecko">Table des mati&egrave;res<img class="ToggleImgPlier" title="Plier" alt="Plier" src="http://www.developpez.com/template/kit/fleche-haut-bleue.gif"/><img class="ToggleImgDeplier" title="Déplier" alt="Déplier" style="display:none;" src="http://www.developpez.com/template/kit/fleche-bas-bleue.gif"/></h1></header><ul id="nav_sommaire_ul_principal" class="nav-sommaire-ul">
+  
+	
+  
+  
+  
+  
+  
+  
+  <li><a class="summaryIndent0" href="#L7">7. Chapitre 7 Diagrammes d'interaction (Interaction diagram)</a><ul class="nav-sommaire-ul Indentation7">
+      
+      <li><a class="summaryIndent1" href="#L7-1">7-1. Présentation du formalisme</a><ul class="nav-sommaire-ul Indentation7-1">
+        
+        
+        <li><a class="summaryIndent2" href="#L7-1-1">7-1-1. Introduction</a></li>
+        <li><a class="summaryIndent2" href="#L7-1-2">7-1-2. Classeur structuré</a></li>
+        <li><a class="summaryIndent2" href="#L7-1-3">7-1-3. Collaboration</a></li>
+        <li><a class="summaryIndent2" href="#L7-1-4">7-1-4. Interactions et lignes de vie</a></li>
+        <li><a class="summaryIndent2" href="#L7-1-5">7-1-5. Représentation générale </a></li>
+      </ul></li>
+      <li><a class="summaryIndent1" href="#L7-2">7-2. Diagramme de communication (Communication diagram)</a><ul class="nav-sommaire-ul Indentation7-2">
+        
+        
+        
+        
+        <li><a class="summaryIndent2" href="#L7-2-1">7-2-1. Représentation des lignes de vie</a></li>
+        <li><a class="summaryIndent2" href="#L7-2-2">7-2-2. Représentation des connecteurs</a></li>
+        <li><a class="summaryIndent2" href="#L7-2-3">7-2-3. Représentation des messages</a></li>
+      </ul></li>
+      <li><a class="summaryIndent1" href="#L7-3">7-3. Diagramme de séquence (Sequence diagram)</a><ul class="nav-sommaire-ul Indentation7-3">
+        
+        
+        <li><a class="summaryIndent2" href="#L7-3-1">7-3-1. Représentation des lignes de vie</a></li>
+        <li><a class="summaryIndent2" href="#L7-3-2">7-3-2. Représentation des messages</a><ul class="nav-sommaire-ul Indentation7-3-2">
+          
+          
+          
+          <li><a class="summaryIndent3" href="#L7-3-2-a">7-3-2-a. Messages asynchrones</a></li>
+          <li><a class="summaryIndent3" href="#L7-3-2-b">7-3-2-b. Messages synchrones</a></li>
+          <li><a class="summaryIndent3" href="#L7-3-2-c">7-3-2-c. Messages de création et destruction d'instance</a></li>
+          <li><a class="summaryIndent3" href="#L7-3-2-d">7-3-2-d. Événements et messages</a></li>
+          <li><a class="summaryIndent3" href="#L7-3-2-e">7-3-2-e. Syntaxe des messages et des réponses</a></li>
+          <li><a class="summaryIndent3" href="#L7-3-2-f">7-3-2-f. Message perdu et trouvé</a></li>
+          <li><a class="summaryIndent3" href="#L7-3-2-g">7-3-2-g. Porte</a></li>
+          <li><a class="summaryIndent3" href="#L7-3-2-h">7-3-2-h. Exécution de méthode et objet actif</a></li>
+        </ul></li>
+        <li><a class="summaryIndent2" href="#L7-3-3">7-3-3. Fragments d'interaction combinés</a><ul class="nav-sommaire-ul Indentation7-3-3">
+          
+          <li><a class="summaryIndent3" href="#L7-3-3-a">7-3-3-a. Introduction</a></li>
+          <li><a class="summaryIndent3" href="#L7-3-3-b">7-3-3-b. Opérateur alt</a></li>
+          <li><a class="summaryIndent3" href="#L7-3-3-c">7-3-3-c. Opérateurs opt</a></li>
+          <li><a class="summaryIndent3" href="#L7-3-3-d">7-3-3-d. Opérateur loop</a></li>
+          <li><a class="summaryIndent3" href="#L7-3-3-e">7-3-3-e. Opérateur par</a></li>
+          <li><a class="summaryIndent3" href="#L7-3-3-f">7-3-3-f. Opérateur strict</a></li>
+        </ul></li>
+        <li><a class="summaryIndent2" href="#L7-3-4">7-3-4. Utilisation d'interaction</a></li>
+      </ul></li>
+    </ul></li>
+  
+</ul></nav><section class="ArticleHorsLigne"><section class="articleBody" itemprop="articleBody"><div class="cachee"><div class="barreNavigation"><hr class="hr-separation"/><a class="lientelechargement" href="?page=diagramme-activites"><img title="Page précédente" alt="précédent" src="http://www.developpez.com/template/kit/kitprecedent.gif"/></a><a class="lientelechargement" href="."><img title="Revenir au sommaire" alt="sommaire" src="http://www.developpez.com/template/kit/kitsommaire.gif"/></a><a class="lientelechargement" href="?page=diagrammes-composants-deploiement"><img alt="suivant" title="Page suivante" src="http://www.developpez.com/template/kit/kitsuivant.gif"/></a><hr class="hr-separation"/></div></div>
+  
+	
+  
+  
+  
+  
+  
+  
+  
+		<h2 class="TitreSection1" id="L7">7. Chapitre 7 Diagrammes d'interaction (Interaction diagram)<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h2><div class="BlocSection1">
+      
+      
+		<h3 class="TitreSection2" id="L7-1">7-1. Présentation du formalisme<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h3><div class="BlocSection2">
+        
+        <p>Porte de garage motorisée à enroulement. </p>
+        
+		<h4 class="TitreSection3" id="L7-1-1">7-1-1. Introduction<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <p>Un objet interagit pour implémenter un comportement. On peut décrire cette interaction de deux manières complémentaires : l'une est centrée sur des objets individuels (diagramme d'états-transitions) et l'autre sur une collection d'objets qui coopèrent (diagrammes d'interaction).</p>
+          <p>La spécification d'un diagramme d'états-transitions est précise et conduit immédiatement au code. Elle ne permet pas pour autant d'expliquer le fonctionnement global d'un système, car elle se concentre sur un seul objet à la fois. Un diagramme d'interaction permet d'offrir une vue plus holistique<a class="signetNoteBasPage" id="signetNoteBasPage13" href="#noteBasPage13">(13)</a> du comportement d'un jeu d'objets.</p>
+          <p>Le diagramme de communication (section <a class=" tooltip blue-tooltip lienArticle simple" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagrammes-interaction#L7-2">7.2<span>Diagramme de communication (Communication diagram)</span></a>) est un diagramme d'interaction mettant l'accent sur l'organisation structurelle des objets qui envoient et reçoivent des messages. Le diagramme de séquence (section <a class=" tooltip blue-tooltip lienArticle simple" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagrammes-interaction#L7-3">7.3<span>Diagramme de séquence (Sequence diagram)</span></a>) est un diagramme d'interaction mettant l'accent sur la chronologie de l'envoi des messages. Les diagrammes d'interaction permettent d'établir un lien entre les diagrammes de cas d'utilisation et les diagrammes de classes : ils montrent comment des objets (<span class="italique">i.e.</span> des instances de classes) communiquent pour réaliser une certaine fonctionnalité. Ils apportent ainsi un aspect dynamique à la modélisation du système.</p>
+          <p>Pour produire un diagramme d'interaction, il faut focaliser son attention sur un sous-ensemble d'éléments du système et étudier leur façon d'interagir pour décrire un comportement particulier. UML permet de décrire un comportement limité à un contexte précis de deux façons : dans le cadre d'un classeur structuré (cf. section <a class=" tooltip blue-tooltip lienArticle simple" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagrammes-interaction#L7-1-2">7.1.2<span>Classeur structuré</span></a>) ou dans celui d'une collaboration (cf. section <a class=" tooltip blue-tooltip lienArticle simple" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagrammes-interaction#L7-1-3">7.1.3<span>Collaboration</span></a>).</p>
+        </div>
+        
+		<h4 class="TitreSection3" id="L7-1-2">7-1-2. Classeur structuré<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <a id="fig_ex_classeur_structure">&nbsp;</a>
+          <figure class="TextAlign-center"><img src="./images/fig7_1.png" alt="Image non disponible" width="334" height="107"/><figcaption>Figure 7.1 : Exemple de classeur structuré montrant qu'un classeur Moteur est en fait constitué d'un Allumage et de quatre Bougies.</figcaption></figure>
+          <p>Les classes découvertes au moment de l'analyse (celles qui figurent dans le diagramme de classes) ne sont parfois pas assez détaillées pour pouvoir être implémentées par des développeurs. UML propose de partir des classeurs découverts au moment de l'analyse (tels que les classes, mais aussi les sous-systèmes, les cas d'utilisation…) et de les décomposer en éléments suffisamment fins pour permettre leur implémentation. Les classeurs ainsi décomposés s'appellent des classeurs structurés.</p>
+          <p>Un classeur structuré est donc la description de la structure d'implémentation interne d'une classe. Graphiquement, un classeur structuré se représente par un rectangle en trait plein comprenant deux compartiments. Le compartiment supérieur contient le nom du classeur et le compartiment inférieur montre les parties internes reliées par des connecteurs (cf. figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_classeur_structure">7.1</a>).</p>
+          <p>Un classeur structuré possède des ports (cf. section <a class=" tooltip blue-tooltip lienArticle simple" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagrammes-composants-deploiement#L8-2-3">8.2.3<span>Notion de port</span></a>), des parties et des connecteurs. Lorsque l'on crée l'instance d'un classeur structuré, on crée également une instance de ses ports, de ses parties et de ses connecteurs.</p>
+        </div>
+        
+		<h4 class="TitreSection3" id="L7-1-3">7-1-3. Collaboration<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <a id="fig_ex_collaboration">&nbsp;</a>
+          <figure class="TextAlign-center"><a data-rel="lightbox[article]" href="./images/fig7_2.png"><img class="ImgCliquable" src="./images/fig7_2.png" alt="Image non disponible" width="550" height="186"/></a><figcaption>Figure 7.2 : Diagramme de collaboration d'une transaction immobilière.</figcaption></figure>
+          <p>Une collaboration permet de décrire la mise en œuvre d'une fonctionnalité par un jeu de participants. Un rôle est la description d'un participant. Contrairement aux paquetages et aux classeurs structurés, une collaboration ne détient pas les instances liées à ses rôles. Les instances existent avant l'établissement d'une instance de la collaboration, mais la collaboration les rassemble et précise des connecteurs entre elles. Une collaboration peut donc traverser plusieurs niveaux d'un système et un même élément peut apparaître dans plusieurs collaborations.</p>
+          <p>Par exemple, pour implémenter un cas d'utilisation, il faut utiliser un ensemble de classes, et d'autres éléments, fonctionnant ensemble pour réaliser le comportement de ce cas d'utilisation. Cet ensemble d'éléments, comportant à la fois une structure statique et dynamique, est modélisé en UML par une collaboration.</p>
+          <p>Graphiquement, une collaboration se représente par une ellipse en trait pointillé comprenant deux compartiments. Le compartiment supérieur contient le nom de la collaboration et le compartiment inférieur montre les participants à la collaboration (cf. figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_collaboration">7.2</a>).</p>
+        </div>
+        
+		<h4 class="TitreSection3" id="L7-1-4">7-1-4. Interactions et lignes de vie<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <figure class="TextAlign-center"><img src="./images/fig7_3.png" alt="Image non disponible" width="445" height="61"/><figcaption>Figure 7.3 : Diagramme de classe d'un système de pilotage. </figcaption></figure>
+          <a id="fig_ex_pilotage_communication">&nbsp;</a>
+          <figure class="TextAlign-center"><img src="./images/fig7_4.png" alt="Image non disponible" width="530" height="186"/><figcaption>Figure 7.4 : Diagramme de communication d'un système de pilotage. </figcaption></figure>
+          <a id="fig_ex_pilotage_sequence">&nbsp;</a>
+          <figure class="TextAlign-center"><a data-rel="lightbox[article]" href="./images/fig7_5.png"><img class="ImgCliquable" src="./images/fig7_5.png" alt="Image non disponible" width="550" height="204"/></a><figcaption>Figure 7.5 : Diagramme de séquence d'un système de pilotage.</figcaption></figure>
+          <p>Une interaction montre le comportement d'un classeur structuré ou d'une collaboration en se focalisant sur l'échange d'informations entre les éléments du classeur ou de la collaboration. Une interaction contient un jeu de lignes de vie. Chaque ligne de vie correspond à une partie interne d'un classeur ou d'une collaboration (<span class="italique">i.e.</span> un rôle dans le cas d'une collaboration). L'interaction décrit donc l'activité interne des éléments du classeur ou de la collaboration, appelés lignes de vie, par les messages qu'ils échangent.</p>
+          <p>UML propose principalement deux diagrammes pour illustrer une interaction : le diagramme de communication et celui de séquence. Une même interaction peut être présentée aussi bien par l'un que par l'autre (cf. figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_pilotage_communication">7.4</a> et <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_pilotage_sequence">7.5</a>).</p>
+          <p class="imgtext-info">À ces deux diagrammes, UML 2.0 en ajoute un troisième : le diagramme de timing. Son usage est limité à la modélisation des systèmes qui s'exécutent sous de fortes contraintes de temps, comme les systèmes temps réel.</p>
+        </div>
+        
+		<h4 class="TitreSection3" id="L7-1-5">7-1-5. Représentation générale <a class="HautPage" href="#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <p>Un diagramme d'interaction se représente par un rectangle contenant, dans le coin supérieur gauche, un pentagone accompagné du mot-clef <span class="italique">sd</span> lorsqu'il s'agit d'un diagramme de séquence (cf. figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_pilotage_sequence">7.5</a>) et <span class="italique">com</span> lorsqu'il s'agit d'un diagramme de communication (cf. figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_pilotage_communication">7.4</a>). Le mot-clef est suivi du nom de l'interaction. Dans le pentagone, on peut aussi faire suivre le nom par la liste des lignes de vie impliquées, précédée par le mot-clef <span class="italique">lifelines :</span>. Enfin, des attributs peuvent être indiqués dans la partie supérieure du rectangle contenant le diagramme (cf. figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_message">7.11</a>). La syntaxe de ces attributs est la même que celle des attributs d'une classe. </p>
+        </div>
+      </div>
+      
+		<h3 class="TitreSection2" id="L7-2">7-2. Diagramme de communication (Communication diagram)<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h3><div class="BlocSection2">
+        
+        <a id="fig_ex_communication_application_web">&nbsp;</a>
+        <figure class="TextAlign-center"><a data-rel="lightbox[article]" href="./images/fig7_6.png"><img class="ImgCliquable" src="./images/fig7_6.png" alt="Image non disponible" width="550" height="219"/></a><figcaption>Figure 7.6 : Diagramme de communication illustrant la recherche puis l'ajout, dans son panier virtuel, d'un livre lors d'une commande sur Internet.</figcaption></figure>
+        <p>Contrairement à un diagramme de séquence, un diagramme de communication<a class="signetNoteBasPage" id="signetNoteBasPage14" href="#noteBasPage14">(14)</a> rend compte de l'organisation spatiale des participants à l'interaction, il est souvent utilisé pour illustrer un cas d'utilisation ou pour décrire une opération. Le diagramme de communication aide à valider les associations du diagramme de classe en les utilisant comme support de transmission des messages. </p>
+        
+		<h4 class="TitreSection3" id="L7-2-1">7-2-1. Représentation des lignes de vie<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <p>Les lignes de vie sont représentées par des rectangles contenant une étiquette dont la syntaxe est : </p>
+          <div class="code_et_titre"><div class="titre_des_codes" id="IdTitreCode-d0e10476">&nbsp;<div class="selectionner_code"><span class="selectionner_code LienSelectionne" id="code-d0e10476" onclick="selectionCode('contenuCoded0e10476');">S&eacute;lectionnez</span></div></div><pre class="code_uniquement" style="overflow:auto;"><code id="contenuCoded0e10476" class="contenuCode">[&lt;nom_du_rôle&gt;] : [&lt;Nom_du_type&gt;]
+</code></pre></div>
+          <p>Au moins un des deux noms doit être spécifié dans l'étiquette, les deux points (:) sont, quant à eux, obligatoires.</p>
+        </div>
+        
+		<h4 class="TitreSection3" id="L7-2-2">7-2-2. Représentation des connecteurs<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <p>Les relations entre les lignes de vie sont appelées connecteurs et se représentent par un trait plein reliant deux lignes de vie et dont les extrémités peuvent être ornées de multiplicités. </p>
+        </div>
+        
+		<h4 class="TitreSection3" id="L7-2-3">7-2-3. Représentation des messages<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <p>Dans un diagramme de communication, les messages sont généralement ordonnés selon un numéro de séquence croissant. </p>
+          <p>Un message est, habituellement, spécifié sous la forme suivante : </p>
+          <div class="code_et_titre"><div class="titre_des_codes" id="IdTitreCode-d0e10503">&nbsp;<div class="selectionner_code"><span class="selectionner_code LienSelectionne" id="code-d0e10503" onclick="selectionCode('contenuCoded0e10503');">S&eacute;lectionnez</span></div></div><pre class="code_uniquement" style="overflow:auto;"><code id="contenuCoded0e10503" class="contenuCode">[ '['&lt;cond&gt;']' [&lt;séq&gt;] [ *[||] ['['&lt;iter&gt;']'] ] :] [&lt;var&gt; :=] &lt;msg&gt;([&lt;par&gt;])
+</code></pre></div>
+          <p>
+            <span class="codeinline">&lt;cond&gt;</span>
+          </p>
+          <ul class="none">
+            <li>est une condition sous forme d'expression booléenne entre crochets.</li>
+          </ul>
+          <p>
+            <span class="codeinline">&lt;séq&gt;</span>
+          </p>
+          <ul class="none">
+            <li>est le numéro de séquence du message. On numérote les messages par envoi et sous-envoi désignés par des chiffres séparés par des points : ainsi l'envoi du message 1.4.4 est postérieur à celui du message 1.4.3, tous deux étant des conséquences (<span class="italique">i.e.</span> des sous-envois) de la réception d'un message 1.4. La simultanéité d'un envoi est désignée par une lettre : les messages 1.6<span class="italique">a</span> et 1.6<span class="italique">b</span> sont envoyés en même temps.</li>
+          </ul>
+          <p>
+            <span class="codeinline">&lt;iter&gt;</span>
+          </p>
+          <ul class="none">
+            <li>spécifie (en langage naturel, entre crochets) l'envoi séquentiel (ou en parallèle, avec <span class="codeinline">||</span>) de plusieurs messages. On peut omettre cette spécification et ne garder que le caractère <span class="codeinline">*</span> (ou <span class="codeinline">*||</span>) pour désigner un message récurrent, envoyé un certain nombre de fois.</li>
+          </ul>
+          <p>
+            <span class="codeinline">&lt;var&gt;</span>
+          </p>
+          <ul class="none">
+            <li>est la valeur de retour du message, qui sera par exemple transmise en paramètre à un autre message.</li>
+          </ul>
+          <p>
+            <span class="codeinline">&lt;msg&gt;</span>
+          </p>
+          <ul class="none">
+            <li>est le nom du message. </li>
+          </ul>
+          <p>
+            <span class="codeinline">&lt;par&gt;</span>
+          </p>
+          <ul class="none">
+            <li>désigne les paramètres (optionnels) du message. </li>
+          </ul>
+          <p>Cette syntaxe un peu complexe permet de préciser parfaitement l'ordonnancement et la synchronisation des messages entre les objets du diagramme de communication (cf. figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_communication_application_web">7.6</a>). La direction d'un message est spécifiée par une flèche pointant vers l'un ou l'autre des objets de l'interaction, reliés par ailleurs avec un trait continu (connecteur).</p>
+        </div>
+      </div>
+      
+		<h3 class="TitreSection2" id="L7-3">7-3. Diagramme de séquence (Sequence diagram)<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h3><div class="BlocSection2">
+        
+        <p>Les principales informations contenues dans un  sont les messages échangés entre les lignes de vie, présentés dans un ordre chronologique. Ainsi, contrairement au diagramme de communication, le temps y est représenté explicitement par une dimension (la dimension verticale) et s'écoule de haut en bas (cf. figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_pilotage_sequence">7.5</a>). </p>
+        
+		<h4 class="TitreSection3" id="L7-3-1">7-3-1. Représentation des lignes de vie<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <p>Une ligne de vie se représente par un rectangle, auquel est accroché une ligne verticale pointillée, contenant une étiquette dont la syntaxe est : </p>
+          <div class="code_et_titre"><div class="titre_des_codes" id="IdTitreCode-d0e10623">&nbsp;<div class="selectionner_code"><span class="selectionner_code LienSelectionne" id="code-d0e10623" onclick="selectionCode('contenuCoded0e10623');">S&eacute;lectionnez</span></div></div><pre class="code_uniquement" style="overflow:auto;"><code id="contenuCoded0e10623" class="contenuCode">[&lt;nom_du_rôle&gt;] : [&lt;Nom_du_type&gt;]
+</code></pre></div>
+          <p>Au moins un des deux noms doit être spécifié dans l'étiquette, les deux points (:) sont, quant à eux, obligatoires.</p>
+        </div>
+        
+		<h4 class="TitreSection3" id="L7-3-2">7-3-2. Représentation des messages<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <p>Un message définit une communication particulière entre des lignes de vie. Plusieurs types de messages existent, les plus communs sont : </p>
+          <ul class="ListeDVP">
+            <li>l'envoi d'un signal ; </li>
+            <li>l'invocation d'une opération ; </li>
+            <li>la création ou la destruction d'une instance. </li>
+          </ul>
+          
+		<h5 class="TitreSection4" id="L7-3-2-a">7-3-2-a. Messages asynchrones<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <a id="fig_ex_message_asynchrone">&nbsp;</a>
+            <figure class="TextAlign-center"><img src="./images/fig7_7.png" alt="Image non disponible" width="223" height="70"/><figcaption>Figure 7.7 : Représentation d'un message asynchrone.</figcaption></figure>
+            <p>Une interruption ou un événement sont de bons exemples de signaux. Ils n'attendent pas de réponse et ne bloquent pas l'émetteur qui ne sait pas si le message arrivera à destination, le cas échéant quand il arrivera et s'il sera traité par le destinataire. Un signal est, par définition, un message asynchrone.</p>
+            <p>Graphiquement, un message asynchrone se représente par une flèche en traits pleins et à l'extrémité ouverte partant de la ligne de vie d'un objet expéditeur et allant vers celle de l'objet cible (figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_message_asynchrone">7.7</a>).</p>
+          </div>
+          
+		<h5 class="TitreSection4" id="L7-3-2-b">7-3-2-b. Messages synchrones<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <a id="fig_ex_message_synchrone">&nbsp;</a>
+            <figure class="TextAlign-center"><img src="./images/fig7_8.png" alt="Image non disponible" width="223" height="133"/><figcaption>Figure 7.8 : Représentation d'un message synchrone.</figcaption></figure>
+            <p>L'invocation d'une opération est le type de message le plus utilisé en programmation objet. L'invocation peut être asynchrone ou synchrone. Dans la pratique, la plupart des invocations sont synchrones, l'émetteur reste alors bloqué le temps que dure l'invocation de l'opération.</p>
+            <p>Graphiquement, un message synchrone se représente par une flèche en traits pleins et à l'extrémité pleine partant de la ligne de vie d'un objet expéditeur et allant vers celle de l'objet cible (figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_message_synchrone">7.8</a>). Ce message peut être suivi d'une réponse qui se représente par une flèche en pointillé (figure ).</p>
+          </div>
+          
+		<h5 class="TitreSection4" id="L7-3-2-c">7-3-2-c. Messages de création et destruction d'instance<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <a id="fig_ex_message_creation">&nbsp;</a>
+            <figure class="TextAlign-center"><img src="./images/fig7_9.png" alt="Image non disponible" width="223" height="149"/><figcaption>Figure 7.9 : Représentation d'un message de création et destruction d'instance. </figcaption></figure>
+            <p>La création d'un objet est matérialisée par une flèche qui pointe sur le sommet d'une ligne de vie (figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_message_creation">7.9</a>).</p>
+            <p>La destruction d'un objet est matérialisée par une croix qui marque la fin de la ligne de vie de l'objet (figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_message_creation">7.9</a>). La destruction d'un objet n'est pas nécessairement consécutive à la réception d'un message.</p>
+          </div>
+          
+		<h5 class="TitreSection4" id="L7-3-2-d">7-3-2-d. Événements et messages<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <a id="fig_evenement">&nbsp;</a>
+            <figure class="TextAlign-center"><img src="./images/fig7_10.png" alt="Image non disponible" width="526" height="282"/><figcaption>Figure 7.10 : Les différents évènements correspondant à un message asynchrone.</figcaption></figure>
+            <p>UML permet de séparer clairement l'envoi du message, sa réception, ainsi que le début de l'exécution de la réaction et sa fin (figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_evenement">7.10</a>).</p>
+          </div>
+          
+		<h5 class="TitreSection4" id="L7-3-2-e">7-3-2-e. Syntaxe des messages et des réponses<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <a id="fig_ex_message">&nbsp;</a>
+            <figure class="TextAlign-center"><img src="./images/fig7_11.png" alt="Image non disponible" width="424" height="262"/><figcaption>Figure 7.11 : Syntaxe des messages et des réponses.</figcaption></figure>
+            <p>Dans la plupart des cas, la réception d'un message est suivie de l'exécution d'une méthode d'une classe. Cette méthode peut recevoir des arguments et la syntaxe des messages permet de transmettre ces arguments. La syntaxe de ces messages est la même que pour un diagramme de communication (cf. section <a class=" tooltip blue-tooltip lienArticle simple" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagrammes-interaction#L7-2-3">7.2.3<span>Représentation des messages</span></a>) excepté deux points : </p>
+            <ul class="ListeDVP">
+              <li>la direction du message est directement spécifiée par la direction de la flèche qui matérialise le message, et non par une flèche supplémentaire au-dessus du connecteur reliant les objets comme c'est le cas dans un diagramme de communication ;</li>
+              <li>les numéros de séquence sont généralement omis puisque l'ordre relatif des messages est déjà matérialisé par l'axe vertical qui représente l'écoulement du temps. </li>
+            </ul>
+            <p>La syntaxe de réponse à un message est la suivante : </p>
+            <div class="code_et_titre"><div class="titre_des_codes" id="IdTitreCode-d0e10753">&nbsp;<div class="selectionner_code"><span class="selectionner_code LienSelectionne" id="code-d0e10753" onclick="selectionCode('contenuCoded0e10753');">S&eacute;lectionnez</span></div></div><pre class="code_uniquement" style="overflow:auto;"><code id="contenuCoded0e10753" class="contenuCode">[&lt;attribut&gt; = ] message [ : &lt;valeur_de_retour&gt;]
+</code></pre></div>
+            <p>où <span class="codeinline">message</span> représente le message d'envoi.</p>
+            <p>La figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_message">7.11</a> montre un exemple d'exécution d'une méthode avec une réponse.</p>
+          </div>
+          
+		<h5 class="TitreSection4" id="L7-3-2-f">7-3-2-f. Message perdu et trouvé<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <a id="fig_ex_message_perdu_trouve">&nbsp;</a>
+            <figure class="TextAlign-center"><img src="./images/fig7_12.png" alt="Image non disponible" width="216" height="101"/><figcaption>Figure 7.12 : Représentation d'un message perdu et d'un message trouvé.</figcaption></figure>
+            <p>Un message complet est tel que les événements d'envoi et de réception sont connus. Comme nous l'avons déjà vu, un message complet se représente par une simple flèche dirigée de l'émetteur vers le récepteur.</p>
+            <p>Un message perdu est tel que l'événement d'envoi est connu, mais pas l'événement de réception. Il se représente par une flèche qui pointe sur une petite boule noire (figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_message_perdu_trouve">7.12</a>). </p>
+            <p>Un message trouvé est tel que l'événement de réception est connu, mais pas l'événement d'émission. Une flèche partant d'une petite boule noire représente un message trouvé (figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_message_perdu_trouve">7.12</a>).</p>
+          </div>
+          
+		<h5 class="TitreSection4" id="L7-3-2-g">7-3-2-g. Porte<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <p>Une porte est un point de connexion qui permet de représenter un même message dans plusieurs fragments d'interaction. Ces messages entrants et sortants vont d'un bord d'un diagramme à une ligne de vie (ou l'inverse).</p>
+          </div>
+          
+		<h5 class="TitreSection4" id="L7-3-2-h">7-3-2-h. Exécution de méthode et objet actif<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <a id="fig_ex_message_execution">&nbsp;</a>
+            <figure class="TextAlign-center"><img src="./images/fig7_13.png" alt="Image non disponible" width="223" height="133"/><figcaption>Figure 7.13 : Représentation d'un objet actif (à gauche) et d'une exécution sur un objet passif (à droite).</figcaption></figure>
+            <p>Un objet actif initie et contrôle le flux d'activités. Graphiquement, la ligne pointillée verticale d'un objet actif est remplacée par un double trait vertical (cf. figures <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_message_execution">7.13</a>).</p>
+            <p>Un objet passif, au contraire, a besoin qu'on lui donne le flux d'activité pour pouvoir exécuter une méthode. La spécification de l'exécution d'une réaction sur un objet passif se représente par un rectangle blanc ou gris placé sur la ligne de vie en pointillé (cf. figures <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_message_execution">7.13</a>). Le rectangle peut éventuellement porter un label.</p>
+            <a id="fig_ex_message_execution_simultanee">&nbsp;</a>
+            <figure class="TextAlign-center"><img src="./images/fig7_14.png" alt="Image non disponible" width="223" height="149"/><figcaption>Figure 7.14 : Représentation d'une exécution simultanée (à gauche). </figcaption></figure>
+            <p>Les  sur une même ligne de vie sont représentées par un rectangle chevauchant comme le montre la figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_message_execution_simultanee">7.14</a>. </p>
+          </div>
+        </div>
+        
+		<h4 class="TitreSection3" id="L7-3-3">7-3-3. Fragments d'interaction combinés<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          
+		<h5 class="TitreSection4" id="L7-3-3-a">7-3-3-a. Introduction<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <p>Un fragment combiné représente des articulations d'interactions. Il est défini par un opérateur et des opérandes. L'opérateur conditionne la signification du fragment combiné. Il existe 12 d'opérateurs définis dans la notation UML 2.0. Les fragments combinés permettent de décrire des diagrammes de séquence de manière compacte. Les fragments combinés peuvent faire intervenir l'ensemble des entités participant au scénario ou juste un sous-ensemble.</p>
+            <p>Un fragment combiné se représente de la même façon qu'une interaction. Il est représenté dans un rectangle dont le coin supérieur gauche contient un pentagone. Dans le pentagone figure le type de la combinaison, appelé <span class="italique">opérateur d'interaction</span>. Les opérandes d'un opérateur d'interaction sont séparés par une ligne pointillée. Les conditions de choix des opérandes sont données par des expressions booléennes entre crochets ([ ]).</p>
+            <p>La liste suivante regroupe les opérateurs d'interaction par fonctions : </p>
+            <ul class="ListeDVP">
+              <li>les opérateurs de choix et de boucle : <b>alternative</b>, <b>option</b>, <b>break</b> et <b>loop</b> ; </li>
+              <li>les opérateurs contrôlant l'envoi en parallèle de messages : <b>parallel</b> et <b>critical region</b> ; </li>
+              <li>les opérateurs contrôlant l'envoi de messages : <b>ignore</b>, <b>consider</b>, <b>assertion</b> et <b>negative</b> ; </li>
+              <li>les opérateurs fixant l'ordre d'envoi des messages : <b>weak sequencing</b> , <b>strict sequencing</b>. </li>
+            </ul>
+            <p>Nous n'aborderons que quelques-unes de ces interactions dans la suite de cette section.</p>
+          </div>
+          
+		<h5 class="TitreSection4" id="L7-3-3-b">7-3-3-b. Opérateur alt<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <a id="fig_ex_interaction_alt">&nbsp;</a>
+            <figure class="TextAlign-center"><a data-rel="lightbox[article]" href="./images/fig7_15.png"><img class="ImgCliquable" src="./images/fig7_15.png" alt="Image non disponible" width="375" height="325"/></a><figcaption>Figure 7.15 : Représentation d'un choix dans un diagramme de séquence illustrant le découvrement d'une case au jeu du démineur.</figcaption></figure>
+            <p>L'opérateur <span class="italique">alternative</span>, ou <span class="italique">alt</span>, est un opérateur conditionnel possédant plusieurs opérandes (cf. figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_interaction_alt">7.15</a>). C'est un peu l'équivalent d'une exécution à choix multiple (condition <span class="italique">switch</span> en C++). Chaque opérande détient une condition de garde. L'absence de condition de garde implique une condition vraie (<span class="italique">true</span>). La condition <span class="italique">else</span> est vraie si aucune autre condition n'est vraie. Exactement un opérande dont la condition est vraie est exécuté. Si plusieurs opérandes prennent la valeur vraie, le choix est non déterministe.</p>
+          </div>
+          
+		<h5 class="TitreSection4" id="L7-3-3-c">7-3-3-c. Opérateurs opt<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <p>L'opérateur <span class="italique">option</span>, ou <span class="italique">opt</span>, comporte un opérande et une condition de garde associée. Le sous-fragment s'exécute si la condition de garde est vraie et ne s'exécute pas dans le cas contraire.</p>
+          </div>
+          
+		<h5 class="TitreSection4" id="L7-3-3-d">7-3-3-d. Opérateur loop<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <p>Un fragment combiné de type <span class="italique">loop</span> possède un sous-fragment et spécifie un compte minimum et maximum (boucle) ainsi qu'une condition de garde.</p>
+            <p>La syntaxe de la boucle est la suivante : </p>
+            <div class="code_et_titre"><div class="titre_des_codes" id="IdTitreCode-d0e10973">&nbsp;<div class="selectionner_code"><span class="selectionner_code LienSelectionne" id="code-d0e10973" onclick="selectionCode('contenuCoded0e10973');">S&eacute;lectionnez</span></div></div><pre class="code_uniquement" style="overflow:auto;"><code id="contenuCoded0e10973" class="contenuCode">loop[ '('&lt;minInt&gt; [ ',' &lt;maxInt&gt; ] ')' ]
+</code></pre></div>
+            <p>La condition de garde est placée entre crochets sur la ligne de vie. La boucle est répétée au moins <span class="codeinline">minInt</span> fois avant qu'une éventuelle condition de garde booléenne ne soit testée. Tant que la condition est vraie, la boucle continue, au plus <span class="codeinline">maxInt</span> fois. Cette syntaxe peut être remplacée par une indication intelligible comme sur la figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_interaction_alt">7.15</a>.</p>
+          </div>
+          
+		<h5 class="TitreSection4" id="L7-3-3-e">7-3-3-e. Opérateur par<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <a id="fig_ex_interaction_par">&nbsp;</a>
+            <figure class="TextAlign-center"><a data-rel="lightbox[article]" href="./images/fig7_16.png"><img class="ImgCliquable" src="./images/fig7_16.png" alt="Image non disponible" width="474" height="325"/></a><figcaption>Figure 7.16 : Microwave est un exemple d'objet effectuant deux tâches en parallèle.</figcaption></figure>
+            <p>Un fragment combiné de type <span class="italique">parallel</span>, ou <span class="italique">par</span>, possède au moins deux sous-fragments exécutés simultanément (cf. figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_interaction_par">7.16</a>). La concurrence est logique et n'est pas nécessairement physique : les exécutions concurrentes peuvent s'entrelacer sur un même chemin d'exécution dans la pratique.</p>
+          </div>
+          
+		<h5 class="TitreSection4" id="L7-3-3-f">7-3-3-f. Opérateur strict<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <a id="fig_ex_interaction_strict_ref">&nbsp;</a>
+            <figure class="TextAlign-center"><img src="./images/fig7_17.png" alt="Image non disponible" width="438" height="257"/><figcaption>Figure 7.17 : Procédures de décollage d'un avion dans l'ordre.</figcaption></figure>
+            <p>Un fragment combiné de type <span class="italique">strict sequencing</span>, ou <span class="italique">strict</span>, possède au moins deux sous-fragments. Ceux-ci s'exécutent selon leur ordre d'apparition au sein du fragment combiné. Ce fragment combiné est utile surtout lorsque deux parties d'un diagramme n'ont pas de ligne de vie en commun (cf. figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_interaction_strict_ref">7.17</a>). </p>
+          </div>
+        </div>
+        
+		<h4 class="TitreSection3" id="L7-3-4">7-3-4. Utilisation d'interaction<a class="HautPage" href="#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <p>Il est possible de faire référence à une interaction (on appelle cela une <span class="italique">utilisation d'interaction</span>) dans la définition d'une autre interaction. Comme pour toute référence modulaire, cela permet la réutilisation d'une définition dans de nombreux contextes différents.</p>
+          <p>Lorsqu'une utilisation d'interaction s'exécute, elle produit le même effet que l'exécution d'une interaction référencée avec la substitution des arguments fournie dans le cadre de l'utilisation de l'interaction. L'utilisation de l'interaction doit couvrir toutes les lignes de vie qui apparaissent dans l'interaction référencée. L'interaction référencée ne peut ajouter des lignes de vie que si elles ont lieu en son sein.</p>
+          <p>Graphiquement, une utilisation apparaît dans un diagramme de séquence sous forme de rectangle avec le tag <span class="italique">ref</span> (pour référence). On place dans le rectangle le nom de l'interaction référencée (cf. figure <a class="renvoiSignet" href="?page=diagrammes-interaction#fig_ex_interaction_strict_ref">7.17</a>). La syntaxe complète pour spécifier l'interaction à réutiliser est la suivante : </p>
+          <div class="code_et_titre"><div class="titre_des_codes" id="IdTitreCode-d0e11057">&nbsp;<div class="selectionner_code"><span class="selectionner_code LienSelectionne" id="code-d0e11057" onclick="selectionCode('contenuCoded0e11057');">S&eacute;lectionnez</span></div></div><pre class="code_uniquement" style="overflow:auto;"><code id="contenuCoded0e11057" class="contenuCode">[ &lt;nomAttributValeurRetour&gt; '=' ] &lt;nomInteraction&gt; 
+[ '(' [&lt;arguments&gt;] ')' ][ ':' &lt;valeurRetour&gt; ]
+</code></pre></div>
+        </div>
+      </div>
+    </div>
+  
+<div class="cachee"><div class="barreNavigation"><hr class="hr-separation"/><a class="lientelechargement" href="?page=diagramme-activites"><img title="Page précédente" alt="précédent" src="http://www.developpez.com/template/kit/kitprecedent.gif"/></a><a class="lientelechargement" href="."><img title="Revenir au sommaire" alt="sommaire" src="http://www.developpez.com/template/kit/kitsommaire.gif"/></a><a class="lientelechargement" href="?page=diagrammes-composants-deploiement"><img alt="suivant" title="Page suivante" src="http://www.developpez.com/template/kit/kitsuivant.gif"/></a><hr class="hr-separation"/></div></div></section></section>
+  
+	
+  
+  
+  
+  
+  
+  
+  <section class="ArticleHorsLigne"><section class="SectionNoteBasPage articleBody"><div class="UneNoteBasDePage"><div class="NumerotationNoteBasPage"><a class="noteBasPage" id="noteBasPage13" href="#signetNoteBasPage13">(13)</a></div><div class="ContenuUneNoteBasPage">Doctrine ou point de vue qui consiste à considérer les phénomènes comme des totalités. </div></div><div class="UneNoteBasDePage"><div class="NumerotationNoteBasPage"><a class="noteBasPage" id="noteBasPage14" href="#signetNoteBasPage14">(14)</a></div><div class="ContenuUneNoteBasPage">Dans la norme UML 1, le diagramme de communication s'appelait diagramme de collaboration. </div></div><hr class="hr-separation clear"/></section></section>
+  
+	
+</article>
+		<div class="clear">&nbsp;&nbsp;</div>
+<img src="http://compteur.developpez.com/compter-12" alt=""><script type="text/javascript">$(function(){$("#lo12nn0l").load("/template/lo12nn0l.jpg");});</script>
+<p class="licence">Les sources pr&eacute;sent&eacute;es sur cette page sont libres de droits 
+et vous pouvez les utiliser &agrave; votre convenance. Par contre, la page de pr&eacute;sentation
+constitue une &oelig;uvre intellectuelle prot&eacute;g&eacute;e par les droits d'auteur. Copyright &copy;
+2013 Laurent AUDIBERT. Aucune reproduction, m&ecirc;me partielle, ne peut &ecirc;tre 
+faite de ce site et de l'ensemble de son contenu&nbsp;: textes, documents, images, etc. 
+sans l'autorisation expresse de l'auteur. Sinon vous encourez selon la loi jusqu'&agrave; 
+trois ans de prison et jusqu'&agrave; 300&nbsp;000&nbsp;&euro; de dommages et int&eacute;r&ecirc;ts.
+</p>
+
+</div>
+</section>
+
+<footer>
+<div id="gabarit_responsable">
+	Responsable bénévole de la rubrique UML :
+		<a href="http://www.developpez.net/forums/u484506/francis-walter/" target="_blank">Francis Walter</a> -
+						<script type="text/javascript">
+	<!--
+	Ch=new Array(4);Res=new Array(4);
+	Ch[0]='le_club_des_developeur';Ch[1]='ÙÆÈÏàä';
+	Ch[2]='¬×ÄÇÍØÖÈÓÓ';Ch[3]='ÐÊÕÈØäÒÏÉß¡ÂÓÒ';
+	for(y=1;y<4;y++){Res[y]="";for(x=0;x<Ch[y].length;x++)
+	Res[y]+=String.fromCharCode(Ch[y].charCodeAt(x)-Ch[0].charCodeAt(x));}
+	var st = '<a href="'+Res[1]+':uml'+Res[2]+'-'+Res[3]+'">Contacter par email<\/a>';	document.write(st);
+	//-->
+	</script>
+
+</div>
+
+<ul id="gabarit_pied">
+	<li><a href="http://club.developpez.com/contacts/">Nous contacter</a>
+	<li><a href="http://www.developpez.com/participez/">Participez</a>
+	<li><a href="http://www.developpez.com/hebergement/">Hébergement</a>
+	<li><a href="http://www.developpez.com/legal/">Informations légales</a>
+	<li>Partenaire : <a href="http://www.planethoster.net" target="_blank" title="Hébergement Site Web">Hébergement Web</a>
+</ul>
+
+<p id="gabarit_copyright">Copyright &copy; 2000-2015 - www.developpez.com</p>
+
+</footer>
+<!-- Google Analytics général -->
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-28115938-1']);
+  _gaq.push(['_setDomainName', 'developpez.com']);
+  _gaq.push(['_setCustomVar', 1, 'rubrique', 'uml', 3]);
+  _gaq.push(['_setCustomVar', 2, 'type', 'Autre', 3]);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+	var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+	ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+	var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>
+
+
+</body>
+</html>
+		

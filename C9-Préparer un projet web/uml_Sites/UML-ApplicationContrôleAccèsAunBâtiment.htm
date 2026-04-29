@@ -1,0 +1,1038 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<!-- saved from url=(0082)http://mrproof.blogspot.com/2010/09/modelisation-objet-avec-uml-etude-de_5404.html -->
+<html dir="ltr" xmlns="http://www.w3.org/1999/xhtml" xmlns:b="http://www.google.com/2005/gml/b" xmlns:data="http://www.google.com/2005/gml/data" xmlns:expr="http://www.google.com/2005/gml/expr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<script type="text/javascript" defer="" async="" src="./UML-ApplicationContrôleAccèsAunBâtiment_files/t.js"></script><script type="text/javascript" async="" src="./UML-ApplicationContrôleAccèsAunBâtiment_files/ga.js"></script><script src="./UML-ApplicationContrôleAccèsAunBâtiment_files/validate" type="text/javascript"></script>
+<title>Exercice Corrigé Modélisation objet avec UML - Etude de cas : Application de contrôle d'accès à un bâtiment -</title>
+<meta content="so.youness" name="author">
+<meta content="index,follow,all" name="ROBOTS">
+<meta content="38037035fea717c8" name="y_key">
+<meta content="9BC10015518" name="blogcatalog">
+<meta content="vjP5aZLhYBzax4qAVg0lBIoSJJA9R9ULcdG-rSjlXH0" name="google-site-verification">
+<meta content="30" http-equiv="REFRESH">
+<meta content="text/html; charset=utf-8;" http-equiv="Content-Type;">
+<meta content="no-cache" http-equiv="Cache-Control">
+<meta content="no-cache" http-equiv="Pragma">
+<meta content="0" http-equiv="Expires">
+<script src="./UML-ApplicationContrôleAccèsAunBâtiment_files/jquery.min.js" type="text/javascript"></script>
+
+<script type="text/javascript">(function() { var b=window,e="jstiming",f="tick";(function(){function c(a){this.t={};this.tick=function(a,c,d){d=void 0!=d?d:(new Date).getTime();this.t[a]=[d,c]};this[f]("start",null,a)}var a=new c;b.jstiming={Timer:c,load:a};if(b.performance&&b.performance.timing){var d=b.performance.timing,a=b[e].load,g=d.navigationStart,d=d.responseStart;0<g&&d>=g&&(a[f]("_wtsrt",void 0,g),a[f]("wtsrt_","_wtsrt",d))}try{a=null,b.chrome&&b.chrome.csi&&(a=Math.floor(b.chrome.csi().pageT)),null==a&&b.gtbExternal&&(a=b.gtbExternal.pageT()),null==a&&b.external&&
+(a=b.external.pageT),a&&(b[e].pt=a)}catch(j){}})();b.tickAboveFold=function(c){var a=0;if(c.offsetParent){do a+=c.offsetTop;while(c=c.offsetParent)}c=a;750>=c&&b[e].load[f]("aft")};var h=!1;function i(){h||(h=!0,b[e].load[f]("firstScrollTime"))}b.addEventListener?b.addEventListener("scroll",i,!1):b.attachEvent("onscroll",i);
+ })();</script>
+<meta content="true" name="MSSmartTagsPreventParsing">
+<meta content="blogger" name="generator">
+<link href="http://mrproof.blogspot.com/favicon.ico" rel="icon" type="image/x-icon">
+<link href="./UML-ApplicationContrôleAccèsAunBâtiment_files/UML-ApplicationContrôleAccèsAunBâtiment.htm" rel="canonical">
+<link rel="alternate" type="application/atom+xml" title="Examens, Exercices, Astuces tous ce que vous Voulez - Atom" href="http://mrproof.blogspot.com/feeds/posts/default">
+<link rel="alternate" type="application/rss+xml" title="Examens, Exercices, Astuces tous ce que vous Voulez - RSS" href="http://mrproof.blogspot.com/feeds/posts/default?alt=rss">
+<link rel="service.post" type="application/atom+xml" title="Examens, Exercices, Astuces tous ce que vous Voulez - Atom" href="http://www.blogger.com/feeds/4152160660557353108/posts/default">
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://www.blogger.com/rsd.g?blogID=4152160660557353108">
+<link rel="alternate" type="application/atom+xml" title="Examens, Exercices, Astuces tous ce que vous Voulez - Atom" href="http://mrproof.blogspot.com/feeds/2398507489316313026/comments/default">
+<!--[if IE]> <script> (function() { var html5 = ("abbr,article,aside,audio,canvas,datalist,details," + "figure,footer,header,hgroup,mark,menu,meter,nav,output," + "progress,section,time,video").split(','); for (var i = 0; i < html5.length; i++) { document.createElement(html5[i]); } try { document.execCommand('BackgroundImageCache', false, true); } catch(e) {} })(); </script> <![endif]-->
+<link type="text/css" rel="stylesheet" href="./UML-ApplicationContrôleAccèsAunBâtiment_files/1355816394-widget_css_bundle.css">
+<link type="text/css" rel="stylesheet" href="./UML-ApplicationContrôleAccèsAunBâtiment_files/authorization.css">
+<style type="text/css">
+#navbar-iframe { display:block }
+#b-navbar{white-space:nowrap;color:#fff;height:29px;border-bottom:1px solid #024;background:transparent;font-size:13px;font-family:Arial,Sans-serif;position:relative}#b-navbar #b-navbar-bg{position:absolute;left:0;top:0;width:100%;height:30px;z-index:-1;background-color:#036;opacity:1.0;filter:alpha(opacity=100)}#b-navbar-user{width:500px;height:30px}.navbar-float-left{float:left}.navbar-float-right{float:right}#b-navbar-controls{margin-left:.2em;height:29px}#b-navbar #b-navbar-logo{display:block;margin-right:8px;margin-left:8px;width:20px;height:20px;background:url('//img1.blogblog.com/img/navbar/icons_orange.png') no-repeat -26px 0;cursor:pointer;cursor:hand}#b-navbar #b-query-box{background-color:#fff;margin:0 .5em 0 0;border:1px solid #014;border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;padding:0 .3em}#b-navbar #b-query-icon{display:block;width:13px;height:13px;cursor:pointer;cursor:hand;background:url('//img1.blogblog.com/img/navbar/icons_orange.png') no-repeat 0 0}#b-navbar #b-query-icon:hover{background:url('//img1.blogblog.com/img/navbar/icons_orange.png') no-repeat -13px 0}#b-navbar #b-query{font-size:13px;color:#000;background-color:transparent;border:none;width:10em;margin:0}#b-navbar .b-link,#b-navbar #b-user{font-size:13px;vertical-align:middle;padding:0 .4em}#b-navbar .b-link{color:#9cf;text-decoration:none;white-space:nowrap;cursor:pointer;cursor:hand}#b-navbar .b-link:hover{color:#fff;text-decoration:underline}#b-navbar .b-menu{border:none;border:0;margin:0;padding:0 10px}#b-navbar .b-menu ul{list-style:none;margin:0;padding:0}#b-navbar .b-menu ul ul{background-color:#fff;color:#000}#b-navbar .b-menu li{background:none;border:none;font-weight:normal;margin:0;padding:0}#b-navbar .b-menu li:hover{background-color:#fff}#b-navbar .b-menu li a{display:block;margin:0;padding:0 10px 0 10px;text-align:center;text-decoration:none;height:29px;line-height:30px;cursor:pointer;position:relative}#b-navbar .b-menu li ul{display:none;height:auto;padding:0;margin:0;position:absolute;z-index:200}#b-navbar .b-menu li:hover ul{display:block}#b-navbar .b-menu li li{background-color:#fff;display:block;margin:0;padding:0}#b-navbar .b-menu li:hover li a{background:none}#b-navbar .b-menu li a:hover,#b-navbar .b-menu li:hover .b-link{color:#000;text-decoration:none}#b-navbar .b-menu ul li a span.arrow{background:url('//img1.blogblog.com/img/navbar/arrows-blue.png') no-repeat -12px center;display:inline-block;width:7px;height:10px;margin:0 0 0 5px}#b-navbar .b-menu li:hover span.arrow{background:url('//img1.blogblog.com/img/navbar/arrows-blue.png') no-repeat 0 center}#b-navbar .b-menu li ul a{display:block;height:35px;font-size:13px;font-style:normal;margin:0;padding:0 25px 0 15px;text-align:left;color:#777777}#b-navbar .b-menu ul li ul{border:1px #fff solid;-webkit-box-shadow:0 4px 16px rgba(0,0,0,0.2);-moz-box-shadow:0 4px 16px rgba(0,0,0,0.2);-ms-box-shadow:0 4px 16px rgba(0,0,0,0.2);box-shadow:2px 4px 4px rgba(0,0,0,0.2)}#b-navbar .b-menu li ul a:hover,#b-navbar .b-menu li ul li:hover a{border:0;cursor:pointer;background-color:#f1f1f1;color:#000}#b-navbar .b-menu p{clear:left}#bt-unflag-body{display:none}#flagi,#unflagi{display:none;top:3px;color:#000;background-color:#ff9;border:1px solid #333;z-index:300;padding:4px;font-size:.7em;line-height:.8em}#flagi a,#unflagi a{color:#3366cc;text-decoration:underline}.b-mobile{display:none}#b-sms{margin:0 0 0 100px;padding:4px 7px;line-height:1em;font-size:100%;text-align:left}#b-sms a{margin-right:.5em;line-height:1em}#b-sms a:hover{text-decoration:underline}@media handheld{body .b-mobile{display:block}body #b-navbar-fg,body #flagi,body #unflagi{display:none}}</style>
+<style id="page-skin-1" type="text/css"><!--
+
+/*
+-----------------------------------------------
+Blogger Template Style
+-----------------------------------------------
+Name           : Perfecta Blogger Template
+Converted by   : Vk Bhardwaj
+Converters URI : http://www.besttheme.net/
+Tags           : Tech, Technology, Ads Ready, Two Columns, Right Sidebar, Fixed
+-----------------------------------------------
+WP.Author Name : NewWpThemes.com
+WP.Author URI  : http://newwpthemes.com/
+WP.Theme Url   : http://newwpthemes.com/livedemo/?wptheme=Perfecta
+----------------------------------------------- */
+Perfecta Blogger Template comes under a Creative Commons Attribution-Noncommercial-Share Alike 2.5 Malaysia License.
+This means it is free to use on your blog, and you must keep the footer link intact, also as a respect to the designer and converter.
+We sincerely need your respect to continue our free Blogger template production, thank you.
+besttheme.net
+----------------------------------------------- */
+body#layout #subscription,body#layout #topsearch,body#layout #footer,body#layout #footer2{display:none}
+*{margin:0;padding:0}
+#navbar-iframe{display:none}
+/* -----------------------------------------------------------------------
+Blueprint CSS Framework 0.8
+http://blueprintcss.org
+* Copyright (c) 2007-Present. See LICENSE for more info.
+* See README for instructions on how to use Blueprint.
+* For credits and origins, see AUTHORS.
+* This is a compressed file. See the sources in the 'src' directory.
+---------------------------------------------------------------------- */
+/* reset.css */
+html, body, div, span, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, code, del, dfn, em, img, q, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td {margin:0;padding:0;border:0;font-weight:inherit;font-style:inherit;font-size:100%;font-family:inherit;}
+body {line-height:1.5;}
+caption, th, td {text-align:left;font-weight:normal;}
+blockquote:before, blockquote:after, q:before, q:after {content:"";}
+blockquote, q {quotes:"" "";}
+img {max-width: 100%; /* not working in IE6*/}
+a img {max-width: 100%; /* not working in IE6*/ border:none;}
+/* typography.css */
+body {font-size:75%;color:#222;background:#fff;font-family:"Helvetica Neue", Arial, Helvetica, sans-serif;}
+h1, h2, h3, h4, h5, h6 {font-weight:normal;color:#38332d;}
+h1 {font-size:3em;line-height:1;margin-bottom:0.5em;}
+h2 {font-size:14px;margin-bottom:0.75em;}
+h3 {font-size:14px;line-height:1;margin-bottom:1em;}
+h4 {font-size:1.2em;line-height:1.25;margin-bottom:1.25em;}
+h5 {font-size:1em;font-weight:bold;margin-bottom:1.5em;}
+h6 {font-size:1em;font-weight:bold;}
+h1 img, h2 img, h3 img, h4 img, h5 img, h6 img {margin:0;}
+p {margin:0 0 1.5em;}
+p img.left {float:left;margin:1.5em 1.5em 1.5em 0;padding:0;}
+p img.right {float:right;margin:1.5em 0 1.5em 1.5em;}
+a:focus, a:hover {color:#000;}
+a {color:#009;text-decoration:underline;}
+blockquote {margin:1.5em;color:#666;font-style:italic;}
+strong {font-weight:bold;}
+em, dfn {font-style:italic;}
+dfn {font-weight:bold;}
+sup, sub {line-height:0;}
+abbr, acronym {border-bottom:1px dotted #666;}
+address {margin:0 0 1.5em;font-style:italic;}
+del {color:#666;}
+pre {margin:1.5em 0;white-space:pre;}
+pre, code, tt {font:1em 'andale mono', 'lucida console', monospace;line-height:1.5;}
+li ul, li ol {margin:0 1.5em;}
+ul, ol {margin:0 1.5em 1.5em 1.5em;}
+ul {list-style-type:disc;}
+ol {list-style-type:decimal;}
+dl {margin:0 0 1.5em 0;}
+dl dt {font-weight:bold;}
+dd {margin-left:1.5em;}
+table {margin-bottom:1.4em;width:100%;}
+th {font-weight:bold;}
+thead th {background:#c3d9ff;}
+tr.even td {background:#e5ecf9;}
+tfoot {font-style:italic;}
+caption {background:#eee;}
+.small {font-size:.8em;margin-bottom:1.875em;line-height:1.875em;}
+.large {font-size:1.2em;line-height:2.5em;margin-bottom:1.25em;}
+.hide {display:none;}
+.quiet {color:#666;}
+.loud {color:#000;}
+.highlight {background:#ff0;}
+.added {background:#060;color:#fff;}
+.removed {background:#900;color:#fff;}
+.first {margin-left:0;padding-left:0;}
+.last {margin-right:0;padding-right:0;}
+.top {margin-top:0;padding-top:0;}
+.bottom {margin-bottom:0;padding-bottom:0;}
+/* forms.css */
+label {font-weight:bold;}
+fieldset {padding:1.4em;margin:0 0 1.5em 0;border:1px solid #ccc;}
+legend {font-weight:bold;font-size:1.2em;}
+input.text, input.title, textarea, select {margin:0.5em 0;border:1px solid #bbb;}
+input.text:focus, input.title:focus, textarea:focus, select:focus {border:1px solid #666;}
+input.text, input.title {width:300px;padding:5px;}
+input.title {font-size:1.5em;}
+textarea {width:390px;height:250px;padding:5px;}
+.error, .notice, .success {padding:.8em;margin-bottom:1em;border:2px solid #ddd;}
+.error {background:#FBE3E4;color:#8a1f11;border-color:#FBC2C4;}
+.notice {background:#FFF6BF;color:#514721;border-color:#FFD324;}
+.success {background:#E6EFC2;color:#264409;border-color:#C6D880;}
+.error a {color:#8a1f11;}
+.notice a {color:#514721;}
+.success a {color:#264409;}
+/* grid.css */
+.container {width:950px;margin:0 auto;}
+.showgrid {background:url(src/grid.png);}
+.column, div.span-1, div.span-2, div.span-3, div.span-4, div.span-5, div.span-6, div.span-7, div.span-8, div.span-9, div.span-10, div.span-11, div.span-12, div.span-13, div.span-14, div.span-15, div.span-16, div.span-17, div.span-18, div.span-19, div.span-20, div.span-21, div.span-22, div.span-23, div.span-24 {float:left;margin-right:10px;}
+.last, div.last {margin-right:0;}
+.span-1 {width:30px;}
+.span-2 {width:70px;}
+.span-3 {width:110px;}
+.span-4 {width:150px;}
+.span-5 {width:190px;}
+.span-6 {width:230px;}
+.span-7 {width:270px;}
+.span-8 {width:310px;}
+.span-9 {width:350px;}
+.span-10 {width:390px;}
+.span-11 {width:430px;}
+.span-12 {width:470px;}
+.span-13 {width:510px;}
+.span-14 {width:550px;}
+.span-15 {width:590px;}
+.span-16 {width:630px;}
+.span-17 {width:670px;}
+.span-18 {width:710px;}
+.span-19 {width:750px;}
+.span-20 {width:790px;}
+.span-21 {width:830px;}
+.span-22 {width:870px;}
+.span-23 {width:910px;}
+.span-24, div.span-24 {width:950px;margin:0;}
+input.span-1, textarea.span-1, input.span-2, textarea.span-2, input.span-3, textarea.span-3, input.span-4, textarea.span-4, input.span-5, textarea.span-5, input.span-6, textarea.span-6, input.span-7, textarea.span-7, input.span-8, textarea.span-8, input.span-9, textarea.span-9, input.span-10, textarea.span-10, input.span-11, textarea.span-11, input.span-12, textarea.span-12, input.span-13, textarea.span-13, input.span-14, textarea.span-14, input.span-15, textarea.span-15, input.span-16, textarea.span-16, input.span-17, textarea.span-17, input.span-18, textarea.span-18, input.span-19, textarea.span-19, input.span-20, textarea.span-20, input.span-21, textarea.span-21, input.span-22, textarea.span-22, input.span-23, textarea.span-23, input.span-24, textarea.span-24 {border-left-width:1px!important;border-right-width:1px!important;padding-left:5px!important;padding-right:5px!important;}
+input.span-1, textarea.span-1 {width:18px!important;}
+input.span-2, textarea.span-2 {width:58px!important;}
+input.span-3, textarea.span-3 {width:98px!important;}
+input.span-4, textarea.span-4 {width:138px!important;}
+input.span-5, textarea.span-5 {width:178px!important;}
+input.span-6, textarea.span-6 {width:218px!important;}
+input.span-7, textarea.span-7 {width:258px!important;}
+input.span-8, textarea.span-8 {width:298px!important;}
+input.span-9, textarea.span-9 {width:338px!important;}
+input.span-10, textarea.span-10 {width:378px!important;}
+input.span-11, textarea.span-11 {width:418px!important;}
+input.span-12, textarea.span-12 {width:458px!important;}
+input.span-13, textarea.span-13 {width:498px!important;}
+input.span-14, textarea.span-14 {width:538px!important;}
+input.span-15, textarea.span-15 {width:578px!important;}
+input.span-16, textarea.span-16 {width:618px!important;}
+input.span-17, textarea.span-17 {width:658px!important;}
+input.span-18, textarea.span-18 {width:698px!important;}
+input.span-19, textarea.span-19 {width:738px!important;}
+input.span-20, textarea.span-20 {width:778px!important;}
+input.span-21, textarea.span-21 {width:818px!important;}
+input.span-22, textarea.span-22 {width:858px!important;}
+input.span-23, textarea.span-23 {width:898px!important;}
+input.span-24, textarea.span-24 {width:938px!important;}
+.append-1 {padding-right:40px;}
+.append-2 {padding-right:80px;}
+.append-3 {padding-right:120px;}
+.append-4 {padding-right:160px;}
+.append-5 {padding-right:200px;}
+.append-6 {padding-right:240px;}
+.append-7 {padding-right:280px;}
+.append-8 {padding-right:320px;}
+.append-9 {padding-right:360px;}
+.append-10 {padding-right:400px;}
+.append-11 {padding-right:440px;}
+.append-12 {padding-right:480px;}
+.append-13 {padding-right:520px;}
+.append-14 {padding-right:560px;}
+.append-15 {padding-right:600px;}
+.append-16 {padding-right:640px;}
+.append-17 {padding-right:680px;}
+.append-18 {padding-right:720px;}
+.append-19 {padding-right:760px;}
+.append-20 {padding-right:800px;}
+.append-21 {padding-right:840px;}
+.append-22 {padding-right:880px;}
+.append-23 {padding-right:920px;}
+.prepend-1 {padding-left:40px;}
+.prepend-2 {padding-left:80px;}
+.prepend-3 {padding-left:120px;}
+.prepend-4 {padding-left:160px;}
+.prepend-5 {padding-left:200px;}
+.prepend-6 {padding-left:240px;}
+.prepend-7 {padding-left:280px;}
+.prepend-8 {padding-left:320px;}
+.prepend-9 {padding-left:360px;}
+.prepend-10 {padding-left:400px;}
+.prepend-11 {padding-left:440px;}
+.prepend-12 {padding-left:480px;}
+.prepend-13 {padding-left:520px;}
+.prepend-14 {padding-left:560px;}
+.prepend-15 {padding-left:600px;}
+.prepend-16 {padding-left:640px;}
+.prepend-17 {padding-left:680px;}
+.prepend-18 {padding-left:720px;}
+.prepend-19 {padding-left:760px;}
+.prepend-20 {padding-left:800px;}
+.prepend-21 {padding-left:840px;}
+.prepend-22 {padding-left:880px;}
+.prepend-23 {padding-left:920px;}
+div.border {padding-right:4px;margin-right:5px;border-right:1px solid #eee;}
+div.colborder {padding-right:24px;margin-right:25px;border-right:1px solid #eee;}
+.pull-1 {margin-left:-40px;}
+.pull-2 {margin-left:-80px;}
+.pull-3 {margin-left:-120px;}
+.pull-4 {margin-left:-160px;}
+.pull-5 {margin-left:-200px;}
+.pull-6 {margin-left:-240px;}
+.pull-7 {margin-left:-280px;}
+.pull-8 {margin-left:-320px;}
+.pull-9 {margin-left:-360px;}
+.pull-10 {margin-left:-400px;}
+.pull-11 {margin-left:-440px;}
+.pull-12 {margin-left:-480px;}
+.pull-13 {margin-left:-520px;}
+.pull-14 {margin-left:-560px;}
+.pull-15 {margin-left:-600px;}
+.pull-16 {margin-left:-640px;}
+.pull-17 {margin-left:-680px;}
+.pull-18 {margin-left:-720px;}
+.pull-19 {margin-left:-760px;}
+.pull-20 {margin-left:-800px;}
+.pull-21 {margin-left:-840px;}
+.pull-22 {margin-left:-880px;}
+.pull-23 {margin-left:-920px;}
+.pull-24 {margin-left:-960px;}
+.pull-1, .pull-2, .pull-3, .pull-4, .pull-5, .pull-6, .pull-7, .pull-8, .pull-9, .pull-10, .pull-11, .pull-12, .pull-13, .pull-14, .pull-15, .pull-16, .pull-17, .pull-18, .pull-19, .pull-20, .pull-21, .pull-22, .pull-23, .pull-24 {float:left;position:relative;}
+.push-1 {margin:0 -40px 1.5em 40px;}
+.push-2 {margin:0 -80px 1.5em 80px;}
+.push-3 {margin:0 -120px 1.5em 120px;}
+.push-4 {margin:0 -160px 1.5em 160px;}
+.push-5 {margin:0 -200px 1.5em 200px;}
+.push-6 {margin:0 -240px 1.5em 240px;}
+.push-7 {margin:0 -280px 1.5em 280px;}
+.push-8 {margin:0 -320px 1.5em 320px;}
+.push-9 {margin:0 -360px 1.5em 360px;}
+.push-10 {margin:0 -400px 1.5em 400px;}
+.push-11 {margin:0 -440px 1.5em 440px;}
+.push-12 {margin:0 -480px 1.5em 480px;}
+.push-13 {margin:0 -520px 1.5em 520px;}
+.push-14 {margin:0 -560px 1.5em 560px;}
+.push-15 {margin:0 -600px 1.5em 600px;}
+.push-16 {margin:0 -640px 1.5em 640px;}
+.push-17 {margin:0 -680px 1.5em 680px;}
+.push-18 {margin:0 -720px 1.5em 720px;}
+.push-19 {margin:0 -760px 1.5em 760px;}
+.push-20 {margin:0 -800px 1.5em 800px;}
+.push-21 {margin:0 -840px 1.5em 840px;}
+.push-22 {margin:0 -880px 1.5em 880px;}
+.push-23 {margin:0 -920px 1.5em 920px;}
+.push-24 {margin:0 -960px 1.5em 960px;}
+.push-1, .push-2, .push-3, .push-4, .push-5, .push-6, .push-7, .push-8, .push-9, .push-10, .push-11, .push-12, .push-13, .push-14, .push-15, .push-16, .push-17, .push-18, .push-19, .push-20, .push-21, .push-22, .push-23, .push-24 {float:right;position:relative;}
+.prepend-top {margin-top:1.5em;}
+.append-bottom {margin-bottom:1.5em;}
+.box {padding:1.5em;margin-bottom:1.5em;background:#E5ECF9;}
+hr {background:#ddd;color:#ddd;clear:both;float:none;width:100%;height:.1em;margin:0 0 1.45em;border:none;}
+hr.space {background:#fff;color:#fff;}
+.clearfix:after, .container:after {content:"\0020";display:block;height:0;clear:both;visibility:hidden;overflow:hidden;}
+.clearfix, .container {display:block;}
+.clear {clear:both;}
+/* -----------------------------------------------------------------------
+Blueprint CSS Framework 0.8
+http://blueprintcss.org
+* Copyright (c) 2007-Present. See LICENSE for more info.
+* See README for instructions on how to use Blueprint.
+* For credits and origins, see AUTHORS.
+* This is a compressed file. See the sources in the 'src' directory.
+----------------------------------------------------------------------- */
+/* print.css */
+body {line-height:1.5;font-family:"Helvetica Neue", Arial, Helvetica, sans-serif;color:#000;background:none;font-size:10pt;}
+.container {background:none;}
+hr {background:#ccc;color:#ccc;width:100%;height:2px;margin:2em 0;padding:0;border:none;}
+hr.space {background:#fff;color:#fff;}
+h1, h2, h3, h4, h5, h6 {font-family:"Helvetica Neue", Arial, "Lucida Grande", sans-serif;}
+code {font:.9em "Courier New", Monaco, Courier, monospace;}
+img {margin:1.5em 1.5em 1.5em 0; max-width: 100%; /* not working in IE6*/}
+a img {border:none; max-width: 100%; /* not working in IE6*/}
+p img.top {margin-top:0;}
+blockquote {margin:1.5em;padding:1em;font-style:italic;font-size:.9em;}
+.small {font-size:.9em;}
+.large {font-size:1.1em;}
+.quiet {color:#999;}
+.hide {display:none;}
+a:link, a:visited {background:transparent;font-weight:700;text-decoration:underline;}
+a:link:after, a:visited:after {font-size:90%;}
+/* LAYOUT */
+body {
+background: #131c23;
+}
+#wrapper {
+}
+#container {
+background: url(http://4.bp.blogspot.com/_yPlAAAH9bEo/TBIMr_NQf2I/AAAAAAAAC2A/QuLk4HKFEOw/s1600/container-top-line.png) left 16px repeat-x;
+}
+#contentwrap {
+background: url(http://3.bp.blogspot.com/_yPlAAAH9bEo/TBIMzFLyHoI/AAAAAAAAC2I/kmtYUkxbwhk/s1600/contentwrap-background.png) top left repeat-y;
+border-bottom: 2px solid #fff;
+}
+a {
+color: #a32b06;
+}
+a:hover {
+color: #f03900;
+}
+/* HEADER */
+#header {
+height: 120px;
+}
+#header h1 {
+margin-bottom: 0px !important;
+padding: 10px 0 0 0;
+font-weight: normal;
+font-family: Arial, Helvetica, Sans-serif;
+font-weight: bold;
+font-size: 10px;
+}
+#header h1 a, #header h1 a:visited {
+color: #cfc3af;
+text-decoration: none;
+}
+#header h2 {
+color: #848c92;
+font-size: 11px;
+font-family: Arial, Helvetica, Sans-serif;
+}
+.logoimg {
+margin-top: 24px;
+}
+/* NAVIGATION MENUS */
+#pagemenucontainer {
+height: 28px;
+float: right;
+margin: 10px 10px 0 0;
+background: #131c23;
+padding: 0 6px;
+}
+#pagemenu {
+height: 28px;
+float: right;
+}
+#pagemenu, #pagemenu ul {
+padding: 0;
+margin: 0;
+list-style: none;
+line-height: 1;
+}
+#pagemenu {
+}
+#pagemenu ul {
+float: left;
+list-style: none;
+margin: 0px 0px 0px 0px;
+padding: 0px
+}
+#pagemenu li {
+float: left;
+list-style: none;
+margin: 0px;
+padding: 0;
+}
+#pagemenu ul li {
+list-style: none;
+margin: 0px;
+padding: 0;
+}
+#pagemenu li a, #pagemenu li a:link {
+color: #fff;
+display: block;
+margin: 0 0 0 6px;
+padding: 5px 12px;
+text-decoration: none;
+text-transform: uppercase;
+font-size: 11px;
+font-weight: bold;
+font-family: Arial, Helvetica, sans-serif;
+}
+#pagemenu li a:hover, #pagemenu li a:active{
+color: #fff;
+display: block;
+text-decoration: none;
+background: #a32b06;
+}
+#pagemenu  li.current_page_item a {
+color:#fff;
+background: #a32b06;
+}
+#pagemenu li:hover, #pagemenu li.sfhover {
+position: static;
+}
+.topleft {
+text-align: left;
+margin: 14px 0 0 10px;
+}
+.navcontainer {
+height: 34px;
+background: url(http://4.bp.blogspot.com/_yPlAAAH9bEo/TBIM8pSlD4I/AAAAAAAAC2Q/jMIBols6OEE/s1600/nav-wrapper.png) left top repeat-x;
+margin-bottom: 10px;
+}
+#nav {
+height: 34px;
+}
+#nav, #nav ul {
+padding: 0;
+margin: 0;
+list-style: none;
+line-height: 1;
+}
+#nav {
+margin-bottom: 1px;
+}
+#nav ul {
+float: left;
+list-style: none;
+margin: 0px 0px 0px 0px;
+padding: 0px;
+}
+#nav li {
+float: left;
+list-style: none;
+margin: 0px;
+padding: 0px;
+}
+#nav ul li {
+list-style: none;
+margin: 0px;
+padding: 0px;
+}
+#nav li a, #nav li a:link {
+color: #131c23;
+display: block;
+margin: 0 1px 0px 0;
+padding: 11px 15px;
+text-decoration: none;
+font-size: 11px;
+font-weight: bold;
+text-transform: uppercase;
+background: url(http://2.bp.blogspot.com/_yPlAAAH9bEo/TBINE2Ta7vI/AAAAAAAAC2Y/yDaLY2PbzE4/s1600/nav-background.png) top left repeat-x;
+text-shadow: 0 1px 0 #c5c0b4;
+}
+#nav li a:hover, #nav li a:active {
+color: #131c23;
+display: block;
+text-decoration: none;
+background: url(http://4.bp.blogspot.com/_yPlAAAH9bEo/TBINM5DsFLI/AAAAAAAAC2g/u099MPPZoFw/s1600/nav-background-hover.png) top left repeat-x;
+}
+#nav  li.current-cat a {
+color:#131c23;
+background: url(http://4.bp.blogspot.com/_yPlAAAH9bEo/TBINM5DsFLI/AAAAAAAAC2g/u099MPPZoFw/s1600/nav-background-hover.png) top left repeat-x;
+}
+#nav li:hover, #nav li.sfhover {
+position: static;
+}
+/* CONTENT */
+#content {
+padding: 15px;
+}
+pre { overflow: auto;
+width: 470px;
+}
+.post {
+padding-bottom: 15px;
+margin-bottom: 15px;
+border-bottom: 1px solid #ccc;
+}
+.post p {
+margin-bottom: 10px;
+}
+.title {
+margin: 0 0 8px 0;
+padding: 0px;
+line-height: 22px;
+font-family: Arial, Helvetica, Sans-serif;
+font-weight: bold;
+color: #343434;
+}
+.title a {
+text-decoration: none;
+color: #343434;
+}
+.title a:hover {
+text-decoration: none;
+color: #f16b01;
+}
+.pagetitle {
+margin-bottom: 20px;
+line-height: 11px;
+font-family: Arial, Helvetica, Sans-serif;
+text-decoration: underline;
+}
+.readmorecontent {
+text-align: right;
+}
+a.readmore {
+padding: 4px 15px;
+text-decoration: none;
+font-size: 12px;
+background: #3a3a3a;
+color: #fff;
+}
+a.readmore:hover {
+background: #f26b01;
+color: #fff;
+}
+.postdate {
+font-size: 11px;
+padding: 2px 0px;
+font-family: Arial, Verdana;
+color: #5b5b5b;
+}
+.postmeta {
+font-size: 11px;
+padding: 2px 4px;
+font-family: Arial, Verdana;
+}
+.postdate img, .postmeta img {
+border: none;
+vertical-align: middle;
+margin:2px;
+}
+.entry {
+text-align: justify;
+line-height: 20px;
+padding-top: 8px;
+font-family: Arial, Verdana;
+font-size: 14px;
+}
+.navigation {
+padding: 10px 0;
+}
+blockquote {
+overflow: hidden;
+padding-left: 9px;
+font-style: italic;
+color: #666;
+border-left: 3px solid #CADAE7;
+}
+.post img {
+max-width: 680px;
+}
+img.wp-smiley {
+max-height: 12px;
+margin: 0;
+padding: 0;
+border: none;
+}
+.aligncenter,
+div.aligncenter {
+display: block;
+margin-left: auto;
+margin-right: auto;
+}
+.alignleft {
+float: left;
+}
+.alignright {
+float: right;
+}
+.wp-caption {
+border: 1px solid #ddd;
+text-align: center;
+background-color: #f3f3f3;
+padding-top: 4px;
+margin: 10px;
+/* optional rounded corners for browsers that support it */
+-moz-border-radius: 3px;
+-khtml-border-radius: 3px;
+-webkit-border-radius: 3px;
+border-radius: 3px;
+}
+.wp-caption img {
+margin: 0;
+padding: 0;
+border: 0 none;
+}
+.wp-caption p.wp-caption-text {
+font-size: 11px;
+line-height: 17px;
+padding: 0 4px 5px;
+margin: 0;
+}
+/* wp-pagenavi */
+.wp-pagenavi a, .wp-pagenavi a:link, .wp-pagenavi a:active {
+color: #686868 !important;
+background:#dfdfdf !important;
+border: 1px solid #989898 !important;
+font-size: 15px !important;
+padding:  4px 8px !important;
+}
+.wp-pagenavi span.current {
+color: #434343 !important;
+background:#fff !important;
+border: 1px solid #b6b5b5 !important;
+font-size: 15px !important;
+padding:  4px 8px !important;
+font-weight: bold;
+}
+.wp-pagenavi a:hover {
+color: #494949 !important;
+background:#dfdfdf !important;
+border: 1px solid #626262 !important;
+}
+.wp-pagenavi span.pages {
+color: #676767 !important;
+background:#fff !important;
+border: 1px solid #b6b5b5 !important;
+font-size: 15px !important;
+padding:  4px 8px !important;
+}
+.wp-pagenavi span.extend {
+background:transparent !important;
+font-size: 15px !important;
+padding:  4px 8px !important;
+color: #676767 !important;
+background:#fff !important;
+border: 1px solid #b6b5b5 !important;
+font-weight: bold;
+}
+/* SIDEBAR(S) */
+.sidebaradbox {
+margin-top: 5px;
+text-align:center;
+}
+.ad125 {
+margin: 10px;
+}
+.sidebar {
+margin: 0 0 10px 0;
+color: #131c23;
+}
+.sidebar-right {
+margin: 0 10px 0 0;
+}
+.sidebar-left {
+margin: 0 0 0 10px
+}
+.sidebar a {
+text-decoration: none;
+color: #131c23;
+}
+.sidebar a:hover {
+text-decoration: underline;
+color:#d03202;
+}
+#search {
+border: 0;
+height: 30px;
+padding: 0;
+background: #d5d3cf;
+text-align: right;
+border: 1px solid #edece9;
+}
+#search input {
+border: 0;
+background: none;
+color: #938e85;
+}
+#s {
+width: 140px;
+padding: 4px;
+margin:3px 0 0 0;
+background: none;
+}
+#topsearch 	#s {
+width: 140px;
+}
+#topsearch #search {
+margin: 15px 0 0 0;
+}
+.sidebar h2 {
+margin: 10px 0 0 0;
+padding: 8px 0 12px 14px;
+background: #a32b06 url(http://3.bp.blogspot.com/_yPlAAAH9bEo/TBINyfcxnUI/AAAAAAAAC2o/CnUwsAK1wOQ/s1600/sidebar-tab.png) left bottom no-repeat;
+font-size: 15px;
+line-height: 15px;
+font-family: Arial, Helvetica, Sans-serif;
+font-weight: bold;
+text-transform: uppercase;
+color: #fff;
+text-shadow: 0 1px 0 #782207;
+}
+.sidebar ul {
+list-style-type: none;
+margin: 0px 0px 10px 0px;
+padding: 0px;
+}
+.sidebar ul li {
+list-style-type: none;
+margin: 0px 0px 5px 0px;
+padding: 0px;
+}
+.sidebar ul ul {
+list-style-type: none;
+margin: 0px;
+padding: 0;
+}
+.sidebar ul li ul li, .sidebar ul li  {
+padding: 6px 0px 6px 9px;
+margin: 0;
+background: url(http://3.bp.blogspot.com/_yPlAAAH9bEo/TBIN6b_xaaI/AAAAAAAAC2w/pMNciIUJjRw/s1600/bullet.png) left 12px no-repeat;
+}
+/* FOOTER */
+#footer {
+background: #b7ae9e;
+padding: 22px;
+text-align: center;
+color: #131c23;
+font-size: 13px;
+margin-top: 15px;
+}
+#footer a {
+color: #131c23;
+}
+#footer a:hover {
+text-decoration: none;
+color: #131c23;
+}
+#footer2 {
+color: #a2a6aa;
+font-size: 11px;
+text-align: center;
+padding: 10px;
+}
+#footer2 a {
+color: #a2a6aa;
+text-decoration: none;
+}
+/* COMMENTS */
+#comments h3 {
+margin-bottom: 10px;
+}
+#commentform input {
+width: 170px;
+padding: 2px;
+margin: 5px 5px 1px 0;
+}
+#commentform {
+margin: 5px 10px 0 0;
+}
+#commentform textarea {
+width: 100%;
+padding: 2px;
+}
+#respond:after {
+content: ".";
+display: block;
+height: 0;
+clear: both;
+visibility: hidden;
+}
+#commentform #submit {
+margin: 0 0 5px auto;
+float: right;
+}
+.alt {
+margin: 0;
+padding: 10px;
+}
+.commentlist {
+padding: 0;
+text-align: justify;
+}
+.commentlist li {
+margin: 15px 0 10px;
+padding: 5px 5px 10px 10px;
+list-style: none;
+}
+.commentlist li ul li {
+margin-right: -5px;
+margin-left: 10px;
+}
+.commentlist p {
+margin: 10px 5px 10px 0;
+}
+.children { padding: 0; }
+#commentform p {
+margin: 5px 0;
+}
+.nocomments {
+text-align: center;
+margin: 0;
+padding: 0;
+}
+.commentmetadata {
+margin: 0;
+display: block;
+}
+.post_thumbnail {
+padding: 6px;
+border: 1px solid #ccc;
+margin: 0 10px 10px 0;
+}
+.showpageArea a {
+text-decoration:underline;
+}
+.showpageNum a {
+text-decoration:none;
+border: 1px solid #cccccc;
+margin:0 3px;
+padding:3px;
+}
+.showpageNum a:hover {
+border: 1px solid #cccccc;
+background-color:#cccccc;
+}
+.showpagePoint {
+color:#333;
+text-decoration:none;
+border: 1px solid #cccccc;
+background: #cccccc;
+margin:0 3px;
+padding:3px;
+}
+.showpageOf {
+text-decoration:none;
+padding:3px;
+margin: 0 3px 0 0;
+}
+.showpage a {
+text-decoration:none;
+border: 1px solid #cccccc;
+padding:3px;
+}
+.showpage a:hover {
+text-decoration:none;
+}
+.showpageNum a:link,.showpage a:link {
+text-decoration:none;
+color:#333333;
+}
+
+--></style>
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-18238711-2']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+
+</script>
+<!--Related Posts Scripts and Styles Start-->
+<!--Remove-->
+<style type="text/css">
+#related-posts {
+float:center;
+text-transform:none;
+height:100%;
+min-height:100%;
+padding-top:5px;
+padding-left:5px;
+}
+#related-posts .widget{
+padding-left:6px;
+margin-bottom:10px;
+
+}
+#related-posts .widget h2, #related-posts h2{
+font-size: 1.6em;
+font-weight: bold;
+color: black;
+font-family: Georgia, &#8220;Times New Roman&#8221;, Times, serif;
+margin-bottom: 0.75em;
+margin-top: 0em;
+padding-top: 0em;
+}
+#related-posts a{
+color:blue;
+}
+#related-posts a:hover{
+color:blue;
+}
+#related-posts ul{
+list-style-type:none;
+margin:0 0 0px 0;
+padding:0px;
+text-decoration:bold;
+font-size:15px;
+text-color:#000000
+}
+#related-posts ul li{
+background:transparent url(http://2.bp.blogspot.com/_u4gySN2ZgqE/SnZhv_C6bTI/AAAAAAAAAl4/Rozt7UhvgOo/s200/greentickbullet.png) no-repeat ;
+display:block;
+list-style-type:none;
+margin-bottom: 13px;
+padding-left: 30px;
+padding-top:0px;}
+</style>
+<script type="text/javascript">
+var relatedpoststitle=" Article Similaire :";
+</script>
+<script src="./UML-ApplicationContrôleAccèsAunBâtiment_files/related-posts-for-blogger.js" type="text/javascript"></script>
+<!--Remove-->
+<!--Related Posts Scripts and Styles End-->
+<script type="text/javascript">
+function reFresh() {
+    window.document.getElementById('frame1').src = window.document.getElementById('frame1').src;
+}
+window.setInterval("reFresh()",10000);
+</script>
+<script type="text/javascript">var a=navigator,b="userAgent",c="indexOf",f="&m=1",g="(^|&)m=",h="?",i="?m=1";function j(){var d=window.location.href,e=d.split(h);switch(e.length){case 1:return d+i;case 2:return 0<=e[1].search(g)?null:d+f;default:return null}}if(-1!=a[b][c]("Mobile")&&-1!=a[b][c]("WebKit")&&-1==a[b][c]("iPad")||-1!=a[b][c]("Opera Mini")||-1!=a[b][c]("IEMobile")){var k=j();k&&window.location.replace(k)};
+</script><script type="text/javascript">
+if (window.jstiming) window.jstiming.load.tick('headEnd');
+</script><script type="text/javascript" src="./UML-ApplicationContrôleAccèsAunBâtiment_files/google_top.js"></script></head>
+<body>
+<div class="navbar section" id="navbar"><div class="widget Navbar" id="Navbar1"><script type="text/javascript">
+    function setAttributeOnload(object, attribute, val) {
+      if(window.addEventListener) {
+        window.addEventListener('load',
+          function(){ object[attribute] = val; }, false);
+      } else {
+        window.attachEvent('onload', function(){ object[attribute] = val; });
+      }
+    }
+  </script>
+<iframe src="./UML-ApplicationContrôleAccèsAunBâtiment_files/navbar.htm" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" height="30px" width="100%" id="navbar-iframe" allowtransparency="true" title="Navigation et recherche Blogger"></iframe>
+<div></div><script type="text/javascript">
+(function() {
+var script = document.createElement('script');
+script.type = 'text/javascript';
+script.src = '//pagead2.googlesyndication.com/pagead/js/google_top.js';
+var head = document.getElementsByTagName('head')[0];
+if (head) {
+head.appendChild(script);
+}})();
+</script>
+</div></div>
+<div id="wrapper">
+<div class="container" id="container">
+<div class="span-3">
+<div class="topleft">
+<a href="http://mrproof.blogspot.com/feeds/posts/default/"><img src="./UML-ApplicationContrôleAccèsAunBâtiment_files/rss.png" style="margin:0 2px 0 0; vertical-align:top;"></a>
+<a href="http://twitter.com/Your%20Twitter%20Name" title="Follow me!"><img src="./UML-ApplicationContrôleAccèsAunBâtiment_files/twitter.png" style="margin:0 2px 0 0; vertical-align:top;" title="Follow me!"></a>
+</div></div>
+<div class="span-21 last">
+<div id="pagemenucontainer">
+<ul id="pagemenu">
+<li class="current_page_item"><a href="http://mrproof.blogspot.com/">Home</a></li>
+<li class="page_item page-item-64"><a href="http://mrproof.blogspot.com/2010/09/modelisation-objet-avec-uml-etude-de_5404.html#" title="About">About</a></li>
+<li class="page_item page-item-64"><a href="http://mrproof.blogspot.com/p/contactez-nous.html">CONTACTEZ-NOUS</a></li>
+</ul>
+</div></div>
+<div class="span-24" id="header">
+<div class="span-12 last">
+<table border="0" cellpadding="10">
+<tbody><tr>
+<td>
+<!-- BEGIN STANDARD TAG - 728 x 90 - mrproof.blogspot.com: Run-of-site - DO NOT MODIFY -->
+<iframe frameborder="0" marginwidth="0" marginheight="0" scrolling="NO" width="728" height="90" src="about:blank"></iframe>
+<!-- END TAG -->
+
+</td>
+<td>
+<a href="http://tvmrproof.blogspot.com/" title="TvMrProof"><img src="./UML-ApplicationContrôleAccèsAunBâtiment_files/tvproofptitcarre.png"></a>
+</td>
+</tr>
+</tbody></table>
+</div>
+</div>
+<div class="span-23">
+<div class="navcontainer">
+<ul id="nav">
+<li class="current-cat">
+<a href="http://mrproof.blogspot.com/">Home</a></li>
+<li class="current-cat">
+<a href="http://tvmrproof.blogspot.com/">TvMrProof : trouvez toutes les vidéos de formation gratuitement </a></li>
+</ul>
+</div></div>
+<!-- Content -->
+<div class="span-24" id="contentwrap">
+<!-- Sidebar 1 -->
+<div class="span-5">
+<div class="sidebar sidebar-left"><ul>
+<div class="section" id="sidebar1"><div class="widget HTML" id="HTML10">
+<div class="widget-content">
+<script type="text/javascript">
+	var advst_zoneid = 36292;
+	var advst_width = 160;
+	var advst_height = 600;
+	var advst_border_style = "solid";
+	var advst_border_color = "000000";
+	var advst_title_color = "336699";
+	var advst_title_bgcolor = "FFFFFF";
+	var advst_text_color = "000000";
+	var advst_text_bgcolor = "FFFFFF";
+	var advst_url_color = "008000";
+	var advst_url_bgcolor = "FFFFFF";
+	var advst_page_scan = 1;
+	var advst_withpos = 1;
+	var advst_parrainage = "1";
+	var advst_parrainage_style = "1";
+	var advst_parrainage_position = "h";
+</script>
+<script type="text/javascript" src="./UML-ApplicationContrôleAccèsAunBâtiment_files/advst_p.php"></script><img src="./UML-ApplicationContrôleAccèsAunBâtiment_files/saved_resource" width="0" height="0" alt="" style="position:absolute;width:0px;height:0px;"><script type="text/javascript" src="./UML-ApplicationContrôleAccèsAunBâtiment_files/adjs2.php"></script></div></div></div></ul></div></div></div></div></div></body></html>

@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<!-- saved from url=(0079)http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-2 -->
+<html lang="fr" xmlns:og="http://ogp.me/ns#"><head><meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+	<meta charset="iso-8859-1">
+	<title>UML 2 - de l'apprentissage à la pratique</title>
+	<meta name="generator" content="developpez-com">
+	<meta name="description" content="UML 2 - de l&#39;apprentissage à la pratique">
+	<meta name="keywords" content="uml, modélisation, objet, diagramme, classe, état-transition, activité, interaction, composants, déploiement">
+	<script type="text/javascript" async="" src="./UML 2 - diagramme d'activité_files/ga.js"></script><script type="text/javascript" src="./UML 2 - diagramme d'activité_files/jquery-1.7.2.js"></script>
+	<script type="text/javascript" src="./UML 2 - diagramme d'activité_files/saved_resource"></script>
+	<link rel="shortcut icon" type="image/x-icon" href="http://laurent-audibert.developpez.com/template/favicon.ico">
+	<link rel="image_src" href="http://www.developpez.com/facebook-icon.png">
+	<link rel="stylesheet" type="text/css" href="./UML 2 - diagramme d'activité_files/gabarit0.css">
+	<link rel="stylesheet" type="text/css" media="print" href="./UML 2 - diagramme d'activité_files/printer.css">
+	<link rel="stylesheet" type="text/css" media="screen" href="./UML 2 - diagramme d'activité_files/developpez-kit-generation.css">
+	<link rel="stylesheet" type="text/css" media="screen" href="./UML 2 - diagramme d'activité_files/code.css">
+	<link rel="stylesheet" type="text/css" media="screen" href="./UML 2 - diagramme d'activité_files/lightbox.2.51.css">
+	<script type="text/javascript" src="./UML 2 - diagramme d'activité_files/developpez-kit-generation.js"></script>
+	<script type="text/javascript" src="./UML 2 - diagramme d'activité_files/lightbox.2.51.js"></script>
+	<script type="text/javascript" src="./UML 2 - diagramme d'activité_files/fonctions-kit.js"></script>
+	<meta name="author" content="Laurent AUDIBERT">
+	<!--[if lt IE 7]>
+	<script src="/template/ie7/IE7.js" type="text/javascript"></script>
+	<![endif]-->
+
+	<!--[if IE 6]>
+	<link rel="stylesheet" type="text/css" href="/template/gabarit-ie6.css" />
+	<![endif]-->
+
+	<!--[if IE 7]>
+	<link rel="stylesheet" type="text/css" href="/template/gabarit-ie7.css" />
+	<![endif]-->
+
+	<!--[if IE 8]>
+	<link rel="stylesheet" type="text/css" href="/template/gabarit-ie8.css" />
+	<![endif]-->
+
+	<!--[if lt IE 9]>
+	<script type="text/javascript" src="/template/kit/html5_ie.js"></script>
+	<![endif]-->
+	<!--[if IE 9]><link rel="stylesheet" type="text/css" href="http://www.developpez.com/template/kit/ie9.css" /><![endif]-->
+	<!--[if IE 8]><link rel="stylesheet" type="text/css" href="http://www.developpez.com/template/kit/ie8.css" /><![endif]-->
+	<!--[if lt IE 9]><link rel="stylesheet" type="text/css" href="http://www.developpez.com/template/kit/ie.css" /><![endif]-->
+	<!--[if IE 7]><link rel="stylesheet" type="text/css" href="http://www.developpez.com/template/kit/ie7.css" /><![endif]-->
+	<!--[if lte IE 6]><link rel="stylesheet" type="text/css" href="http://www.developpez.com/template/kit/ie6.css" /><![endif]-->
+	<!--[if lt IE 9]><script type="text/javascript" src="http://www.developpez.com/template/kit/html5_ie.js"></script><![endif]-->
+
+<style type="text/css" id="hi-media-ut-style-collapsed-addons" class="hi-media-ut-style">.s1x1-1 div,.sSUxSU-1 div,.s0x0-1 div,.s1x1-2 div,.sSUxSU-2 div,.s0x0-2 div,.s1x1-3 div,.sSUxSU-3 div,.s0x0-3 div,.s1x1-4 div,.sSUxSU-4 div,.s0x0-4 div,.s1x1-5 div,.sSUxSU-5 div,.s0x0-5 div,.s1x1-6 div,.sSUxSU-6 div,.s0x0-6 div {height:0;width:0}</style></head>
+<body>
+<header class="layout">
+
+<div id="quicknav">
+	<div id="quicksearch">
+		<form method="get" action="http://www.developpez.com/recherche/" id="cse-search-box">
+			<p>
+				<input type="text" name="q" id="recherche_g" style="border: 1px solid rgb(126, 157, 185); padding: 2px; background: url(http://www.google.com/cse/intl/fr/images/google_custom_search_watermark.gif) 0% 50% no-repeat rgb(255, 255, 255);">
+				<input type="image" name="sa" id="recherche_submit" alt="Go" title="Rechercher" src="./UML 2 - diagramme d'activité_files/go-gray.png">
+				<input type="hidden" name="cx" value="006424388311999799839:-31tnf0iuqy">
+				<input type="hidden" name="cof" value="FORID:9">
+				<input type="hidden" name="ie" value="ISO-8859-1">
+			</p>
+		<input name="siteurl" type="hidden" value="laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites"><input name="ref" type="hidden" value="www.google.fr/imgres?imgurl=http%3A%2F%2Flaurent-audibert.developpez.com%2FCours-UML%2Fimages%2Ffig6_11.png&amp;imgrefurl=http%3A%2F%2Flaurent-audibert.developpez.com%2FCours-UML%2F%3Fpage%3Ddiagramme-activites&amp;h=639&amp;w=641&amp;tbnid=2y0ay6mHjs_nrM%3A&amp;zoom=1&amp;docid=5XsHB_-VfURhrM&amp;ei=PoazVKb3BMmxaeiUgeAD&amp;tbm=isch&amp;iact=rc&amp;uact=3&amp;dur=1&amp;page=1&amp;start=0&amp;ndsp=22&amp;ved=0CCIQrQMwAA"><input name="ss" type="hidden" value=""></form>
+		<script type="text/javascript" src="./UML 2 - diagramme d'activité_files/brand"></script>
+	</div>
+<nav>	<ul id="quicklinks">
+		<li class="first"><a href="http://www.developpez.net/forums/" title="">Forums</a></li>
+		<li><a href="http://general.developpez.com/cours/" title="">Tutoriels</a></li>
+		<li><a href="http://magazine.developpez.com/" title="">Magazine</a></li>
+		<li><a href="http://general.developpez.com/faq/" title="">FAQs</a></li>
+		<li><a href="http://blog.developpez.com/" title="">Blogs</a></li>
+		<li><a href="http://projets.developpez.com/" title="">Projets</a></li>
+		<li><a href="http://chat.developpez.com/" title="">Chat</a></li>
+		<li><a href="http://www.developpez.com/newsletter/">Newsletter</a></li>
+		<li><a href="http://etudes.developpez.com/">Études</a></li>
+		<li><a href="http://emploi.developpez.com/" title="">Emploi</a></li>
+		<li><a href="http://club.developpez.com/">Club</a></li>
+		<li><a href="http://club.developpez.com/contacts/" title="">Contacts</a></li>
+	</ul>
+</nav></div>
+<div style="position: relative; float: right; top: -2px; width: 728px; margin-top: 10px; text-align: right; background-color: #E1E1E2">
+<iframe width="728" height="90" style="border: 0px; display: none;" scrolling="no" seamless="seamless" src="./UML 2 - diagramme d'activité_files/extra.html" __idm_frm__="9"></iframe>
+<div id="p-developpez-com-uml-s728x90-1-269349812-target-wrapper" class="hi-media-ut-wrapper s728x90-1" style="position: static; top: auto; left: auto;"><span id="p-developpez-com-uml-s728x90-1-269349812-target" style="display: none;"></span><div id="div_adnxs_tag_303.9615065790713"><iframe width="728" height="90" id="adnxs_tag_303.9615065790713" name="adnxs_tag_303.9615065790713" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" border="0" allowtransparency="true" __idm_frm__="12" style="visibility: visible; width: 728px; height: 90px;"></iframe></div><div id="ph_adnxs_tag_303.9615065790713" style="width: 728px; height: 90px; display: none;"><iframe width="728px" height="90px" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" border="0" allowtransparency="true" style="visibility: hidden;"></iframe></div></div></div>
+
+	<div id="logo_dvp">
+		<a href="http://www.developpez.com/" title="Accueil Developpez.com">
+			<img src="./UML 2 - diagramme d'activité_files/logo.png" alt="">
+		</a>
+	</div>
+
+<nav id="gabarit">
+
+<div id="gabarit_tabmenu">
+	<div>&nbsp;</div>
+	<ul id="tabs">
+	<li class="item first">
+	
+	<a href="http://www.developpez.com/">
+		Accueil
+	<span class="tooltip">Actualités IT Pro</span>	</a>
+
+		</li>
+	<li class="item">
+	
+	<a href="http://alm.developpez.com/" class="selected">
+		ALM
+	<span class="tooltip">Cycle de vie du logiciel</span>	</a>
+
+	<ul class="submenu">
+		<li><a href="http://alm.developpez.com/">ALM</a></li>
+					<li>			<a href="http://merise.developpez.com/">Merise</a></li>
+					<li class="last">			<a href="http://uml.developpez.com/">UML</a></li>
+		
+			</ul>	</li>
+	<li class="item">
+	
+	<a href="http://java.developpez.com/">
+		Java
+	<span class="tooltip">Plateforme et langage Java</span>	</a>
+
+	<ul class="submenu">
+		<li><a href="http://java.developpez.com/">Java</a></li>
+					<li>			<a href="http://javaweb.developpez.com/">Java Web</a></li>
+					<li>			<a href="http://spring.developpez.com/">Spring</a></li>
+					<li>			<a href="http://android.developpez.com/">Android</a></li>
+					<li>			<a href="http://eclipse.developpez.com/">Eclipse</a></li>
+					<li class="last">			<a href="http://netbeans.developpez.com/">NetBeans</a></li>
+		
+			</ul>	</li>
+	<li class="item">
+	
+	<a href="http://dotnet.developpez.com/">
+		.NET
+	<span class="tooltip">Microsoft Framework .NET</span>	</a>
+
+	<ul class="submenu">
+		<li><a href="http://dotnet.developpez.com/">Microsoft DotNET</a></li>
+					<li>			<a href="http://dotnet.developpez.com/visual-studio/">Visual Studio</a></li>
+					<li>			<a href="http://dotnet.developpez.com/aspnet/">ASP.NET</a></li>
+					<li>			<a href="http://dotnet.developpez.com/csharp/">C#</a></li>
+					<li>			<a href="http://dotnet.developpez.com/vbnet/">VB.NET</a></li>
+					<li>			<a href="http://windowsphone.developpez.com/">Windows Phone</a></li>
+					<li class="last">			<a href="http://windows-azure.developpez.com/">Microsoft Azure</a></li>
+		
+			</ul>	</li>
+	<li class="item">
+	
+	<a href="http://web.developpez.com/">
+		Dév. Web
+	<span class="tooltip">Développement Web et Webmarketing</span>	</a>
+
+	<ul class="submenu">
+		<li><a href="http://web.developpez.com/">Développement Web</a></li>
+					<li>			<a href="http://ajax.developpez.com/">AJAX</a></li>
+					<li>			<a href="http://apache.developpez.com/">Apache</a></li>
+					<li>			<a href="http://asp.developpez.com/">ASP</a></li>
+					<li>			<a href="http://css.developpez.com/">CSS</a></li>
+					<li>			<a href="http://dart.developpez.com/">Dart</a></li>
+					<li>			<a href="http://flash.developpez.com/">Flash / Flex</a></li>
+					<li>			<a href="http://javascript.developpez.com/">JavaScript</a></li>
+					<li>			<a href="http://php.developpez.com/">PHP</a></li>
+					<li>			<a href="http://ruby.developpez.com/">Ruby &amp; Rails</a></li>
+					<li>			<a href="http://web-semantique.developpez.com/">Web sémantique</a></li>
+					<li>			<a href="http://webmarketing.developpez.com/">Webmarketing</a></li>
+					<li class="last">			<a href="http://xhtml.developpez.com/">(X)HTML</a></li>
+		
+			</ul>	</li>
+	<li class="item">
+	
+	<a href="http://edi.developpez.com/">
+		EDI
+	<span class="tooltip">Environnements de Développement Intégré</span>	</a>
+
+	<ul class="submenu">
+		<li><a href="http://edi.developpez.com/">EDI</a></li>
+					<li>			<a href="http://4d.developpez.com/">4D</a></li>
+					<li>			<a href="http://delphi.developpez.com/">Delphi</a></li>
+					<li>			<a href="http://eclipse.developpez.com/">Eclipse</a></li>
+					<li>			<a href="http://labview.developpez.com/">LabVIEW</a></li>
+					<li>			<a href="http://netbeans.developpez.com/">NetBeans</a></li>
+					<li>			<a href="http://matlab.developpez.com/">MATLAB</a></li>
+					<li>			<a href="http://scilab.developpez.com/">Scilab</a></li>
+					<li>			<a href="http://dotnet.developpez.com/visual-studio/">Visual Studio</a></li>
+					<li>			<a href="http://wind.developpez.com/">WinDev</a></li>
+					<li>			<a href="http://vb.developpez.com/">Visual Basic 6</a></li>
+					<li>			<a href="http://lazarus.developpez.com/">Lazarus</a></li>
+					<li class="last">			<a href="http://qt-creator.developpez.com/">Qt Creator</a></li>
+		
+			</ul>	</li>
+	<li class="item">
+	
+	<a href="http://programmation.developpez.com/">
+		Programmation
+	<span class="tooltip">Programmation et langages de programmation applicatifs</span>	</a>
+
+	<ul class="submenu">
+		<li><a href="http://programmation.developpez.com/">Programmation</a></li>
+					<li>			<a href="http://algo.developpez.com/">Débuter - Algorithmique</a></li>
+					<li>			<a href="http://jeux.developpez.com/">2D - 3D - Jeux</a></li>
+					<li>			<a href="http://asm.developpez.com/">Assembleur</a></li>
+					<li>			<a href="http://c.developpez.com/">C</a></li>
+					<li>			<a href="http://cpp.developpez.com/">C++</a></li>
+					<li>			<a href="http://go.developpez.com/">Go</a></li>
+					<li>			<a href="http://objective-c.developpez.com/">Objective C</a></li>
+					<li>			<a href="http://pascal.developpez.com/">Pascal</a></li>
+					<li>			<a href="http://perl.developpez.com/">Perl</a></li>
+					<li>			<a href="http://python.developpez.com/">Python</a></li>
+					<li>			<a href="http://qt.developpez.com/">Qt</a></li>
+					<li>			<a href="http://xml.developpez.com/">XML</a></li>
+					<li class="last">			<a href="http://general.developpez.com/cours/">Autres</a></li>
+		
+			</ul>	</li>
+	<li class="item">
+	
+	<a href="http://sgbd.developpez.com/">
+		SGBD
+	<span class="tooltip">Systèmes de Gestion de Bases de Données</span>	</a>
+
+	<ul class="submenu">
+		<li><a href="http://sgbd.developpez.com/">SGBD &amp; SQL</a></li>
+					<li>			<a href="http://4d.developpez.com/">4D</a></li>
+					<li>			<a href="http://access.developpez.com/">Access</a></li>
+					<li>			<a href="http://big-data.developpez.com/">Big Data</a></li>
+					<li>			<a href="http://db2.developpez.com/">DB2</a></li>
+					<li>			<a href="http://firebird.developpez.com/">Firebird</a></li>
+					<li>			<a href="http://interbase.developpez.com/">InterBase</a></li>
+					<li>			<a href="http://mysql.developpez.com/">MySQL</a></li>
+					<li>			<a href="http://nosql.developpez.com/">NoSQL</a></li>
+					<li>			<a href="http://postgresql.developpez.com/">PostgreSQL</a></li>
+					<li>			<a href="http://oracle.developpez.com/">Oracle</a></li>
+					<li>			<a href="http://sybase.developpez.com/">Sybase</a></li>
+					<li class="last">			<a href="http://sqlserver.developpez.com/">SQL-Server</a></li>
+		
+			</ul>	</li>
+	<li class="item">
+	
+	<a href="http://office.developpez.com/">
+		Office
+	<span class="tooltip">Bureautique pour l'entreprise</span>	</a>
+
+	<ul class="submenu">
+		<li><a href="http://office.developpez.com/">Microsoft Office</a></li>
+					<li>			<a href="http://access.developpez.com/">Access</a></li>
+					<li>			<a href="http://excel.developpez.com/">Excel</a></li>
+					<li>			<a href="http://word.developpez.com/">Word</a></li>
+					<li>			<a href="http://outlook.developpez.com/">Outlook</a></li>
+					<li>			<a href="http://powerpoint.developpez.com/">PowerPoint</a></li>
+					<li>			<a href="http://sharepoint.developpez.com/">SharePoint</a></li>
+					<li>			<a href="http://project.developpez.com/">Microsoft Project</a></li>
+					<li class="last">			<a href="http://openoffice-libreoffice.developpez.com/">OpenOffice &amp; LibreOffice</a></li>
+		
+			</ul>	</li>
+	<li class="item">
+	
+	<a href="http://solutions-entreprise.developpez.com/">
+		Solutions d'entreprise
+	<span class="tooltip">Autres logiciels pour l'entreprise</span>	</a>
+
+	<ul class="submenu">
+		<li><a href="http://solutions-entreprise.developpez.com/">Solutions d'entreprise</a></li>
+					<li>			<a href="http://big-data.developpez.com/">Big Data</a></li>
+					<li>			<a href="http://business-intelligence.developpez.com/">Business Intelligence</a></li>
+					<li>			<a href="http://solutions-entreprise.developpez.com/erp-pgi/presentation-erp-pgi/">ERP / PGI</a></li>
+					<li>			<a href="http://crm.developpez.com/">CRM</a></li>
+					<li>			<a href="http://sas.developpez.com/">SAS</a></li>
+					<li>			<a href="http://cloud-computing.developpez.com/">Cloud Computing</a></li>
+					<li>			<a href="http://sap.developpez.com/">SAP</a></li>
+					<li>			<a href="http://www.developpez.net/forums/f1664/systemes/windows/windows-serveur/biztalk-server/">Microsoft BizTalk Server</a></li>
+					<li class="last">			<a href="http://talend.developpez.com/">Talend</a></li>
+		
+			</ul>	</li>
+	<li class="item">
+	
+	<a href="http://applications.developpez.com/">
+		Applications
+	<span class="tooltip">Applications logicielles</span>	</a>
+
+	<ul class="submenu">
+		<li><a href="http://applications.developpez.com/">Applications</a></li>
+					<li>			<a href="http://open-source.developpez.com/">Libres &amp; Open Source</a></li>
+					<li>			<a href="http://openoffice-libreoffice.developpez.com/">OpenOffice &amp; LibreOffice</a></li>
+					<li class="last">			<a href="http://portail-projets.developpez.com/">Projets</a></li>
+		
+			</ul>	</li>
+	<li class="item prelast">
+	
+	<a href="http://mobiles.developpez.com/">
+		Mobiles
+	<span class="tooltip">Logiciels et matériels mobiles</span>	</a>
+
+	<ul class="submenu">
+		<li><a href="http://mobiles.developpez.com/">Mobiles</a></li>
+					<li>			<a href="http://android.developpez.com/">Android</a></li>
+					<li>			<a href="http://ios.developpez.com/">iOS</a></li>
+					<li class="last">			<a href="http://windowsphone.developpez.com/">Windows Phone</a></li>
+		
+			</ul>	</li>
+	<li class="item last">
+	
+	<a href="http://systeme.developpez.com/">
+		Systèmes
+	<span class="tooltip">Logiciels et matériels systèmes</span>	</a>
+
+	<ul class="submenu">
+		<li><a href="http://systeme.developpez.com/">Systèmes</a></li>
+					<li>			<a href="http://windows.developpez.com/">Windows</a></li>
+					<li>			<a href="http://linux.developpez.com/">Linux</a></li>
+					<li>			<a href="http://securite.developpez.com/">Sécurité</a></li>
+					<li>			<a href="http://hardware.developpez.com/">PC</a></li>
+					<li>			<a href="http://mac.developpez.com/">Mac</a></li>
+					<li>			<a href="http://reseau.developpez.com/">Réseau</a></li>
+					<li>			<a href="http://green-it.developpez.com/">Green IT</a></li>
+					<li>			<a href="http://virtualisation.developpez.com/">Virtualisation</a></li>
+					<li class="last">			<a href="http://embarque.developpez.com/">Systèmes Embarqués</a></li>
+		
+			</ul>	</li>
+	</ul>
+</div>
+
+	<div id="gabarit_topicmenu">
+		<div>&nbsp;</div>
+		<ul id="topics">
+												<li>
+								<span><strong><a href="http://alm.developpez.com/">ALM</a></strong></span></li>
+															<li>
+								<span><strong><a href="http://merise.developpez.com/">Merise</a></strong></span>
+				</li>
+												<li class="selected">
+								<span><strong><a href="http://uml.developpez.com/">UML</a></strong></span>
+				</li>
+					</ul>
+	</div>
+
+<div id="gabarit_resourcemenu">
+	<div id="gabarit_resourcemenu_left">&nbsp;</div>
+	<div id="gabarit_resourcemenu_right">&nbsp;</div>
+	
+	<div id="facebook_bloc">
+		<a href="http://www.facebook.com/pages/UML/118650264817555" target="_blank"><img src="./UML 2 - diagramme d'activité_files/facebook.png" alt="Facebook" title="Retrouver Developpez sur Facebook"></a>
+	</div>
+	<div id="twitter_bloc">
+		<a href="http://twitter.com/#!/UML_DVP/" target="_blank"><img src="./UML 2 - diagramme d'activité_files/twitter.png" alt="Twitter" title="Retrouver Developpez sur Twitter"></a>
+	</div>
+	<div id="rss_syndication">
+		<a href="http://uml.developpez.com/index/rss" target="_blank"><img src="./UML 2 - diagramme d'activité_files/rss.png" alt="RSS" title="Flux RSS"></a>
+	</div>
+	<ul id="resources">		<li><span><strong><a href="http://uml.developpez.com/">ACCUEIL UML</a></strong></span></li>
+			<li><span><strong><a href="http://www.developpez.net/forums/f253/general-developpement/conception/modelisation/uml/">FORUM UML</a></strong></span></li>
+			<li><span><strong><a href="http://uml.developpez.com/faq/">F.A.Q UML</a></strong></span></li>
+			<li><span><strong><a href="http://uml.developpez.com/cours/">TUTORIELS UML</a></strong></span></li>
+			<li><span><strong><a href="http://uml.developpez.com/livres/">LIVRES UML</a></strong></span></li>
+			<li><span><strong><a href="http://uml.developpez.com/telecharger/index/categorie/449/UML">OUTILS UML</a></strong></span></li>
+	</ul>
+</div>
+</nav>
+</header>
+
+<section class="layout">
+	<div id="shadow1">
+		<div id="shadow2">
+			<div class="contenuPage">		<article class="ArticleComplet" itemscope="" itemtype="http://schema.org/Article" style="margin: 0px 20px;">
+<meta itemprop="genre" content="informatique">
+<meta itemprop="inLanguage" content="fr-FR">
+		
+<header class="EnteteTitres">
+<h1 class="titre-article" itemprop="name">UML 2</h1>
+<h2 class="soustitre-article">
+    <b>De l'apprentissage à la pratique</b>
+  </h2>
+</header><nav class="nav-sommaire ArticleHorsLigne" style="height: 398px;"><header><h1 class="TitreHeader StopArrondi ToggleGecko">Table des matières<img class="ToggleImgPlier" title="Plier" alt="Plier" src="./UML 2 - diagramme d'activité_files/fleche-haut-bleue.gif"><img class="ToggleImgDeplier" title="Déplier" alt="Déplier" style="display:none;" src="./UML 2 - diagramme d'activité_files/fleche-bas-bleue.gif"></h1></header><ul id="nav_sommaire_ul_principal" class="nav-sommaire-ul" style="overflow-y: scroll; height: 348px;">
+  
+	
+  
+  
+  
+  
+  
+  
+  <li><a class="summaryIndent0" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6">6. Chapitre 6 Diagramme d'activités (Activity diagram)</a><ul class="nav-sommaire-ul Indentation6">
+      
+      <li><a class="summaryIndent1" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-1">6-1. Introduction au formalisme</a><ul class="nav-sommaire-ul Indentation6-1">
+        
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-1-1">6-1-1. Présentation</a></li>
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-1-2">6-1-2. Utilisation courante</a></li>
+      </ul></li>
+      <li><a class="summaryIndent1" href="./UML 2 - diagramme d'activité_files/UML 2 - diagramme d'activité.html">6-2. Activité et Transition</a><ul class="nav-sommaire-ul Indentation6-2">
+        
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-2-1">6-2-1. Action (action)</a></li>
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-2-2">6-2-2. Activité (activity)</a></li>
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-2-3">6-2-3. Groupe d'activités (activity group)</a></li>
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-2-4">6-2-4. Nœud d'activité (activity node)</a></li>
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-2-5">6-2-5. Transition</a></li>
+      </ul></li>
+      <li><a class="summaryIndent1" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-3">6-3. Nœud exécutable (executable node)</a><ul class="nav-sommaire-ul Indentation6-3">
+        
+        
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-3-1">6-3-1. Nœud d'action</a></li>
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-3-2">6-3-2. Nœud d'activité structurée (structured activity node)</a></li>
+      </ul></li>
+      <li><a class="summaryIndent1" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-4">6-4. Nœud de contrôle (control node)</a><ul class="nav-sommaire-ul Indentation6-4">
+        
+        
+        
+        
+        
+        
+        
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-4-1">6-4-1. Nœud initial</a></li>
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-4-2">6-4-2. Nœud final</a><ul class="nav-sommaire-ul Indentation6-4-2">
+          
+          
+          <li><a class="summaryIndent3" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-4-2-a">6-4-2-a. Nœud de fin d'activité</a></li>
+          <li><a class="summaryIndent3" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-4-2-b">6-4-2-b. Nœud de fin de flot</a></li>
+        </ul></li>
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-4-3">6-4-3. Nœud de décision et de fusion</a><ul class="nav-sommaire-ul Indentation6-4-3">
+          
+          <li><a class="summaryIndent3" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-4-3-a">6-4-3-a. Nœud de décision (decision node)</a></li>
+          <li><a class="summaryIndent3" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-4-3-b">6-4-3-b. Nœud de fusion (merge node)</a></li>
+        </ul></li>
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-4-4">6-4-4. Nœud de bifurcation et d'union</a><ul class="nav-sommaire-ul Indentation6-4-4">
+          
+          <li><a class="summaryIndent3" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-4-4-a">6-4-4-a. Nœud de bifurcation ou de débranchement (fork node)</a></li>
+          <li><a class="summaryIndent3" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-4-4-b">6-4-4-b. Nœud d'union ou de jointure (join node)</a></li>
+        </ul></li>
+      </ul></li>
+      <li><a class="summaryIndent1" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-5">6-5. Nœud d'objet</a><ul class="nav-sommaire-ul Indentation6-5">
+        
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-5-1">6-5-1. Introduction</a></li>
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-5-2">6-5-2. Pin d'entrée ou de sortie</a></li>
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-5-3">6-5-3. Pin de valeur</a></li>
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-5-4">6-5-4. Flot d'objets</a></li>
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-5-5">6-5-5. Nœud tampon central</a></li>
+        <li><a class="summaryIndent2" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-5-6">6-5-6. Nœud de stockage des données </a></li>
+      </ul></li>
+      <li><a class="summaryIndent1" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-6">6-6. Partitions</a></li>
+      <li><a class="summaryIndent1" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-7">6-7. Exceptions </a></li>
+    </ul></li>
+  
+</ul></nav><section class="ArticleHorsLigne"><section class="articleBody" itemprop="articleBody" style="margin-left: 330px; margin-top: 0px; clear: none;"><div class="cachee"><div class="barreNavigation" style="margin-top: -25px;"><hr class="hr-separation"><a class="lientelechargement" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-etats-transitions"><img title="Page précédente" alt="précédent" src="./UML 2 - diagramme d'activité_files/kitprecedent.gif"></a><a class="lientelechargement" href="http://laurent-audibert.developpez.com/Cours-UML/"><img title="Revenir au sommaire" alt="sommaire" src="./UML 2 - diagramme d'activité_files/kitsommaire.gif"></a><a class="lientelechargement" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagrammes-interaction"><img alt="suivant" title="Page suivante" src="./UML 2 - diagramme d'activité_files/kitsuivant.gif"></a><hr class="hr-separation"></div></div>
+  
+	
+  
+  
+  
+  
+  
+  
+  
+		<h2 class="TitreSection1" id="L6">6. Chapitre 6 Diagramme d'activités (Activity diagram)<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h2><div class="BlocSection1">
+      
+      
+		<h3 class="TitreSection2" id="L6-1">6-1. Introduction au formalisme<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h3><div class="BlocSection2">
+        
+        
+		<h4 class="TitreSection3" id="L6-1-1">6-1-1. Présentation<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <p>Les diagrammes d'activités permettent de mettre l'accent sur les traitements. Ils sont donc particulièrement adaptés à la modélisation du cheminement de flots de contrôle et de flots de données. Ils permettent ainsi de représenter graphiquement le comportement d'une méthode ou le déroulement d'un cas d'utilisation.</p>
+          <p>Les diagrammes d'activités sont relativement proches des diagrammes d'états-transitions dans leur présentation, mais leur interprétation est sensiblement différente. Les diagrammes d'états-transitions sont orientés vers des systèmes réactifs, mais ils ne donnent pas une vision satisfaisante d'un traitement faisant intervenir plusieurs classeurs et doivent être complétés, par exemple, par des diagrammes de séquence. Au contraire, les diagrammes d'activités ne sont pas spécifiquement rattachés à un classeur particulier. On peut attacher un diagramme d'activités à n'importe quel élément de modélisation afin de visualiser, spécifier, construire ou documenter le comportement de cet élément.</p>
+          <p>La différence principale entre les diagrammes d'interaction et les diagrammes d'activités est que les premiers mettent l'accent sur le flot de contrôle d'un objet à l'autre, tandis que les seconds insistent sur le flot de contrôle d'une activité à l'autre.</p>
+        </div>
+        
+		<h4 class="TitreSection3" id="L6-1-2">6-1-2. Utilisation courante<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <p>Dans la phase de conception, les diagrammes d'activités sont particulièrement adaptés à la description des cas d'utilisation. Plus précisément, ils viennent illustrer et consolider la description textuelle des cas d'utilisation (cf. section <a class=" tooltip blue-tooltip lienArticle simple" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-cas-utilisation#L2-5-3">2.5.3<span>Description textuelle des cas d'utilisation</span></a>). De plus, leur représentation sous forme d'organigrammes les rend facilement intelligibles et beaucoup plus accessibles que les diagrammes d'états-transitions. On parle généralement dans ce cas de modélisation de <span class="italique">workflow</span>. On se concentre ici sur les activités telles que les voient les acteurs qui collaborent avec le système dans le cadre d'un processus métier. La modélisation du flot d'objets est souvent importante dans ce type d'utilisation des diagrammes d'activités.</p>
+          <p>Les diagrammes d'activités permettent de spécifier des traitements <span class="italique">a priori</span> séquentiels et offrent une vision très proche de celle des langages de programmation impératifs comme C++ ou Java. Ainsi, ils peuvent être utiles dans la phase de réalisation, car ils permettent une description si précise des opérations qu'elle autorise la génération automatique du code. La modélisation d'une opération peut toutefois être assimilée à une utilisation d'UML comme langage de programmation visuelle, ce qui n'est pas sa finalité. Il ne faut donc pas y avoir recours de manière systématique, mais la réserver à des opérations dont le comportement est complexe ou sensible.</p>
+        </div>
+      </div>
+      
+		<h3 class="TitreSection2" id="L6-2">6-2. Activité et Transition<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h3><div class="BlocSection2">
+        
+        
+		<h4 class="TitreSection3" id="L6-2-1">6-2-1. Action (action)<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <p>Une action est le plus petit traitement qui puisse être exprimé en UML. Une action a une incidence sur l'état du système ou en extrait une information. Les actions sont des étapes discrètes à partir desquelles se construisent les comportements. La notion d'action est à rapprocher de la notion d'instruction élémentaire d'un langage de programmation (comme C++ ou Java). Une action peut être, par exemple&nbsp;: </p>
+          <ul class="ListeDVP">
+            <li>une affectation de valeur à des attributs&nbsp;; </li>
+            <li>un accès à la valeur d'une propriété structurelle (attribut ou terminaison d'association)&nbsp;; </li>
+            <li>la création d'un nouvel objet ou lien&nbsp;; </li>
+            <li>un calcul arithmétique simple&nbsp;; </li>
+            <li>l'émission d'un signal&nbsp;; </li>
+            <li>la réception d'un signal&nbsp;; </li>
+            <li>… </li>
+          </ul>
+          <ul class="none">
+            <li>Nous décrivons ci-dessous les types d'actions les plus courants prédéfinis dans la notation UML. </li>
+          </ul>
+          <p>
+            <b>Action appeler (</b>
+            <span class="italique">
+              <b>call operation</b>
+            </span>
+            <b>) </b>
+          </p>
+          <ul class="none">
+            <li>L'action <span class="italique">call operation</span> correspond à l'invocation d'une opération sur un objet de manière synchrone ou asynchrone. Lorsque l'action est exécutée, les paramètres sont transmis à l'objet cible. Si l'appel est asynchrone, l'action est terminée et les éventuelles valeurs de retour seront ignorées. Si l'appel est synchrone, l'appelant est bloqué pendant l'exécution de l'opération et, le cas échéant, les valeurs de retour pourront être réceptionnées.</li>
+          </ul>
+          <p>
+            <b>Action comportement (</b>
+            <span class="italique">
+              <b>call behavior</b>
+            </span>
+            <b>) </b>
+          </p>
+          <ul class="none">
+            <li>L'action <span class="italique">call behavior</span> est une variante de l'action <span class="italique">call operation</span> car elle invoque directement une activité plutôt qu'une opération.</li>
+          </ul>
+          <p>
+            <b>Action envoyer (</b>
+            <span class="italique">
+              <b>send</b>
+            </span>
+            <b>) </b>
+          </p>
+          <ul class="none">
+            <li>Cette action crée un message et le transmet à un objet cible, où elle peut déclencher un comportement. Il s'agit d'un appel asynchrone (<span class="italique">i.e.</span> qui ne bloque pas l'objet appelant) bien adapté à l'envoi de signaux (<span class="italique">send signal</span>).</li>
+          </ul>
+          <p>
+            <b>Action accepter événement (</b>
+            <span class="italique">
+              <b>accept event</b>
+            </span>
+            <b>) </b>
+          </p>
+          <ul class="none">
+            <li>L'exécution de cette action bloque l'exécution en cours jusqu'à la réception du type d'événement spécifié, qui généralement est un signal. Cette action est utilisée pour la réception de signaux asynchrones.</li>
+          </ul>
+          <p>
+            <b>Action accepter appel (</b>
+            <span class="italique">
+              <b>accept call</b>
+            </span>
+            <b>) </b>
+          </p>
+          <ul class="none">
+            <li>Il s'agit d'une variante de l'action <span class="italique">accept event</span> pour les appels synchrones.</li>
+          </ul>
+          <p>
+            <b>Action répondre (</b>
+            <span class="italique">
+              <b>reply</b>
+            </span>
+            <b>) </b>
+          </p>
+          <ul class="none">
+            <li>Cette action permet de transmettre un message en réponse à la réception d'une action de type <span class="italique">accept call</span>.</li>
+          </ul>
+          <p>
+            <b>Action créer (</b>
+            <span class="italique">
+              <b>create</b>
+            </span>
+            <b>) </b>
+          </p>
+          <ul class="none">
+            <li>Cette action permet d'instancier un objet.</li>
+          </ul>
+          <p>
+            <b>Action détruire (</b>
+            <span class="italique">
+              <b>destroy</b>
+            </span>
+            <b>) </b>
+          </p>
+          <ul class="none">
+            <li>Cette action permet de détruire un objet.</li>
+          </ul>
+          <p>
+            <b>Action lever exception (</b>
+            <span class="italique">
+              <b>raise exception</b>
+            </span>
+            <b>) </b>
+          </p>
+          <ul class="none">
+            <li>Cette action permet de lever explicitement une exception. </li>
+          </ul>
+          <p>Graphiquement, les actions apparaissent dans des nœuds d'action, décrits section <a class=" tooltip blue-tooltip lienArticle simple" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#L6-3-1">6.3.1<span>Nœud d'action</span></a>.</p>
+        </div>
+        
+		<h4 class="TitreSection3" id="L6-2-2">6-2-2. Activité (activity)<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <p>Une activité définit un comportement décrit par un séquencement organisé d'unités dont les éléments simples sont les actions. Le flot d'exécution est modélisé par des nœuds reliés par des arcs (transitions). Le flot de contrôle reste dans l'activité jusqu'à ce que les traitements soient terminés.</p>
+          <p>Une activité est un comportement (<span class="italique">behavior</span> en anglais) et à ce titre peut être associée à des paramètres.</p>
+        </div>
+        
+		<h4 class="TitreSection3" id="L6-2-3">6-2-3. Groupe d'activités (activity group)<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <p>Un  est une activité regroupant des nœuds et des arcs. Les nœuds et les arcs peuvent appartenir à plus d'un groupe. Un diagramme d'activités est lui-même un groupe d'activités (cf. figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_diagramme_activite">6.2</a>). </p>
+        </div>
+        
+		<h4 class="TitreSection3" id="L6-2-4">6-2-4. Nœud d'activité (activity node)<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <a id="fig_da_noeuds">&nbsp;</a>
+          <figure class="TextAlign-center"><img src="./UML 2 - diagramme d'activité_files/fig6_1.png" alt="Image non disponible" width="517" height="73"><figcaption>Figure 6.1&nbsp;: Représentation graphique des nœuds d'activité. De la gauche vers la droite, on trouve&nbsp;: le nœud représentant une action, qui est une variété de nœud exécutable, un nœud objet, un nœud de décision ou de fusion, un nœud de bifurcation ou d'union, un nœud initial, un nœud final et un nœud final de flot. </figcaption></figure>
+          <a id="fig_da_diagramme_activite">&nbsp;</a>
+          <figure class="TextAlign-center"><a data-rel="lightbox[article]" href="./UML 2 - diagramme d'activité_files/fig6_2.png"><img class="ImgCliquable" src="./UML 2 - diagramme d'activité_files/fig6_2.png" alt="Image non disponible" width="210" height="325"></a><figcaption>Figure 6.2&nbsp;: Exemple de diagramme d'activités modélisant le fonctionnement d'une borne bancaire.</figcaption></figure>
+          <p>Un nœud d'activité est un type d'élément abstrait permettant de représenter les étapes le long du flot d'une activité. Il existe trois familles de nœuds d'activités&nbsp;: </p>
+          <ul class="ListeDVP">
+            <li>les nœuds d'exécutions (<span class="italique">executable node</span> en anglais)&nbsp;; </li>
+            <li>les nœuds objets (<span class="italique">object node</span> en anglais)&nbsp;; </li>
+            <li>et les nœuds de contrôle (<span class="italique">control nodes</span> en anglais). </li>
+          </ul>
+          <p>La figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_noeuds">6.1</a> représente les différents types de nœuds d'activité. La figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_diagramme_activite">6.2</a> montre comment certains de ces nœuds sont utilisés pour former un diagramme d'activités.</p>
+        </div>
+        
+		<h4 class="TitreSection3" id="L6-2-5">6-2-5. Transition<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <a id="fig_da_transition">&nbsp;</a>
+          <figure class="TextAlign-center"><img src="./UML 2 - diagramme d'activité_files/fig6_3.png" alt="Image non disponible" width="350" height="41"><figcaption>Figure 6.3&nbsp;: Représentation graphique d'une transition.</figcaption></figure>
+          <p>Le passage d'une activité vers une autre est matérialisé par une transition. Graphiquement les transitions sont représentées par des flèches en traits pleins qui connectent les activités entre elles (figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_transition">6.3</a>). Elles sont déclenchées dès que l'activité source est terminée et provoquent automatiquement et immédiatement le début de la prochaine activité à déclencher (l'activité cible). Contrairement aux activités, les transitions sont franchies de manière atomique, en principe sans durée perceptible. </p>
+          <p>Les transitions spécifient l'enchaînement des traitements et définissent le flot de contrôle.</p>
+        </div>
+      </div>
+      
+		<h3 class="TitreSection2" id="L6-3">6-3. Nœud exécutable (executable node)<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h3><div class="BlocSection2">
+        
+        <p>Un nœud exécutable est un nœud d'activité qu'on peut exécuter (<span class="italique">i.e.</span> une activité). Il possède un gestionnaire d'exceptions qui peut capturer les exceptions levées par le nœud, ou un de ses nœuds imbriqués. </p>
+        
+		<h4 class="TitreSection3" id="L6-3-1">6-3-1. Nœud d'action<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <a id="fig_da_noeud_action">&nbsp;</a>
+          <figure class="TextAlign-center"><img src="./UML 2 - diagramme d'activité_files/fig6_4.png" alt="Image non disponible" width="99" height="51"><figcaption>Figure 6.4&nbsp;: Représentation graphique d'un nœud d'action.</figcaption></figure>
+          <p>Un nœud d'action est un nœud d'activité exécutable qui constitue l'unité fondamentale de fonctionnalité exécutable dans une activité. L'exécution d'une action représente une transformation ou un calcul quelconque dans le système modélisé. Les actions sont généralement liées à des opérations qui sont directement invoquées. Un nœud d'action doit avoir au moins un arc entrant.</p>
+          <p>Graphiquement, un nœud d'action est représenté par un rectangle aux coins arrondis (figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_noeud_action">6.4</a>) qui contient sa description textuelle. Cette description textuelle peut aller d'un simple nom à une suite d'actions réalisées par l'activité. UML n'impose aucune syntaxe pour cette description textuelle, on peut donc utiliser une syntaxe proche de celle d'un langage de programmation particulier ou du pseudocode.</p>
+          <a id="fig_action_communication">&nbsp;</a>
+          <figure class="TextAlign-center"><a data-rel="lightbox[article]" href="./UML 2 - diagramme d'activité_files/fig6_5.png"><img class="ImgCliquable" src="./UML 2 - diagramme d'activité_files/fig6_5.png" alt="Image non disponible" width="443" height="325"></a><figcaption>Figure 6.5&nbsp;: Représentation particulière des nouds d'action de communication.</figcaption></figure>
+          <p>Certaines actions de communication ont une notation spéciale (cf. figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_action_communication">6.5</a>). </p>
+        </div>
+        
+		<h4 class="TitreSection3" id="L6-3-2">6-3-2. Nœud d'activité structurée (structured activity node)<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <p>Un nœud d'activité structurée est un nœud d'activité exécutable qui représente une portion structurée d'une activité donnée qui n'est partagée avec aucun autre nœud structuré, à l'exception d'une imbrication éventuelle. </p>
+          <p>Les transitions d'une activité structurée doivent avoir leurs nœuds source et cible dans le même nœud d'activité structurée. Les nœuds et les arcs contenus par nœud d'activité structuré ne peuvent pas être contenus dans un autre nœud d'activité structuré.</p>
+          <p>Un nœud structuré est dénoté par le stéréotype <span class="italique">«&nbsp;structured&nbsp;»</span> et identifié par un nom unique décrivant le comportement modélisé dans l'activité structurée.</p>
+          <p>Graphiquement, le contour d'un nœud d'activité structurée est en pointillé. Une ligne horizontale en trait continu sépare le compartiment contenant le stéréotype <span class="italique">«&nbsp;structured&nbsp;»</span> et le nom de l'activité structurée du corps de l'activité structurée.</p>
+        </div>
+      </div>
+      
+		<h3 class="TitreSection2" id="L6-4">6-4. Nœud de contrôle (control node)<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h3><div class="BlocSection2">
+        
+        <a id="fig_da_noeud_de_controle">&nbsp;</a>
+        <figure class="TextAlign-center"><a data-rel="lightbox[article]" href="./UML 2 - diagramme d'activité_files/fig6_6.png"><img class="ImgCliquable" src="./UML 2 - diagramme d'activité_files/fig6_6.png" alt="Image non disponible" width="442" height="325"></a><figcaption>Figure 6.6&nbsp;: Exemple de diagramme d'activité illustrant l'utilisation de nœuds de contrôle. Ce diagramme décrit la prise en compte d'une commande.</figcaption></figure>
+        <p>Un nœud de contrôle est un nœud d'activité abstrait utilisé pour coordonner les flots entre les nœuds d'une activité.</p>
+        <p>Il existe plusieurs types de nœuds de contrôle&nbsp;: </p>
+        <ul class="ListeDVP">
+          <li>nœud initial (<span class="italique">initial node</span> en anglais)&nbsp;; </li>
+          <li>nœud de fin d'activité (<span class="italique">final node</span> en anglais)&nbsp;;</li>
+          <li>nœud de fin de flot (<span class="italique">flow final</span> en anglais)&nbsp;; </li>
+          <li>nœud de décision (<span class="italique">decision node</span> en anglais)&nbsp;; </li>
+          <li>nœud de fusion (<span class="italique">merge node</span> en anglais)&nbsp;; </li>
+          <li>nœud de bifurcation (<span class="italique">fork node</span> en anglais)&nbsp;; </li>
+          <li>nœud d'union (<span class="italique">join node</span> en anglais). </li>
+        </ul>
+        <p>La figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_noeud_de_controle">6.6</a> illustre l'utilisation de ces nœuds de contrôle.</p>
+        
+		<h4 class="TitreSection3" id="L6-4-1">6-4-1. Nœud initial<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <p>Un nœud initial est un nœud de contrôle à partir duquel le flot débute lorsque l'activité enveloppante est invoquée. Une activité peut avoir plusieurs nœuds initiaux. Un nœud initial possède un arc sortant et pas d'arc entrant. </p>
+          <p>Graphiquement, un nœud initial est représenté par un petit cercle plein (cf. figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_noeud_de_controle">6.6</a>).</p>
+        </div>
+        
+		<h4 class="TitreSection3" id="L6-4-2">6-4-2. Nœud final<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <p>Un nœud final est un nœud de contrôle possédant un ou plusieurs arcs entrants et aucun arc sortant.</p>
+          
+		<h5 class="TitreSection4" id="L6-4-2-a">6-4-2-a. Nœud de fin d'activité<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <p>Lorsque l'un des arcs d'un nœud de fin d'activité est activé (<span class="italique">i.e.</span> lorsqu'un flot d'exécution atteint un nœud de fin d'activité), l'exécution de l'activité enveloppante s'achève et tout nœud ou flot actif au sein de l'activité enveloppante est abandonné. Si l'activité a été invoquée par un appel synchrone, un message (<span class="italique">reply</span>) contenant les valeurs sortantes est transmis en retour à l'appelant.</p>
+            <p>Graphiquement, un nœud de fin d'activité est représenté par un cercle vide contenant un petit cercle plein (cf. figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_noeud_de_controle">6.6</a>).</p>
+          </div>
+          
+		<h5 class="TitreSection4" id="L6-4-2-b">6-4-2-b. Nœud de fin de flot<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <p>Lorsqu'un flot d'exécution atteint un nœud de fin de flot, le flot en question est terminé, mais cette fin de flot n'a aucune incidence sur les autres flots actifs de l'activité enveloppante.</p>
+            <p>Graphiquement, un nœud de fin de flot est représenté par un cercle vide barré d'un <span class="italique">X</span>.</p>
+            <p>Les nœuds de fin de flot sont particuliers et à utiliser avec parcimonie. Dans l'exemple de la figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_noeud_de_controle">6.6</a>, le nœud de fin de flot n'est pas indispensable&nbsp;: on peut le remplacer par un nœud d'union possédant une transition vers un nœud de fin d'activité.</p>
+          </div>
+        </div>
+        
+		<h4 class="TitreSection3" id="L6-4-3">6-4-3. Nœud de décision et de fusion<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          
+		<h5 class="TitreSection4" id="L6-4-3-a">6-4-3-a. Nœud de décision (decision node)<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <p>Un nœud de décision est un nœud de contrôle qui permet de faire un choix entre plusieurs flots sortants. Il possède un arc entrant et plusieurs arcs sortants. Ces derniers sont généralement accompagnés de conditions de garde pour conditionner le choix. Si, quand le nœud de décision est atteint, aucun arc en aval n'est franchissable (<span class="italique">i.e.</span> aucune condition de garde n'est vraie), c'est que le modèle est mal formé. L'utilisation d'une garde <span class="codeinline">[else]</span> est recommandée après un nœud de décision, car elle garantit un modèle bien formé. En effet, la condition de garde <span class="codeinline">[else]</span> est validée si et seulement si toutes les autres gardes des transitions ayant la même source sont fausses. Dans le cas où plusieurs arcs sont franchissables (<span class="italique">i.e.</span> plusieurs conditions de garde sont vraies), seul l'un d'entre eux est retenu et ce choix est non déterministe.</p>
+            <p>Graphiquement, on représente un nœud de décision par un losange (cf. figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_noeud_de_controle">6.6</a>).</p>
+          </div>
+          
+		<h5 class="TitreSection4" id="L6-4-3-b">6-4-3-b. Nœud de fusion (merge node)<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <p>Un nœud de fusion est un nœud de contrôle qui rassemble plusieurs flots alternatifs entrants en un seul flot sortant. Il n'est pas utilisé pour synchroniser des flots concurrents (c'est le rôle du nœud d'union), mais pour accepter un flot parmi plusieurs.</p>
+            <p>Graphiquement, on représente un nœud de fusion, comme un nœud de décision, par un losange (cf. figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_noeud_de_controle">6.6</a>). </p>
+            <p class="imgtext-info">Graphiquement, il est possible de fusionner un nœud de fusion et un nœud de décision, et donc d'avoir un losange possédant plusieurs arcs entrants et sortants. Il est également possible de fusionner un nœud de décision ou de fusion avec un autre nœud, comme un nœud de fin de flot sur la figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_noeud_de_controle">6.6</a>, ou avec une activité. Cependant, pour mieux mettre en évidence un branchement conditionnel, il est préférable d'utiliser un nœud de décision (losange).</p>
+          </div>
+        </div>
+        
+		<h4 class="TitreSection3" id="L6-4-4">6-4-4. Nœud de bifurcation et d'union<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          
+		<h5 class="TitreSection4" id="L6-4-4-a">6-4-4-a. Nœud de bifurcation ou de débranchement (fork node)<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <p>Un nœud de bifurcation, également appelé nœud de débranchement est un nœud de contrôle qui sépare un flot en plusieurs flots concurrents. Un tel nœud possède donc un arc entrant et plusieurs arcs sortants. On apparie généralement un nœud de bifurcation avec un nœud d'union pour équilibrer la concurrence (cf. figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_diagramme_activite">6.2</a>).</p>
+            <p>Graphiquement, on représente un nœud de bifurcation par un trait plein (cf. figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_noeud_de_controle">6.6</a>).</p>
+          </div>
+          
+		<h5 class="TitreSection4" id="L6-4-4-b">6-4-4-b. Nœud d'union ou de jointure (join node)<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h5><div class="BlocSection4">
+            
+            <p>Un nœud d'union, également appelé nœud de jointure est un nœud de contrôle qui synchronise des flots multiples. Un tel nœud possède donc plusieurs arcs entrants et un seul arc sortant. Lorsque tous les arcs entrants sont activés, l'arc sortant l'est également.</p>
+            <p>Graphiquement, on représente un nœud d'union, comme un nœud de bifurcation, par un trait plein (cf. figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_diagramme_activite">6.2</a>). </p>
+            <p class="imgtext-info">Graphiquement, il est possible de fusionner un nœud de bifurcation et un nœud d'union, et donc d'avoir un trait plein possédant plusieurs arcs entrants et sortants (cf. figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_noeud_de_controle">6.6</a>).</p>
+          </div>
+        </div>
+      </div>
+      
+		<h3 class="TitreSection2" id="L6-5">6-5. Nœud d'objet<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h3><div class="BlocSection2">
+        
+        
+		<h4 class="TitreSection3" id="L6-5-1">6-5-1. Introduction<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <p>Jusqu'ici, nous avons montré comment modéliser le comportement du flot de contrôle dans un diagramme d'activités. Or, les flots de données n'apparaissent pas et sont pourtant un élément essentiel des traitements (arguments des opérations, valeurs de retour…). </p>
+          <p>Justement, un nœud d'objet permet de définir un flot d'objets (<span class="italique">i.e.</span> un flot de données) dans un diagramme d'activités. Ce nœud représente l'existence d'un objet généré par une action dans une activité et utilisé par d'autres actions.</p>
+        </div>
+        
+		<h4 class="TitreSection3" id="L6-5-2">6-5-2. Pin d'entrée ou de sortie<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <a id="fig_da_pins">&nbsp;</a>
+          <figure class="TextAlign-center"><img src="./UML 2 - diagramme d'activité_files/fig6_7.png" alt="Image non disponible" width="187" height="76"><figcaption>Figure 6.7&nbsp;: Représentation des pins d'entrée et de sortie sur une activité.</figcaption></figure>
+          <p>Pour spécifier les valeurs passées en argument à une activité et les valeurs de retour, on utilise des nœuds d'objets appelés pins (<span class="italique">pin</span> en anglais) d'entrée ou de sortie. L'activité ne peut débuter que si l'on affecte une valeur à chacun de ses pins d'entrée. Quand l'activité se termine, une valeur doit être affectée à chacun de ses pins de sortie.</p>
+          <p>Les valeurs sont passées par copie&nbsp;: une modification des valeurs d'entrée au cours du traitement de l'action n'est visible qu'à l'intérieur de l'activité. </p>
+          <p>Graphiquement, un pin est représenté par un petit carré attaché à la bordure d'une activité (cf. figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_pins">6.7</a>). Il est typé et éventuellement nommé. Il peut contenir des flèches indiquant sa direction (entrée ou sortie) si l'activité ne permet pas de le déterminer de manière univoque.</p>
+        </div>
+        
+		<h4 class="TitreSection3" id="L6-5-3">6-5-3. Pin de valeur<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <p>Un pin valeur est un pin d'entrée qui fournit une valeur à une action sans que cette valeur ne provienne d'un arc de flot d'objets. Un pin valeur est toujours associé à une valeur spécifique. </p>
+          <p>Graphiquement, un pin de valeur se représente comme un pin d'entrée avec la valeur associée écrite à proximité.</p>
+        </div>
+        
+		<h4 class="TitreSection3" id="L6-5-4">6-5-4. Flot d'objets<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <a id="fig_da_flot_objet">&nbsp;</a>
+          <figure class="TextAlign-center"><img src="./UML 2 - diagramme d'activité_files/fig6_8.png" alt="Image non disponible" width="397" height="143"><figcaption>Figure 6.8&nbsp;: Deux notations possibles pour modéliser un flot de données.</figcaption></figure>
+          <p>Un flot d'objets permet de passer des données d'une activité à une autre. Un arc reliant un pin de sortie à un pin d'entrée est, par définition même des pins, un flot d'objets (en haut de la figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_flot_objet">6.8</a>). Dans cette configuration, le type du pin récepteur doit être identique ou parent (au sens de la relation de généralisation) du type du pin émetteur.</p>
+          <p>Il existe une autre représentation possible d'un flot d'objets, plus axée sur les données proprement dites, car elle fait intervenir un nœud d'objet détaché d'une activité particulière (en bas de la figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_flot_objet">6.8</a>). Graphiquement, un tel nœud d'objet est représenté par un rectangle dans lequel est mentionné le type de l'objet (souligné). Des arcs viennent ensuite relier ce nœud d'objet à des activités sources et cibles. Le nom d'un état, ou d'une liste d'états, de l'objet peut être précisé entre crochets après ou sous le type de l'objet. On peut également préciser des contraintes entre accolades, soit à l'intérieur, soit en dessous du rectangle du nœud d'objet.</p>
+          <p>La figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_flot_objets_et_couloir">6.11</a> montre l'utilisation de nœuds d'objets dans un diagramme d'activités.</p>
+          <p>Un flot d'objets peut porter une étiquette stéréotypée mentionnant deux comportements particuliers&nbsp;: </p>
+          <ul class="ListeDVP">
+            <li><span class="italique">«&nbsp;transformation&nbsp;»</span> indique une interprétation particulière de la donnée véhiculée par le flot&nbsp;; </li>
+            <li><span class="italique">«&nbsp;selection&nbsp;»</span> indique l'ordre dans lequel les objets sont choisis dans le nœud pour le quitter (cf. figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_datastore">6.10</a>). </li>
+          </ul>
+        </div>
+        
+		<h4 class="TitreSection3" id="L6-5-5">6-5-5. Nœud tampon central<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <a id="fig_da_centralBuffer">&nbsp;</a>
+          <figure class="TextAlign-center"><img src="./UML 2 - diagramme d'activité_files/fig6_9.png" alt="Image non disponible" width="479" height="190"><figcaption>Figure 6.9&nbsp;: Exemple d'utilisation d'un nœud tampon central pour centraliser toutes les commandes prises par différents procédés, avant qu'elles soient traitées.</figcaption></figure>
+          <p>Un nœud tampon central est un nœud d'objet qui accepte les entrées de plusieurs nœuds d'objets ou produit des sorties vers plusieurs nœuds d'objets. Les flots en provenance d'un nœud tampon central ne sont donc pas directement connectés à des actions. Ce nœud modélise donc un tampon traditionnel qui peut contenir des valeurs en provenance de diverses sources et livrer des valeurs vers différentes destinations.</p>
+          <p>Graphiquement, un nœud tampon central est représenté comme un nœud d'objet détaché (en bas de la figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_flot_objet">6.8</a>) stéréotypé <span class="italique">«&nbsp;centralBuffer&nbsp;»</span> (cf. figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_centralBuffer">6.9</a>).</p>
+        </div>
+        
+		<h4 class="TitreSection3" id="L6-5-6">6-5-6. Nœud de stockage des données <a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h4><div class="BlocSection3">
+          
+          <a id="fig_da_datastore">&nbsp;</a>
+          <figure class="TextAlign-center"><img src="./UML 2 - diagramme d'activité_files/fig6_10.png" alt="Image non disponible" width="507" height="145"><figcaption>Figure 6.10&nbsp;: Dans cette modélisation, le personnel, après avoir été recruté par l'activité Recruter personnel, est stocké de manière persistante dans le nœud de stockage Base de données du Personnel. Bien qu'ils restent dans ce nœud, chaque employé qui n'a pas encore reçu d'affectation (étiquette stéréotypée « selection »&nbsp;: personnel.affectation=null) est disponible pour être utilisé par l'activité Affecter personnel.</figcaption></figure>
+          <p>Un nœud de stockage des données est un nœud tampon central particulier qui assure la persistance des données. Lorsqu'une information est sélectionnée par un flux sortant, l'information est dupliquée et ne disparaît pas du nœud de stockage des données comme ce serait le cas dans un nœud tampon central. Lorsqu'un flux entrant véhicule une donnée déjà stockée par le nœud de stockage des données, cette dernière est écrasée par la nouvelle.</p>
+          <p>Graphiquement, un nœud tampon central est représenté comme un nœud d'objet détaché (en bas de la figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_flot_objet">6.8</a>) stéréotypé «&nbsp;<span class="italique">data&nbsp;store</span>&nbsp;» (cf. figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_datastore">6.10</a>).</p>
+        </div>
+      </div>
+      
+		<h3 class="TitreSection2" id="L6-6">6-6. Partitions<a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h3><div class="BlocSection2">
+        
+        <a id="fig_da_flot_objets_et_couloir">&nbsp;</a>
+        <figure class="TextAlign-center"><a data-rel="lightbox[article]" href="./UML 2 - diagramme d'activité_files/fig6_11.png"><img class="ImgCliquable" src="./UML 2 - diagramme d'activité_files/fig6_11.png" alt="Image non disponible" width="326" height="325"></a><figcaption>Figure 6.11&nbsp;: Illustration de l'utilisation de nœuds d'objets et de partitions dans un diagramme d'activités.</figcaption></figure>
+        <p>Les partitions, souvent appelées couloirs ou lignes d'eau (<span class="italique">swimlane</span>) du fait de leur notation, permettent d'organiser les nœuds d'activités dans un diagramme d'activités en opérant des regroupements (cf. figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_flot_objets_et_couloir">6.11</a>). </p>
+        <p>Les partitions n'ont pas de signification bien arrêtée, mais correspondent souvent à des unités d'organisation du modèle. On peut, par exemple, les utiliser pour spécifier la classe responsable de la mise en œuvre d'un ensemble de tâches. Dans ce cas, la classe en question est responsable de l'implémentation du comportement des nœuds inclus dans ladite partition.</p>
+        <p>Graphiquement, les partitions sont délimitées par des lignes continues. Il s'agit généralement de lignes verticales, comme sur la figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_da_flot_objets_et_couloir">6.11</a>, mais elles peuvent être horizontales ou même courbes. Dans la version 2.0 d'UML, les partitions peuvent être bidimensionnelles, elles prennent alors la forme d'un tableau. Dans le cas d'un diagramme d'activités partitionné, les nœuds d'activités appartiennent forcément à une et une seule partition. Les transitions peuvent, bien entendu, traverser les frontières des partitions.</p>
+        <p>Les partitions d'activités étant des catégories arbitraires, on peut les représenter par d'autres moyens quand une répartition géométrique s'avère difficile à réaliser. On peut ainsi utiliser des couleurs ou tout simplement étiqueter les nœuds d'activité par le nom de leur partition d'appartenance.</p>
+      </div>
+      
+		<h3 class="TitreSection2" id="L6-7">6-7. Exceptions <a class="HautPage" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#" title="Haut de page">&#9650;</a></h3><div class="BlocSection2">
+        
+        <a id="fig_pin_exception">&nbsp;</a>
+        <figure class="TextAlign-center"><img src="./UML 2 - diagramme d'activité_files/fig6_12.png" alt="Image non disponible" width="184" height="76"><figcaption>Figure 6.12&nbsp;: Notation graphique du fait qu'une activité peut soulever une exception.</figcaption></figure>
+        <p>Une exception est générée quand une situation anormale entrave le déroulement nominal d'une tâche. Elle peut être générée automatiquement pour signaler une erreur d'exécution (débordement d'indice de tableau, division par zéro…), ou être soulevée explicitement par une action (<span class="italique">RaiseException</span>) pour signaler une situation problématique qui n'est pas prise en charge par la séquence de traitement normale. Graphiquement, on peut représenter le fait qu'une activité peut soulever une exception comme un pin de sortie orné d'un petit triangle et en précisant le type de l'exception à proximité du pin de sortie (cf. figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_pin_exception">6.12</a>). </p>
+        <a id="fig_gestionnaire_exception">&nbsp;</a>
+        <figure class="TextAlign-center"><img src="./UML 2 - diagramme d'activité_files/fig6_13.png" alt="Image non disponible" width="353" height="222"><figcaption>Figure 6.13&nbsp;: Les deux notations graphiques de la connexion entre une activité protégée et son gestionnaire d'exceptions associé.</figcaption></figure>
+        <p>Un gestionnaire d'exceptions est une activité possédant un pin d'entrée du type de l'exception qu'il gère et lié à l'activité qu'il protège par un arc en zigzag ou un arc classique orné d'une petite flèche en zigzag. Le gestionnaire d'exceptions doit avoir les mêmes pins de sortie que le bloc qu'il protège (cf. figure <a class="renvoiSignet" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites#fig_gestionnaire_exception">6.13</a>).</p>
+        <p>Les exceptions sont des classeurs et, à ce titre, peuvent posséder des caractéristiques comme des attributs ou des opérations. Il est également possible d'utiliser la relation d'héritage sur les exceptions. Un gestionnaire d'exceptions spécifie toujours le type des exceptions qu'il peut traiter, toute exception dérivant de ce type est donc également prise en charge.</p>
+        <figure class="TextAlign-center"><img src="./UML 2 - diagramme d'activité_files/fig6_14.png" alt="Image non disponible" width="537" height="192"><figcaption>Figure 6.14&nbsp;: Exemple d'utilisation d'un gestionnaire d'exceptions pour protéger une activité de l'exception Division_par_zero déclenchée en cas de division par zéro.</figcaption></figure>
+        <p>Lorsqu'une exception survient, l'exécution de l'activité en cours est abandonnée sans générer de valeur de sortie. Le mécanisme d'exécution recherche alors un gestionnaire d'exceptions susceptible de traiter l'exception levée ou une de ses classes parentes. Si l'activité qui a levé l'exception n'est pas protégée de cette exception, l'exception est propagée à l'activité englobante. L'exécution de cette dernière est abandonnée, ses valeurs de sortie ne sont pas générées et un gestionnaire d'exception est recherché à son niveau. Ce mécanisme de propagation se poursuit jusqu'à ce qu'un gestionnaire adapté soit trouvé. Si l'exception se propage jusqu'au sommet d'une activité (<span class="italique">i.e.</span> il n'y a plus d'activité englobante), trois cas de figure se présentent. Si l'activité a été invoquée de manière asynchrone, aucun effet ne se produit et la gestion de l'exception est terminée. Si l'activité a été invoquée de manière synchrone, l'exception est propagée au mécanisme d'exécution de l'appelant. Si l'exception s'est propagée à la racine du système, le modèle est considéré comme incomplet ou mal formé. Dans la plupart des langages orientés objet, une exception qui se propage jusqu'à la racine du programme implique son arrêt. Quand un gestionnaire d'exceptions adapté a été trouvé et que son exécution se termine, l'exécution se poursuit comme si l'activité protégée s'était terminée normalement, les valeurs de sortie fournies par le gestionnaire remplaçant celle que l'activité protégée aurait dû produire. </p>
+      </div>
+    </div>
+  
+<div class="cachee"><div class="barreNavigation" style="margin-top: -25px;"><hr class="hr-separation"><a class="lientelechargement" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-etats-transitions"><img title="Page précédente" alt="précédent" src="./UML 2 - diagramme d'activité_files/kitprecedent.gif"></a><a class="lientelechargement" href="http://laurent-audibert.developpez.com/Cours-UML/"><img title="Revenir au sommaire" alt="sommaire" src="./UML 2 - diagramme d'activité_files/kitsommaire.gif"></a><a class="lientelechargement" href="http://laurent-audibert.developpez.com/Cours-UML/?page=diagrammes-interaction"><img alt="suivant" title="Page suivante" src="./UML 2 - diagramme d'activité_files/kitsuivant.gif"></a><hr class="hr-separation"></div></div></section></section>
+  
+	
+  
+  
+  
+  
+  
+  
+  <section class="ArticleHorsLigne"><section class="SectionNoteBasPage articleBody" style="margin-left: 330px; margin-top: 0px; clear: none;"><hr class="hr-separation clear"></section></section>
+  
+	
+</article>
+		<div class="clear">&nbsp;&nbsp;</div>
+<p class="licence" style="">Les sources présentées sur cette page sont libres de droits 
+et vous pouvez les utiliser à votre convenance. Par contre, la page de présentation
+constitue une œuvre intellectuelle protégée par les droits d'auteur. Copyright ©
+2013 Laurent AUDIBERT. Aucune reproduction, même partielle, ne peut être 
+faite de ce site et de l'ensemble de son contenu&nbsp;: textes, documents, images, etc. 
+sans l'autorisation expresse de l'auteur. Sinon vous encourez selon la loi jusqu'à 
+trois ans de prison et jusqu'à 300&nbsp;000&nbsp;€ de dommages et intérêts.
+</p>
+
+							<div style="clear: both;"></div>
+						</div>
+					</div>
+				</div>
+</section>
+
+<footer class="layout">				<div id="gabarit_footer">
+		<div id="gabarit_footer_right">&nbsp;</div>
+		<div id="gabarit_footer_left">&nbsp;</div>
+
+		<p id="responsable"><strong>
+							Responsable
+											bénévole
+											de la rubrique UML :
+
+							<a href="http://www.developpez.net/forums/u484506/francis-walter/" target="_blank">				Francis Walter</a>				-
+				
+				
+							
+				<script type="text/javascript">
+	<!--
+	Ch=new Array(4);Res=new Array(4);
+	Ch[0]='le_club_des_developeur';Ch[1]='ÙÆÈÏàä';
+	Ch[2]='¬×ÄÇÍØÖÈÓÓ';Ch[3]='ÐÊÕÈØäÒÏÉß¡ÂÓÒ';
+	for(y=1;y<4;y++){Res[y]="";for(x=0;x<Ch[y].length;x++)
+	Res[y]+=String.fromCharCode(Ch[y].charCodeAt(x)-Ch[0].charCodeAt(x));}
+	var st = '<a href="'+Res[1]+':uml'+Res[2]+'-'+Res[3]+'">Contacter par email<\/a>';	document.write(st);
+	//-->
+	</script><a href="mailto:uml@redaction-developpez.com">Contacter par email</a>
+
+		</strong></p>
+	</div>
+	
+	<script type="text/javascript">
+	<!--
+	xtn2 = "17";
+	//-->
+	</script>
+	
+
+<div id="gabarit_pied">
+	<div id="gabarit_pied_right">&nbsp;</div>
+
+	<div id="gabarit_pied_left">&nbsp;</div>
+
+	<div id="gabarit_pied_contenu_superieur">
+	<div id="gabarit_pied_contenu">
+		<div class="gabarit_pied_div">
+			<span>Developpez.com</span>
+			<p><a href="http://club.developpez.com/contacts/">Nous contacter</a></p>
+			<p><a href="http://www.developpez.com/participez/">Participez</a></p>
+			<p><a href="http://www.developpez.com/legal/">Informations légales</a></p>
+		</div>
+		<div class="gabarit_pied_div_separation">&nbsp;</div>
+		<div class="gabarit_pied_div">
+			<span>Services</span>
+			<p><a href="http://www.developpez.net/forums/f253/general-developpement/conception/modelisation/uml/" onclick="window.open(this.href); return false;">Forum UML</a></p>
+			<p><a href="http://blog.developpez.com/">Blogs</a></p>
+			<p><a href="http://www.developpez.com/hebergement/">Hébergement</a></p>
+		</div>
+		<div class="gabarit_pied_div_separation">&nbsp;</div>
+		<div class="gabarit_pied_div">
+			<span>Partenaires</span>
+			<p><a href="http://www.developpez.com/redirect/1058" target="_blank">PlanetHoster</a><br><a href="http://www.developpez.com/redirect/991" target="_blank">Ikoula</a></p>
+		</div>
+		<div style="clear: both;"></div>
+		<div id="gabarit_pied_copyright">
+			<p>Copyright © 2000-2015 - www.developpez.com</p>
+		</div>
+	</div>
+	</div>
+</div>
+
+</footer>
+<!-- Google Analytics général -->
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-28115938-1']);
+  _gaq.push(['_setDomainName', 'developpez.com']);
+  _gaq.push(['_setCustomVar', 1, 'rubrique', 'uml', 3]);
+  _gaq.push(['_setCustomVar', 2, 'type', 'Autre', 3]);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>
+
+
+
+
+
+		
+<div id="lightboxOverlay" style="display: none;"></div><div id="lightbox" style="display: none;"><div class="lb-outerContainer"><div class="lb-container"><img class="lb-image"><div class="lb-nav"><a class="lb-prev"></a><a class="lb-next"></a></div><div class="lb-loader"><a class="lb-cancel"><img src="./UML 2 - diagramme d'activité_files/lightbox-ico-loading.gif"></a></div></div></div><div class="lb-dataContainer"><div class="lb-data"><div class="lb-details"><span class="lb-caption"></span><span class="lb-number"></span></div><div class="lb-closeContainer"><a class="lb-close"><img src="./UML 2 - diagramme d'activité_files/lightbox-btn-close.png"></a></div></div></div></div><div style="display: none;"><iframe id="mtjif_411.8104639928788" name="mtjif_ 411.8104639928788" __idm_frm__="10" style="display: none;"></iframe></div></body></html>

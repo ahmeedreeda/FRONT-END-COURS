@@ -1,0 +1,34 @@
+{
+    "stagiaires": [
+        {
+            "numero": 1,
+            "nomComplete": "sellak mohammed",
+            "filiere": "DEV",
+            "noteModules": [
+                {
+                    "module": "m102",
+                    "moyModule": 13
+                },
+                {
+                    "module": "m103",
+                    "moyModule": 10
+                }
+            ]
+        },
+        {
+            "numero": 2,
+            "nomComplete": "HAMDAOUI Nabil",
+            "filiere": "TSC",
+            "noteModules": [
+                {
+                    "module": "m102",
+                    "moyModule": 12
+                },
+                {
+                    "module": "m103",
+                    "moyModule": 15
+                }
+            ]
+        }
+    ]
+}

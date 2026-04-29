@@ -1,0 +1,1 @@
+var win=window;document.write('<'+'script type="text/javascript" src="//d.advertstream.com/publicite/com/ads/ad-rotation/'+(win?'original':'alternative')+'.php?suffix=65&prod=1">'+'<'+'/script>');

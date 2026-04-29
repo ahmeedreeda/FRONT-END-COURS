@@ -1,0 +1,7 @@
+document.write('<a target=\"_blank\" href=\"http://ad.yieldads.com/clk?3,eJytjd1Og0AUhJ-md0D2h9IlxIsjuAYLVaLS0DtctvwUXKRba.v0btRYH8AvkzPJZHIG00DSijG3ctmCILeUXoDpQpYUiS1jFgqCAHt0TubMR77VJEiEh7d6CXB-Fzv44i5Xyxr-EP94ASEAD.MHfn.8Tm43MYX.AfGP7LJn9uuIQcbY0evE9W8rikna3dCUxKdkHePN8KzTJ96nj7gtCO-TdT6sOjimUeYW5x1dXf5fWVaj9TijMCPcaJjGSamt89Krej8q7Qg1mJggjIwh3xyhpqmtpS31oZK2kSj3djmOfStK3apXEzmNHvpP559sOg==,\"><img border=\"0\" alt=\"\" height=\"250\" width=\"300\" src=\"http://content.yieldmanager.edgesuite.net/atoms/61/5e/59/ef/615e59ef4a506d8b0ede0f2f1080b750.gif\"></img></a>');
+var rm_data = new Object();
+rm_data.creative_id = 13221171;
+rm_data.offer_type = 47;
+rm_data.entity_id = 296850;
+
+if (window.rm_crex_data) {rm_crex_data.push(13221171);}

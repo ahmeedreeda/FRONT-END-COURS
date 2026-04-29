@@ -1,0 +1,83 @@
+
+mon compte azure:
+
+brhazi@elitmaad.onmicrosoft.com
+pass: pass1234////
+
+ressources groupe: North Europe
+
+MACHINE VIRTUELLE:
+adresse ip: 104.45.93.224
+
+Groupe de ressources(déplacer):brhazi-rg
+Emplacement: North Europe
+
+
+
+https://portal.azure.com/
+user@elitmaad.onmicrosoft.com
+pass1234////
+
+
+
+
+webforce3@elitmaad.onmicrosoft.com
+pass:  Woho798692
+
+
+Creer Groupe de ressources
+
+Project details
+Resource group: webforce-3rg
+
+region
+West Europe
+
+
+https://portal.azure.com/
+user@elitmaad.onmicrosoft.com
+pass1234////
+
+
+mon compte azure:
+
+brhazi@elitmaad.onmicrosoft.com
+pass: pass1234////
+
+ressources groupe: North Europe
+
+
+
+MACHINE VIRTUELLE:
+adresse ip: 104.45.93.224
+
+Groupe de ressources(déplacer):brhazi-rg
+Emplacement: North Europe
+Emplacement: North Europe
+ID d'abonnement
+:
+e7e5b425-23c2-4aff-a867-283c8fc66a3d
+Système d'exploitation
+:
+Windows (Windows 10 Enterprise N)
+Taille
+:
+Standard D2ads v5 (2 processeurs virtuels, 8 Gio de mémoire)
+Adresse IP publique
+:
+104.45.93.224
+Réseau/sous-réseau virtuel
+:
+rhazi-vm-vnet/default
+Nom DNS
+:
+Non configurée
+
+
+
+
+
+
+
+
+https://webforce3-webapp-portal.azurewebsites.net/

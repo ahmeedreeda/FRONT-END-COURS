@@ -1,0 +1,4 @@
+<div class="search-product">
+  <input type="text" placeholder="Rechercher un produit...">
+  <button>Rechercher</button>
+</div>

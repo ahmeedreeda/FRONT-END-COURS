@@ -1,0 +1,16 @@
+DefaultEndpointsProtocol=https;AccountName=imgstorbrhazi;AccountKey=wGjyUTFFIVVe59obidLqLiRNZN05QYXn03hkwrrFYKw8V8OxwmCwmUefdTZQWZ4Xr9Yz+QxAysjr+AStLR5kTw==;EndpointSuffix=core.windows.net
+
+
+
+10-05-2023
+
+for myWebapp in $(az webapp list --query '[].name' -o tsv)
+do
+    myRG=$(az resource list --name $myWebapp --query '[].resourceGroup' -o tsv)
+    echo $myWebapp WebApp
+    echo $myRG ResourceGroup
+    az webapp config set --name $myWebapp --resource-group $myRG --always-on false
+    myASP=$(az webapp show --resource-group $myRG --name $myWebapp --query 'appServicePlanId' -o tsv)
+    echo $myASP ResourceGroup
+    az appservice plan update --sku FREE --ids $myASP
+done

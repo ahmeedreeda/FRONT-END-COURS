@@ -1,0 +1,17 @@
+.cachee {
+display:none 
+}
+
+td{
+    width:16cm;
+}
+
+pre{
+   font-size:9pt;
+   width:16cm;
+   word-wrap:break-word;
+}
+
+A:link {color: #000000; text-decoration: none}
+A:visited {color: #000000; text-decoration: none}
+

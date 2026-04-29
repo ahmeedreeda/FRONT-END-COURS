@@ -1,0 +1,1 @@
+ document.write("<scr" + "ipt type='text/javascript' src='http://www.cpmfun.com/getad-.php?38157;69387;300x250;"+ (Math.floor(Math.random()*99999) + new Date().getTime())+"'></scri" + "pt>");

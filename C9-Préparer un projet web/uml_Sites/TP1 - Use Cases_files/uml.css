@@ -1,0 +1,85 @@
+.menubar { display:none; }
+p.Q	{text-indent:-10px;
+	font-weight:bold;
+	margin-bottom:4pt;
+	margin-left:40px
+	}
+p.R	{margin-left:40px}
+table.uml	{
+	border-style:solid;
+	width:80%;
+	margin-top:6pt;
+	margin-left: auto;
+	margin-right: auto;
+	margin-bottom:30px
+}
+table.sub {border-style:none;
+	margin-left:20px;
+	margin-bottom:auto
+	}
+table.foot	{border-style:none;
+	width:100%;
+	margin-left:0px;
+	margin-right:0px
+	}
+table.tabular	{border-style:solid;
+	border-width:2px;
+	margin-left:20px;
+	margin-right:30%
+	}
+.tabular	{border-style:solid;
+	border-width:1px
+	}
+address	{text-align:right}
+
+h2	{margin-bottom:3pt;
+	margin-top:6pt;
+	font-family:Arial}
+h3	{margin-top:6pt;
+	font-size:14pt;
+	font-family:"Arial narrow"}
+h4	{margin-left:1em;
+	margin-bottom:0
+	}
+
+th	{text-align:left;
+	font-family:"Arial";
+	font-Size:12pt;
+	color:black;
+	background-color:none}
+td	{padding : 4px;
+	vertical-align:top
+	}
+td.UCreq {
+	border-width:2px;
+	border-top-style:dashed;
+	border-bottom-style:dashed
+	}
+td.UCact {
+	border-width:2px;
+	border-bottom-style:dashed;
+	text-align:center
+	}
+td.UCvar {
+	border-width:2px;
+	border-top-style:dashed
+	}
+p.sub {margin-left:30px;
+	margin-bottom:2px}
+
+p.img	{
+	text-align:center;
+	padding:1em	
+	}
+ul	{margin-top:0.5em
+	}
+big	{font-family:Arial;
+	font-size:1em
+	}
+address	{text-align:right}
+a:link	{color:blue}
+a:visited{color:purple}
+a:hover	{color:#330099}
+a.footnote	{vertical-align:super;
+	font-size:0.8em
+	}

@@ -1,0 +1,7 @@
+document.write('<object type=\"application/x-shockwave-flash\" data=\"http://content.yieldmanager.edgesuite.net/atoms/0f/3d/6f/4f/0f3d6f4f3316f5f8e92b1792f4db4ab3.swf?clickTag=http%3A%2F%2Fad%2Ez5x%2Enet%2Fclk%3F3%2CeJytjcsOgjAQRX%2DIGIZHW9O4GJ7B8BBpRNg1CBXRjcHg5yuS8AWexeTk5s4MmNySHQWiE9p0tJGtzcGkrQQiL7TTdM45UMYMiwEBTZnOC92NsZ%2Ec5zZp8EfYGvG0KCr0EavFD2yegSvHJMuXaMAr%2EgdHnb%2EXFqL5LyqPYSH1ktwaZ615kZ2KCFKRG3EZQf3wx0QE96SAviorPS59sxbqXYtjn4WnIc3XzZ2mfQD7HU6I%2C\" height=\"90\" width=\"728\" loop=\"false\" wmode=\"opaque\"><param name=\"wmode\" value=\"opaque\"><param name=\"movie\" value=\"http://content.yieldmanager.edgesuite.net/atoms/0f/3d/6f/4f/0f3d6f4f3316f5f8e92b1792f4db4ab3.swf?clickTag=http%3A%2F%2Fad%2Ez5x%2Enet%2Fclk%3F3%2CeJytjcsOgjAQRX%2DIGIZHW9O4GJ7B8BBpRNg1CBXRjcHg5yuS8AWexeTk5s4MmNySHQWiE9p0tJGtzcGkrQQiL7TTdM45UMYMiwEBTZnOC92NsZ%2Ec5zZp8EfYGvG0KCr0EavFD2yegSvHJMuXaMAr%2EgdHnb%2EXFqL5LyqPYSH1ktwaZ615kZ2KCFKRG3EZQf3wx0QE96SAviorPS59sxbqXYtjn4WnIc3XzZ2mfQD7HU6I%2C\" /></object>');
+var rm_data = new Object();
+rm_data.creative_id = 13104299;
+rm_data.offer_type = 47;
+rm_data.entity_id = 86451;
+
+if (window.rm_crex_data) {rm_crex_data.push(13104299);}

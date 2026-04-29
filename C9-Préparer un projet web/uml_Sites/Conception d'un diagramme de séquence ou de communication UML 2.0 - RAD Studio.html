@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<!-- saved from url=(0118)http://docwiki.embarcadero.com/RADStudio/XE7/fr/Conception_d'un_diagramme_de_s%C3%A9quence_ou_de_communication_UML_2.0 -->
+<html lang="fr" dir="ltr" class="client-js"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Conception d'un diagramme de séquence ou de communication UML 2.0 - RAD Studio</title>
+<meta charset="UTF-8">
+<meta name="generator" content="MediaWiki 1.19.22">
+<link rel="shortcut icon" href="http://docwiki.embarcadero.com/favicon.ico">
+<link rel="search" type="application/opensearchdescription+xml" href="http://docwiki.embarcadero.com/RADStudio/XE7/f/opensearch_desc.php" title="RAD Studio (fr)">
+<link rel="EditURI" type="application/rsd+xml" href="http://docwiki.embarcadero.com/RADStudio/XE7/f/api.php?action=rsd">
+<link rel="alternate" type="application/atom+xml" title="Flux Atom de RAD Studio" href="http://docwiki.embarcadero.com/RADStudio/XE7/f/index.php?title=Sp%C3%A9cial:Modifications_r%C3%A9centes&feed=atom">
+<link rel="stylesheet" href="http://docwiki.embarcadero.com/RADStudio/XE7/f/load.php?debug=false&lang=fr&modules=mediawiki.legacy.commonPrint%2Cshared%7Cskins.duobook2&only=styles&skin=duobook2&*">
+<!--[if IE]><link rel="stylesheet" href="/RADStudio/XE7/f/skins/duobook2/ie.css?303" media="screen" /><![endif]--><style type="text/css" media="all">.js-messagebox{margin:1em 5%;padding:0.5em 2.5%;border:1px solid #ccc;background-color:#fcfcfc;font-size:0.8em}.js-messagebox .js-messagebox-group{margin:1px;padding:0.5em 2.5%;border-bottom:1px solid #ddd}.js-messagebox .js-messagebox-group:last-child{border-bottom:thin none transparent}
+
+/* cache key: wikidb-rad_xe7_fr_:resourceloader:filter:minify-css:7:8b08bdc91c52a9ffba396dccfb5b473c */
+
+.dtree{font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#666;white-space:nowrap}.dtree img{border:0px;vertical-align:middle}.dTreeNode{height:18px }.dtree a{color:black;text-decoration:none}.dtree a.node,.dtree a.nodeSel{white-space:nowrap;padding:1px 2px 1px 2px}.dtree a:hover,.dtree a.node:hover,.dtree a.nodeSel:hover{color:black;text-decoration:underline}.dtree a.nodeSel{background-color:#c0d2ec}.dtree .clip{overflow:hidden;padding-bottom:1px} .dmenu{width:180px}.dmenu,.dmenu ul{padding:0;margin:0;list-style:none}.dmenu .selflink{font-weight:normal}.dmenu li{position:relative;float:left;width:172px;padding:4px;z-index:100}.dmenu li,.dmenu li.even a,.dmenu li.odd a,.dmenu li li,.dmenu li li a,.dmenu li li li,.dmenu li li li a{color :black}.dmenu li li{margin:0}.dmenu li ul{position:absolute;left:-999em;z-index:101;border:1px solid #ccc}.dmenu li ul ul{position:absolute;left:-999em;margin:0 0 0 0;z-index:102}.dmenu li.odd .submenu{width:12px;height:15px;float:right;background:url(http://docwiki.embarcadero.com/wiki/skins/common/images/Arr_r.png) 0 3px no-repeat}.dmenu li.even .submenu{width:12px;height:15px;float:right;background:url(http://docwiki.embarcadero.com/wiki/skins/common/images/Arr_r.png) 0 3px no-repeat}.dmenu li.odd{background:#E9EDF4;border:2px solid #E9EDF4}.dmenu li.even{background:#D0D8E8;border:2px solid #D0D8E8}.dmenu li:hover,.dmenu li.sfhover{border:2px solid #385D8A}.dmenu li:hover ul ul,.dmenu li:hover ul ul ul,.dmenu li.sfhover ul ul,.dmenu li.sfhover ul ul ul{left:-999em}.dmenu li:hover ul,.dmenu li li:hover ul,.dmenu li li li:hover ul,.dmenu li.sfhover ul,.dmenu li li.sfhover ul,.dmenu li li li.sfhover ul{left:182px;top:-3px}
+
+/* cache key: wikidb-rad_xe7_fr_:resourceloader:filter:minify-css:7:980a59e303a6e6f1c0261760c9252b5f */
+
+.mw-collapsible-toggle{float:right} li .mw-collapsible-toggle{float:none} .mw-collapsible-toggle-li{list-style:none}
+
+/* cache key: wikidb-rad_xe7_fr_:resourceloader:filter:minify-css:7:4250852ed2349a0d4d0fc6509a3e7d4c */</style><meta name="ResourceLoaderDynamicStyles" content="">
+<style>a:lang(ar),a:lang(ckb),a:lang(fa),a:lang(kk-arab),a:lang(mzn),a:lang(ps),a:lang(ur){text-decoration:none}a.new,#quickbar a.new{color:#ba0000}
+
+/* cache key: wikidb-rad_xe7_fr_:resourceloader:filter:minify-css:7:c88e2bcd56513749bec09a7e29cb3ffa */</style>
+
+<script src="./Conception d'un diagramme de séquence ou de communication UML 2.0 - RAD Studio_files/load.php"></script><script src="./Conception d'un diagramme de séquence ou de communication UML 2.0 - RAD Studio_files/load(1).php"></script>
+<script>if(window.mw){
+mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Conception_d\'un_diagramme_de_séquence_ou_de_communication_UML_2.0","wgTitle":"Conception d\'un diagramme de séquence ou de communication UML 2.0","wgCurRevisionId":138486,"wgArticleId":59207,"wgIsArticle":true,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Utilisation de RAD Studio"],"wgBreakFrames":false,"wgPageContentLanguage":"fr","wgSeparatorTransformTable":[",	."," 	,"],"wgDigitTransformTable":["",""],"wgRelevantPageName":"Conception_d\'un_diagramme_de_séquence_ou_de_communication_UML_2.0","wgRestrictionEdit":[],"wgRestrictionMove":[],"wgWikiEditorEnabledModules":{"toolbar":true,"dialogs":true,"hidesig":true,"templateEditor":false,"templates":false,"preview":true,"previewDialog":false,"publish":false,"toc":false}});
+}</script><script>if(window.mw){
+mw.loader.implement("user.options",function($){mw.user.options.set({"ccmeonemails":0,"cols":80,"date":"default","diffonly":0,"disablemail":0,"disablesuggest":0,"editfont":"default","editondblclick":0,"editsection":1,"editsectiononrightclick":0,"enotifminoredits":0,"enotifrevealaddr":0,"enotifusertalkpages":1,"enotifwatchlistpages":0,"extendwatchlist":0,"externaldiff":0,"externaleditor":0,"fancysig":0,"forceeditsummary":0,"gender":"unknown","hideminor":0,"hidepatrolled":0,"highlightbroken":1,"imagesize":2,"justify":0,"math":1,"minordefault":0,"newpageshidepatrolled":0,"nocache":0,"noconvertlink":0,"norollbackdiff":0,"numberheadings":0,"previewonfirst":0,"previewontop":1,"quickbar":5,"rcdays":7,"rclimit":50,"rememberpassword":0,"rows":25,"searchlimit":20,"showhiddencats":0,"showjumplinks":1,"shownumberswatching":1,"showtoc":1,"showtoolbar":1,"skin":"duobook2","stubthreshold":0,"thumbsize":2,"underline":2,"uselivepreview":0,"usenewrc":0,"watchcreations":0,"watchdefault":0,"watchdeletion":
+0,"watchlistdays":3,"watchlisthideanons":0,"watchlisthidebots":0,"watchlisthideliu":0,"watchlisthideminor":0,"watchlisthideown":0,"watchlisthidepatrolled":0,"watchmoves":0,"wllimit":250,"usebetatoolbar":1,"usebetatoolbar-cgd":1,"wikieditor-preview":1,"variant":"fr","language":"fr","searchNs0":true,"searchNs1":false,"searchNs2":false,"searchNs3":false,"searchNs4":false,"searchNs5":false,"searchNs6":false,"searchNs7":false,"searchNs8":false,"searchNs9":false,"searchNs10":false,"searchNs11":false,"searchNs12":false,"searchNs13":false,"searchNs14":false,"searchNs15":false,"searchNs101":false});;},{},{});mw.loader.implement("user.tokens",function($){mw.user.tokens.set({"editToken":"+\\","watchToken":false});;},{},{});
+
+/* cache key: wikidb-rad_xe7_fr_:resourceloader:filter:minify-js:7:1a9e647f41cff1fcd2f0cf48b71dd45c */
+}</script>
+<script>if(window.mw){
+mw.loader.load(["mediawiki.page.startup","mediawiki.legacy.wikibits","mediawiki.legacy.ajax"]);
+}</script><script type="text/javascript" src="./Conception d'un diagramme de séquence ou de communication UML 2.0 - RAD Studio_files/load(2).php"></script>
+<script type="text/javascript">window.tamBaseUrl='/RADStudio/XE7/f/extensions/TreeAndMenu'</script>
+<script type="text/javascript" src="./Conception d'un diagramme de séquence ou de communication UML 2.0 - RAD Studio_files/dtree.js"></script>
+</head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Conception_d_un_diagramme_de_séquence_ou_de_communication_UML_2_0 skin-duobook2 action-view">
+<div id="globalWrapper">
+<div id="column-content"><div id="content"><div id="mw-js-message" class="js-messagebox" style="display: none;"></div>
+	<a id="top"></a>
+		<div id="toggles"><div id="displayPrefs">Afficher :<input type="checkbox" checked="checked" id="dtoggle"> Delphi<input type="checkbox" checked="checked" id="ctoggle"> C++
+</div><div id="displayPrefTab">Préférences d'affichage</div></div>		<h1 id="firstHeading" class="firstHeading"><span dir="ltr">Conception d'un diagramme de séquence ou de communication UML 2.0</span></h1>
+	<div id="bodyContent" class="mw-body">
+		<div id="siteSub">De RAD Studio</div>
+		<div id="contentSub"></div>
+		<div id="jump-to-nav" class="mw-jump">Aller à : <a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Conception_d'un_diagramme_de_s%C3%A9quence_ou_de_communication_UML_2.0#column-one">Navigation</a>, <a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Conception_d'un_diagramme_de_s%C3%A9quence_ou_de_communication_UML_2.0#searchInput">rechercher</a></div>
+		<!-- start content -->
+<div id="mw-content-text" lang="fr" dir="ltr" class="mw-content-ltr"><p><i>Remonter à <a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Proc%C3%A9dures_des_diagrammes_d%27interaction_-_Index" title="Procédures des diagrammes d&#39;interaction - Index">Procédures des diagrammes d'interaction</a></i>
+</p><p>Utilisez les astuces et techniques suivantes lorsque vous concevez un diagramme de séquence ou de communication UML 2.0. Habituellement, vous créerez les diagrammes d'interaction après les diagrammes de classes.
+</p><p>La création d'un diagramme d'interaction entraîne l'ajout de l'interaction correspondante dans le projet. Les interactions sont représentées sous forme de noeuds dans la vue <b>Modèle</b>.
+</p>
+<blockquote><b>Remarque&nbsp;:</b>&nbsp; La présentation d'une interaction dans la vue <b>Modèle</b> dépend du type de vue défini dans les options de cette vue au niveau par défaut ou du groupe de projets. Si le mode basé sur le modèle est sélectionné, une interaction est affichée sous son noeud package et sous son noeud diagramme. En revanche, si le mode basé sur le diagramme est sélectionné, une interaction est affichée uniquement sous le noeud diagramme.</blockquote><blockquote><b>Remarque&nbsp;:</b>&nbsp; Il existe deux façons de visualiser une interaction&nbsp;: comme un diagramme de séquence ou comme un diagramme de communication. Quelle que soit la vue dans laquelle elles sont effectuées, les actions se reflètent automatiquement dans les autres vues. Un ajout ou une suppression d'un élément dans une interaction entraîne la modification du diagramme d'interaction correspondant, et vice versa. Un diagramme d'interaction contient une référence à l'interaction sous-jacente.</blockquote><blockquote><b>Remarque&nbsp;:</b>&nbsp; A la différence d'UML 1.5, il n'est pas possible de faire basculer un diagramme existant du type séquence au type communication et vice versa. Cependant, il est possible de créer un diagramme de séquence et un diagramme de communication sur la base de la même interaction.</blockquote>
+<p><b>Pour concevoir un diagramme de séquence UML 2.0, suivez la procédure générale ci-dessous&nbsp;:</b>
+</p>
+<ol><li> Créer une utilisation d'interaction
+</li><li> Naviguer jusqu'à une interaction référencée
+</li><li> Associer une ligne de vie à un élément référencé
+</li><li> Associer une ligne de vie à un type
+</li><li> Définir la décomposition d'une ligne de vie
+</li><li> Répéter les mêmes étapes pour créer toutes les interactions nécessaires
+</li><li> Lier les lignes de vie créées en utilisant les messages
+</li></ol>
+<p><b>Pour créer l'utilisation d'une interaction&nbsp;:</b>
+</p>
+<ol><li> Dans la <b>palette d'outils</b> du diagramme, choisissez le bouton <b>Utilisation de l'interaction</b>.
+</li><li> Cliquez sur la ligne de vie cible.<blockquote><span class="tip"><b>Conseil&nbsp;:</b>&nbsp; Vous pouvez également utiliser la commande <b>Ajouter</b> du menu contextuel de la ligne de vie dans la vue <b>Diagramme</b> ou dans la vue <b>Modèle</b>. </span></blockquote>
+</li><li> Dans <b>l'inspecteur d'objets</b> de l'utilisation de l'interaction nouvellement créée, choisissez l'onglet <b>Propriétés</b>.
+</li><li> Dans le champ <b>interaction name</b>, cliquez sur le bouton sélecteur.<blockquote><span class="tip"><b>Conseil&nbsp;:</b>&nbsp; Ou tapez simplement le nom de l'interaction.</span></blockquote>
+</li><li> Dans la boîte de dialogue de <b>sélection d'une interaction référencée</b>, sélectionnez l'interaction souhaitée dans le projet ou les favoris, puis cliquez sur <b>OK</b>.
+</li></ol>
+<p>A sa création, l'utilisation d'une interaction est attachée à une ligne de vie. Vous pourrez par la suite l'étendre sur plusieurs lignes de vie, la détacher ou la rattacher à des lignes de vie.
+</p><p><b>Pour naviguer jusqu'à une interaction référencée&nbsp;:</b>
+</p>
+<ol><li> Cliquez avec le bouton droit sur l'utilisation d'une interaction faisant référence à une autre interaction.
+</li><li> Sur le menu contextuel, choisissez <b>Sélectionner</b>.
+</li><li> Dans le sous-menu, choisissez la destination souhaitée.
+</li></ol>
+<p><b>Pour associer une ligne de vie à un élément référencé&nbsp;:</b>
+</p>
+<ol><li> Vérifiez que votre projet contient les éléments référencés à représenter par les lignes de vie.
+</li><li> Sélectionnez la ligne de vie souhaitée dans la vue <b>Modèle</b> ou dans la vue <b>Diagramme</b>.
+</li><li> Dans <b>l'inspecteur d'objets</b>, sélectionnez le champ represents.
+</li><li> Cliquez sur le bouton sélecteur.
+</li><li> Dans la boîte de dialogue de <b>sélection d'un élément connectable représenté</b>, sélectionnez la pièce souhaitée dans le projet ou les favoris.
+</li><li> Cliquez sur <b>OK</b>.
+</li></ol>
+<p><b>Pour associer une ligne de vie à un type&nbsp;:</b>
+</p>
+<ol><li> Sélectionnez la ligne de vie souhaitée dans la vue <b>Modèle</b> ou dans la vue <b>Diagramme</b>.
+</li><li> Dans <b>l'inspecteur d'objets</b>, sélectionnez le champ type.
+</li><li> Cliquez sur le bouton sélecteur.
+</li><li> Dans la boîte de dialogue de <b>sélection d'un type pour l'élément connectable représenté</b>, sélectionnez dans le projet ou les favoris la classe qui définissait le type.
+</li><li> Cliquez sur <b>OK</b>.
+</li></ol>
+<p><b>Pour définir la décomposition d'une ligne de vie&nbsp;:</b>
+</p>
+<ol><li> Sélectionnez la ligne de vie souhaitée dans la vue <b>Modèle</b> ou dans la vue <b>Diagramme</b>.
+</li><li> Dans <b>l'inspecteur d'objets</b>, sélectionnez le champ decomposition.
+</li><li> Cliquez sur le bouton sélecteur.
+</li><li> Dans la boîte de dialogue de <b>sélection d'une interaction référencée</b>, sélectionnez l'interaction souhaitée dans le projet ou les favoris.
+</li><li> Cliquez sur <b>OK</b>.<blockquote><span class="tip"><b>Conseil&nbsp;:</b>&nbsp; Les propriétés decomposition, type, stereotype et referenced element se reflètent également dans le diagramme Communication correspondant.</span></blockquote>
+</li></ol>
+<h2> <span class="mw-headline" id="Voir_aussi">Voir aussi</span></h2>
+<ul><li> <a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Diagrammes_d%27interaction_UML_2.0_-_Index" title="Diagrammes d&#39;interaction UML 2.0 - Index">Diagrammes d'interaction UML 2.0 - Index</a>
+</li></ul>
+
+<!-- 
+NewPP limit report
+Preprocessor node count: 21/1000000
+Post‐expand include size: 162/2097152 bytes
+Template argument size: 128/2097152 bytes
+Expensive parser function count: 0/100
+-->
+
+<!-- Saved in parser cache with key wikidb-rad_xe7_fr_:pcache:idhash:59207-0!*!0!*!*!*!* and timestamp 20141222192919 -->
+</div><div class="printfooter">
+Récupérée de « <a href="http://docwiki.embarcadero.com/RADStudio/XE7/f/index.php?title=Conception_d%27un_diagramme_de_s%C3%A9quence_ou_de_communication_UML_2.0&oldid=138486">http://docwiki.embarcadero.com/RADStudio/XE7/f/index.php?title=Conception_d%27un_diagramme_de_s%C3%A9quence_ou_de_communication_UML_2.0&amp;oldid=138486</a> »</div>
+		<div id="catlinks" class="catlinks"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Sp%C3%A9cial:Cat%C3%A9gories" title="Spécial:Catégories">Catégorie</a>&nbsp;: <ul><li><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Cat%C3%A9gorie:Utilisation_de_RAD_Studio" title="Catégorie:Utilisation de RAD Studio">Utilisation de RAD Studio</a></li></ul></div></div>		<!-- end content -->
+				<div class="visualClear"></div>
+	</div>
+</div></div>
+<div id="column-one">
+	<div id="p-cactions" class="portlet">
+		<h5>Affichages</h5>
+		<div class="pBody">
+			<ul>
+				<li id="ca-nstab-main" class="selected"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Conception_d%27un_diagramme_de_s%C3%A9quence_ou_de_communication_UML_2.0" primary="1" context="subject" title="Voir la page de contenu [alt-shift-c]" accesskey="c">Page</a></li>
+				<li id="ca-talk" class="new"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/f/index.php?title=Discussion:Conception_d%27un_diagramme_de_s%C3%A9quence_ou_de_communication_UML_2.0&action=edit&redlink=1" primary="1" context="talk" title="Discussion au sujet de cette page de contenu [alt-shift-t]" accesskey="t">Discussion</a></li>
+				<li id="ca-viewsource"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/f/index.php?title=Conception_d%27un_diagramme_de_s%C3%A9quence_ou_de_communication_UML_2.0&action=edit" primary="1" title="Cette page est protégée.
+Vous pouvez toutefois en visualiser la source. [alt-shift-e]" accesskey="e">Voir le texte source</a></li>
+				<li id="ca-history"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/f/index.php?title=Conception_d%27un_diagramme_de_s%C3%A9quence_ou_de_communication_UML_2.0&action=history" rel="archives" title="Les versions passées de cette page (avec leurs contributeurs) [alt-shift-h]" accesskey="h">Historique</a></li>
+			</ul>
+		</div>
+	</div>
+	<div class="portlet" id="p-personal">
+		<h5>Outils personnels</h5>
+		<div class="pBody">
+			<ul>
+				<li id="pt-login"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/f/index.php?title=Sp%C3%A9cial:Connexion&returnto=Conception+d%27un+diagramme+de+s%C3%A9quence+ou+de+communication+UML+2.0" title="Vous êtes encouragé(e) à vous identifier ; ce n&#39;est cependant pas obligatoire. [alt-shift-o]" accesskey="o">Créer un compte ou se connecter</a></li>
+			</ul>
+		</div>
+	</div>
+	<div class="portlet" id="p-logo">
+<a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Accueil" style="background-image: url(/RADStudio/XE7/f/skins/common/images/wiki.png);" title="Page principale"></a>
+	</div>
+	<div id="p-search" class="portlet">
+		<h5><label for="searchInput">Rechercher</label></h5>
+		<div id="searchBody" class="pBody">
+			<form action="http://docwiki.embarcadero.com/RADStudio/XE7/f/index.php" id="searchform">
+				<input type="hidden" name="title" value="Spécial:Recherche">
+				<input type="search" name="search" title="Rechercher dans RAD Studio [alt-shift-f]" accesskey="f" id="searchInput">
+				<input type="submit" name="go" value="Lire" title="Aller vers une page portant exactement ce nom si elle existe." id="searchGoButton" class="searchButton">&nbsp;
+				<input type="submit" name="fulltext" value="Rechercher" title="Rechercher les pages comportant ce texte." id="mw-searchButton" class="searchButton">
+			</form>
+		</div>
+	</div>
+	<div class="generated-sidebar portlet" id="p-RAD_Studio_XE7">
+		<h5>RAD Studio XE7</h5>
+		<div class="pBody">
+			<ul>
+				<li id="n-Exemples-XE7"><a href="http://docwiki.embarcadero.com/CodeExamples/XE7/en/Main_Page">Exemples XE7</a></li>
+				<li id="n-Biblioth.C3.A8ques-XE7"><a href="http://docwiki.embarcadero.com/Libraries/XE7/fr/">Bibliothèques XE7</a></li>
+				<li id="n-Accueil---Rubriques-Wiki-XE7"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Accueil">Accueil - Rubriques Wiki XE7</a></li>
+				<li id="n-Nouveaut.C3.A9s-dans-XE7"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Nouveaut%C3%A9s">Nouveautés dans XE7</a></li>
+				<li id="n-Tutoriels"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Tutoriels">Tutoriels</a></li>
+				<li id="n-Plate-forme-d.27applications-FireMonkey"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Plate-forme_d%27applications_FireMonkey">Plate-forme d'applications FireMonkey</a></li>
+				<li id="n-Applications-multi-p.C3.A9riph.C3.A9riques"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Applications_multi-p%C3%A9riph%C3%A9riques_-_Index">Applications multi-périphériques</a></li>
+				<li id="n-Introduction"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Introduction_%C3%A0_RAD_Studio">Introduction</a></li>
+				<li id="n-Etapes-du-d.C3.A9veloppement-d.27un-projet"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Etapes_du_d%C3%A9veloppement_d%27un_projet">Etapes du développement d'un projet</a></li>
+				<li id="n-Types-d.27applications-principaux"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Types_d%27applications_principaux">Types d'applications principaux</a></li>
+				<li id="n-FireDAC"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/FireDAC">FireDAC</a></li>
+				<li id="n-Guide-du-d.C3.A9veloppeur-Windows"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Guide_du_d%C3%A9veloppeur_Windows_-_Index">Guide du développeur Windows</a></li>
+				<li id="n-Outils-de-mod.C3.A9lisation"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Utilisation_des_outils_de_mod%C3%A9lisation">Outils de modélisation</a></li>
+				<li id="n-R.C3.A9f.C3.A9rence-EDI-et-utilitaires-en-ligne-de-commande"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/R%C3%A9f%C3%A9rence_EDI_et_utilitaires_en_ligne_de_commande">Référence EDI et utilitaires en ligne de commande</a></li>
+				<li id="n-R.C3.A9f.C3.A9rence-Delphi"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/R%C3%A9f%C3%A9rence_Delphi">Référence Delphi</a></li>
+				<li id="n-R.C3.A9f.C3.A9rence-C.2B.2B"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/R%C3%A9f%C3%A9rence_C%2B%2B">Référence C++</a></li>
+				<li id="n-Index-des-sujets"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Index">Index des sujets</a></li>
+				<li id="n-HTML5-Builder"><a href="http://docwiki.embarcadero.com/HTML5_Builder/fr/" rel="nofollow">HTML5 Builder</a></li>
+			</ul>
+		</div>
+	</div>
+	<div class="generated-sidebar portlet" id="p-Versions_pr.C3.A9c.C3.A9dentes">
+		<h5>Versions précédentes</h5>
+		<div class="pBody">
+			<ul>
+				<li id="n-Rubriques-XE6"><a href="http://docwiki.embarcadero.com/RADStudio/XE6/fr" rel="nofollow">Rubriques XE6</a></li>
+				<li id="n-Rubriques-XE5"><a href="http://docwiki.embarcadero.com/RADStudio/XE5/fr" rel="nofollow">Rubriques XE5</a></li>
+				<li id="n-Rubriques-XE4"><a href="http://docwiki.embarcadero.com/RADStudio/XE4/fr" rel="nofollow">Rubriques XE4</a></li>
+				<li id="n-Rubriques-XE3"><a href="http://docwiki.embarcadero.com/RADStudio/XE3/fr" rel="nofollow">Rubriques XE3</a></li>
+				<li id="n-Rubriques-XE2"><a href="http://docwiki.embarcadero.com/RADStudio/XE2/fr" rel="nofollow">Rubriques XE2</a></li>
+				<li id="n-Rubriques-XE"><a href="http://docwiki.embarcadero.com/RADStudio/XE/fr" rel="nofollow">Rubriques XE</a></li>
+				<li id="n-Rubriques-2010"><a href="http://docwiki.embarcadero.com/RADStudio/2010/fr" rel="nofollow">Rubriques 2010</a></li>
+			</ul>
+		</div>
+	</div>
+	<div id="p-lang" class="portlet">
+		<h5>Autres langues</h5>
+		<div class="pBody">
+			<ul>
+				<li class="interwiki-en"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/en/Designing_a_UML_2.0_Sequence_or_Communication_Diagram" title="Designing a UML 2.0 Sequence or Communication Diagram" lang="en" hreflang="en">English</a></li>
+				<li class="interwiki-de"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/de/UML_2.0-Sequenzdiagramme_oder_-Kommunikationsdiagramme_erstellen" title="UML 2.0-Sequenzdiagramme oder -Kommunikationsdiagramme erstellen" lang="de" hreflang="de">Deutsch</a></li>
+				<li class="interwiki-ja"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/ja/UML_2.0_%E3%82%B7%E3%83%BC%E3%82%B1%E3%83%B3%E3%82%B9%E5%9B%B3%E3%81%BE%E3%81%9F%E3%81%AF%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%9B%B3%E3%82%92%E8%A8%AD%E8%A8%88%E3%81%99%E3%82%8B" title="UML 2.0 シーケンス図またはコミュニケーション図を設計する" lang="ja" hreflang="ja">日本語</a></li>
+			</ul>
+		</div>
+	</div>
+	<div class="generated-sidebar portlet" id="p-Assistance">
+		<h5>Assistance</h5>
+		<div class="pBody">
+			<ul>
+				<li id="n-Probl.C3.A8mes-connus-et-correctifs-r.C3.A9cents"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Probl%C3%A8mes_connus_dans_l%27aide">Problèmes connus et correctifs récents</a></li>
+				<li id="n-Page-al.C3.A9atoire"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Sp%C3%A9cial:Page_au_hasard">Page aléatoire</a></li>
+				<li id="n-Modifications-r.C3.A9centes"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Sp%C3%A9cial:Modifications_r%C3%A9centes">Modifications récentes</a></li>
+				<li id="n-Aide"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Aide:Accueil">Aide</a></li>
+			</ul>
+		</div>
+	</div>
+	<div class="portlet" id="p-tb">
+		<h5>Outils</h5>
+		<div class="pBody">
+			<ul>
+				<li id="t-whatlinkshere"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Sp%C3%A9cial:Pages_li%C3%A9es/Conception_d%27un_diagramme_de_s%C3%A9quence_ou_de_communication_UML_2.0" title="Liste des pages liées à celle-ci [alt-shift-j]" accesskey="j">Pages liées</a></li>
+				<li id="t-recentchangeslinked"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Sp%C3%A9cial:Suivi_des_liens/Conception_d%27un_diagramme_de_s%C3%A9quence_ou_de_communication_UML_2.0" title="Liste des modifications récentes des pages liées à celle-ci [alt-shift-k]" accesskey="k">Suivi des pages liées</a></li>
+				<li id="t-specialpages"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/Sp%C3%A9cial:Pages_sp%C3%A9ciales" title="Liste de toutes les pages spéciales [alt-shift-q]" accesskey="q">Pages spéciales</a></li>
+				<li><a href="http://docwiki.embarcadero.com/RADStudio/XE7/f/index.php?title=Conception_d%27un_diagramme_de_s%C3%A9quence_ou_de_communication_UML_2.0&printable=yes" rel="alternate">Version imprimable</a></li>
+				<li id="t-permalink"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/f/index.php?title=Conception_d%27un_diagramme_de_s%C3%A9quence_ou_de_communication_UML_2.0&oldid=138486" title="Lien permanent vers cette version de la page">Adresse de cette version</a></li>
+			</ul>
+		</div>
+	</div>
+</div><!-- end of the left (by default at least) column -->
+<div class="visualClear"></div>
+<div id="footer">
+	<ul id="f-list">
+		<li id="lastmod"> Dernière modification de cette page le 14 novembre 2013 à 20:46.<br></li>
+		<li id="privacy"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/RAD_Studio:Confidentialit%C3%A9" title="RAD Studio:Confidentialité">Politique de confidentialité</a></li>
+		<li id="about"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/RAD_Studio:%C3%80_propos" title="RAD Studio:À propos">À propos de RAD Studio</a></li>
+		<li id="disclaimer"><a href="http://docwiki.embarcadero.com/RADStudio/XE7/fr/RAD_Studio:Avertissements_g%C3%A9n%C3%A9raux" title="RAD Studio:Avertissements généraux">Avertissements</a></li>
+	<li id="contactus"><a href="mailto:documentation@embarcadero.com?subject=Feedback%20about%20Conception%20d%27un%20diagramme%20de%20s%C3%A9quence%20ou%20de%20communication%20UML%202.0">Envoyer mon commentaire</a></li>
+	</ul>
+</div>
+</div>
+<script>if(window.mw){
+mw.loader.load(["ext.treeandmenu","mediawiki.user","mediawiki.page.ready"], null, true);
+}</script><script src="./Conception d'un diagramme de séquence ou de communication UML 2.0 - RAD Studio_files/load(3).php" type="text/javascript"></script>
+<!-- Served in 0.257 secs. --><script type="text/javascript" src="./Conception d'un diagramme de séquence ou de communication UML 2.0 - RAD Studio_files/jquery.cookie.js"></script>
+<script type="text/javascript" src="./Conception d'un diagramme de séquence ou de communication UML 2.0 - RAD Studio_files/jquery.fixedtableheader.js"></script>
+<script type="text/javascript" src="./Conception d'un diagramme de séquence ou de communication UML 2.0 - RAD Studio_files/jquery.protected.js"></script>
+<script type="text/javascript" src="./Conception d'un diagramme de séquence ou de communication UML 2.0 - RAD Studio_files/jquery.switch.js"></script>
+<style type="text/css">.appmethod { display:none; }</style><script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script><script src="./Conception d'un diagramme de séquence ou de communication UML 2.0 - RAD Studio_files/ga.js" type="text/javascript"></script>
+<script type="text/javascript">
+try {
+var pageTracker = _gat._getTracker("UA-7083814-1");
+pageTracker._trackPageview();
+} catch(err) {}</script>
+</body></html>

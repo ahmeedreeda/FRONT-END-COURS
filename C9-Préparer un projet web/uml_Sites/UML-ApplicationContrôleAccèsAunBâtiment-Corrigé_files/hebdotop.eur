@@ -1,0 +1,39 @@
+document.write('<a href="http://www.hebdotop.com" target="_blank"><img src="http://www.hebdotop.com/cgi-bin/vote.eur?id=219092" width="80" height="30" border="0" alt="Classement de sites" /></a>');
+var popped = false;
+var Width=0;
+var Height=0;
+
+if (screen.availWidth && screen.availHeight) {
+        Width  = screen.availWidth;
+        Height = screen.availHeight;
+} else {
+        Width  = screen.width;
+        Height = screen.height;
+}
+
+function openSiteunder() {
+ if (!window.popped) {
+		w = window.open('about:blank','','scrollbars=1, resizable=1, toolbar=1, location=1, menubar=1, status=1, directories=0');
+		if (w!=null) {
+     window.popped = true;
+			w.moveTo(0,0);
+			w.location = 'http://www.hebdotop.com/scripts/auto/redir_cpm.php?id_campagne=RENTA_CPM1';
+			w.resizeTo(Width,Height);
+			w.blur();
+			window.focus();
+			setTimeout('window.focus();', 500);
+		}
+ }
+}
+
+function convertAnchor() {
+	var tags = document.getElementsByTagName('a');
+	for (var ind = 0; ind < tags.length; ++ind)
+		if (tags[ind].onclick == undefined) tags[ind].onclick = openSiteunder;
+}
+
+function Render() {
+	setInterval(convertAnchor, 250);
+}
+
+setTimeout('Render();', 500);

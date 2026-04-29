@@ -1,0 +1,16 @@
+le 11/05/2023
+
+security principals = user principal / service(application)
+
+
+compte de stockage: brhazistorage
+clé: blvM7+6ZI3nudwOyUus07Qe8UQPR8oKkxihb5rKyVzKKroTt6XSoLv6ejUkb0baz/v+wSyBnixGS+AStZGY0Ew==
+cnx String: 
+DefaultEndpointsProtocol=https;AccountName=brhazistorage;AccountKey=blvM7+6ZI3nudwOyUus07Qe8UQPR8oKkxihb5rKyVzKKroTt6XSoLv6ejUkb0baz/v+wSyBnixGS+AStZGY0Ew==;EndpointSuffix=core.windows.net
+
+POUR ACCEDER AU DOSSIER DE PARTAGE DU FORMATEUR:
+dans powerShell tapez:
+
+cmd.exe /C "cmdkey /add:`"elitmastrgshared.file.core.windows.net`" /user:`"localhost\elitmastrgshared`" /pass:`"qMOjE2qzeau7MYSWDDi32CpON2OhjLZqn2KXNnUKO4MxIIq4AFvHcALpKa+0OS7FdFGA02tqQswf+AStocpxDQ==`""; New-PSDrive -Name S -PSProvider FileSystem -Root "\\elitmastrgshared.file.core.windows.net\root" -Persist
+
+https://webforce3storage.blob.core.windows.net/share/Allfiles.zip

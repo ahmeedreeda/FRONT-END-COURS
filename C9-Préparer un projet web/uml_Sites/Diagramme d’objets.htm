@@ -1,0 +1,259 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<!-- saved from url=(0076)http://www-inf.it-sudparis.eu/COURS/CSC4002/EnLigne/Cours/CoursUML/5.15.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+<title>Diagramme d’objets</title>
+
+<meta name="generator" content="TeX4ht (http://www.cse.ohio-state.edu/~gurari/TeX4ht/)">
+<meta name="originator" content="TeX4ht (http://www.cse.ohio-state.edu/~gurari/TeX4ht/)">
+<!-- html,png,fn-in,next,section+,hook+,info,index=2 -->
+<meta name="src" content="coursuml-html.tex">
+<meta name="date" content="2012-05-17 13:28:00">
+<link rel="stylesheet" type="text/css" href="./Diagramme d’objets_files/coursuml-html.css">
+<link rel="stylesheet" href="./Diagramme d’objets_files/menuAvecLongueur.css" type="text/css">
+</head>
+<body bgcolor="#FFFFFF" text="#000000">
+<table class="pourhauteur" width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tbody><tr>
+    <td width="19%" valign="top"> 
+      <table border="0" cellspacing="0" cellpadding="0" width="100%">
+        <tbody><tr> 
+          <td><img src="./Diagramme d’objets_files/bandeau_menu.png" width="249" height="119" alt=""></td>
+        </tr>
+        <tr> 
+          <td> 
+            <table class="pourhauteur" width="249" border="0" cellspacing="0" cellpadding="0" bgcolor="#B8E4E6">
+              <tbody><tr> 
+                <td align="left"><img src="./Diagramme d’objets_files/pixel.gif" width="2" height="700" alt=""></td>
+                <td valign="top" height="384" align="center"> 
+                  <table class="pourhauteur" border="0" cellspacing="0" cellpadding="0" width="237">
+<tbody><tr>
+  <td colspan="3"></td>
+</tr>
+<tr>
+  <td width="1" class="section"><img src="./Diagramme d’objets_files/espaceur.gif" width="1" height="20" alt=""></td>
+  <td style="vertical-align:top;" width="12" class="section"><img src="./Diagramme d’objets_files/carre.gif" width="12" height="11" alt=""></td>
+  <td class="section">&nbsp;<a href="http://www-inf.it-sudparis.eu/COURS/CSC4002/EnLigne/Cours/CoursUML/index.html" class="section">Accueil</a></td>
+</tr>
+<tr>
+  <td colspan="3"></td>
+</tr>
+<tr>
+  <td width="1" class="section"><img src="./Diagramme d’objets_files/espaceur.gif" width="1" height="20" alt=""></td>
+  <td style="vertical-align:top;" width="12" class="section"><img src="./Diagramme d’objets_files/carre.gif" width="12" height="11" alt=""></td>
+  <td class="section">&nbsp;<a href="http://www-inf.it-sudparis.eu/COURS/CSC4002/EnLigne/Cours/CoursUML/1.html" class="section">Sommaire</a></td>
+</tr>
+<tr>
+  <td colspan="3"></td>
+</tr>
+<tr>
+  <td width="1" class="section"><img src="./Diagramme d’objets_files/espaceur.gif" width="1" height="20" alt=""></td>
+  <td style="vertical-align:top;" width="12" class="section"><img src="./Diagramme d’objets_files/carre.gif" width="12" height="11" alt=""></td>
+  <td class="section">&nbsp;<a href="http://www-inf.it-sudparis.eu/COURS/CSC4002/EnLigne/Cours/CoursUML/2.html" class="section">1&nbsp; Objectifs de ce cours de modélisation orientée objet</a></td>
+</tr>
+<tr>
+  <td colspan="3"></td>
+</tr>
+<tr>
+  <td width="1" class="section"><img src="./Diagramme d’objets_files/espaceur.gif" width="1" height="20" alt=""></td>
+  <td style="vertical-align:top;" width="12" class="section"><img src="./Diagramme d’objets_files/carre.gif" width="12" height="11" alt=""></td>
+  <td class="section">&nbsp;<a href="http://www-inf.it-sudparis.eu/COURS/CSC4002/EnLigne/Cours/CoursUML/3.html" class="section">2&nbsp; Généralités sur la modélisation orienté objet et sur UML</a></td>
+</tr>
+<tr>
+  <td colspan="3"></td>
+</tr>
+<tr>
+  <td width="1" class="section"><img src="./Diagramme d’objets_files/espaceur.gif" width="1" height="20" alt=""></td>
+  <td style="vertical-align:top;" width="12" class="section"><img src="./Diagramme d’objets_files/carre.gif" width="12" height="11" alt=""></td>
+  <td class="section">&nbsp;<a href="http://www-inf.it-sudparis.eu/COURS/CSC4002/EnLigne/Cours/CoursUML/4.html" class="section">3&nbsp; Analyse, vues cas d'utilisation et processus</a></td>
+</tr>
+<tr>
+  <td colspan="3"></td>
+</tr>
+<tr>
+  <td width="1" class="section"><img src="./Diagramme d’objets_files/espaceur.gif" width="1" height="20" alt=""></td>
+  <td style="vertical-align:top;" width="12" class="section"><img src="./Diagramme d’objets_files/carre.gif" width="12" height="11" alt=""></td>
+  <td class="section">&nbsp;<a href="http://www-inf.it-sudparis.eu/COURS/CSC4002/EnLigne/Cours/CoursUML/5.html" class="section">4&nbsp; Analyse et conception, aspects statiques de la vue logique</a></td>
+</tr>
+<tr>
+  <td colspan="3"></td>
+</tr>
+<tr>
+  <td width="1" class="subsection"><img src="./Diagramme d’objets_files/espaceur.gif" width="1" height="20" alt=""></td>
+  <td style="vertical-align:top;" width="12" class="subsection"><img src="./Diagramme d’objets_files/carre.gif" width="12" height="11" alt=""></td>
+  <td class="subsection">&nbsp;<a href="http://www-inf.it-sudparis.eu/COURS/CSC4002/EnLigne/Cours/CoursUML/5.13.html" class="subsection">4.1&nbsp; Diagrammes communs à l'analyse et à la conception</a></td>
+</tr>
+<tr>
+  <td colspan="3"></td>
+</tr>
+<tr>
+  <td width="1" class="subsection"><img src="./Diagramme d’objets_files/espaceur.gif" width="1" height="20" alt=""></td>
+  <td style="vertical-align:top;" width="12" class="subsection"><img src="./Diagramme d’objets_files/carre.gif" width="12" height="11" alt=""></td>
+  <td class="subsection">&nbsp;<a href="http://www-inf.it-sudparis.eu/COURS/CSC4002/EnLigne/Cours/CoursUML/5.14.html" class="subsection">4.2&nbsp; Diagramme de classes</a></td>
+</tr>
+<tr>
+  <td colspan="3"></td>
+</tr>
+<tr>
+  <td width="1" class="selectionne"><img src="./Diagramme d’objets_files/espaceur.gif" width="1" height="20" alt=""></td>
+  <td style="vertical-align:top;" width="12" class="selectionne"><img src="./Diagramme d’objets_files/carre.gif" width="12" height="11" alt=""></td>
+  <td class="selectionne">&nbsp;4.3&nbsp; Diagramme d'objets</td>
+</tr>
+<tr>
+  <td colspan="3"></td>
+</tr>
+<tr>
+  <td width="1" class="subsection"><img src="./Diagramme d’objets_files/espaceur.gif" width="1" height="20" alt=""></td>
+  <td style="vertical-align:top;" width="12" class="subsection"><img src="./Diagramme d’objets_files/carre.gif" width="12" height="11" alt=""></td>
+  <td class="subsection">&nbsp;<a href="http://www-inf.it-sudparis.eu/COURS/CSC4002/EnLigne/Cours/CoursUML/5.16.html" class="subsection">4.4&nbsp; Concepts avancés du diagramme de classes</a></td>
+</tr>
+<tr>
+  <td colspan="3"></td>
+</tr>
+<tr>
+  <td width="1" class="section"><img src="./Diagramme d’objets_files/espaceur.gif" width="1" height="20" alt=""></td>
+  <td style="vertical-align:top;" width="12" class="section"><img src="./Diagramme d’objets_files/carre.gif" width="12" height="11" alt=""></td>
+  <td class="section">&nbsp;<a href="http://www-inf.it-sudparis.eu/COURS/CSC4002/EnLigne/Cours/CoursUML/6.html" class="section">5&nbsp; Analyse et conception, aspects dynamiques de la vue logique</a></td>
+</tr>
+<tr>
+  <td colspan="3"></td>
+</tr>
+<tr>
+  <td width="1" class="section"><img src="./Diagramme d’objets_files/espaceur.gif" width="1" height="20" alt=""></td>
+  <td style="vertical-align:top;" width="12" class="section"><img src="./Diagramme d’objets_files/carre.gif" width="12" height="11" alt=""></td>
+  <td class="section">&nbsp;<a href="http://www-inf.it-sudparis.eu/COURS/CSC4002/EnLigne/Cours/CoursUML/7.html" class="section">6&nbsp; Conception, aspects langage et technique</a></td>
+</tr>
+<tr>
+  <td colspan="3"></td>
+</tr>
+<tr>
+  <td width="1" class="section"><img src="./Diagramme d’objets_files/espaceur.gif" width="1" height="20" alt=""></td>
+  <td style="vertical-align:top;" width="12" class="section"><img src="./Diagramme d’objets_files/carre.gif" width="12" height="11" alt=""></td>
+  <td class="section">&nbsp;<a href="http://www-inf.it-sudparis.eu/COURS/CSC4002/EnLigne/Cours/CoursUML/8.html" class="section">7&nbsp; Conception, vues développement et physique</a></td>
+</tr>
+<tr>
+  <td colspan="3"></td>
+</tr>
+<tr>
+  <td width="1" class="section"><img src="./Diagramme d’objets_files/espaceur.gif" width="1" height="20" alt=""></td>
+  <td style="vertical-align:top;" width="12" class="section"><img src="./Diagramme d’objets_files/carre.gif" width="12" height="11" alt=""></td>
+  <td class="section">&nbsp;<a href="http://www-inf.it-sudparis.eu/COURS/CSC4002/EnLigne/Cours/CoursUML/9.html" class="section">8&nbsp; Conclusion</a></td>
+</tr>
+<tr>
+  <td colspan="3"></td>
+</tr>
+<tr>
+  <td width="1" class="section"><img src="./Diagramme d’objets_files/espaceur.gif" width="1" height="20" alt=""></td>
+  <td style="vertical-align:top;" width="12" class="section"><img src="./Diagramme d’objets_files/carre.gif" width="12" height="11" alt=""></td>
+  <td class="section">&nbsp;<a href="http://www-inf.it-sudparis.eu/COURS/CSC4002/EnLigne/Cours/CoursUML/10.html" class="section">9&nbsp; Bibliographie</a></td>
+</tr>
+                  </tbody></table>
+                  <br>
+                </td>
+                <td class="pourhauteur" align="right" valign="top"><img src="./Diagramme d’objets_files/pixel.gif" width="2" height="700" alt=""></td>
+              </tr>
+              <tr valign="top"> 
+                <td colspan="3"> 
+                  <table border="0" cellspacing="0" cellpadding="0" width="100%">
+                    <tbody><tr> 
+                      <td valign="bottom" width="3%" rowspan="2"> <img src="./Diagramme d’objets_files/pixel.gif" width="2" height="25" alt=""></td>
+                      <td valign="middle" width="8%" align="center"><img src="./Diagramme d’objets_files/lettre.png" width="14" height="11" alt=""></td>
+                      <td valign="middle" width="77%">&nbsp;<a href="http://www-inf.it-sudparis.eu/COURS/CSC4002/EnLigne/Cours/CoursUML/5.15.html#" class="contact" onclick="window.open(&#39;contact.html&#39;,&#39;&#39;,&#39;width=320,height=250&#39;)">Contacts</a></td>
+                      <td align="right" width="12%" rowspan="2"><img src="./Diagramme d’objets_files/angle.gif" width="23" height="25" alt=""></td>
+                    </tr>
+                    <tr> 
+                      <td valign="bottom" colspan="2"><img src="./Diagramme d’objets_files/pixel.gif" width="224" height="2" alt=""></td>
+                    </tr>
+                  </tbody></table>
+                </td>
+              </tr>
+            </tbody></table>
+<p>
+<a href="http://validator.w3.org/check?uri=referer">W3C validator</a>
+</p>
+          </td>
+        </tr>
+      </tbody></table>
+    </td>
+    <td width="81%" valign="top"> 
+      <table class="pourhauteur" width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tbody><tr> 
+          <td colspan="2" height="4"><img src="./Diagramme d’objets_files/espaceur.gif" width="20" height="27" alt=""></td>
+          <td height="4" valign="bottom" width="90%"> 
+            <div align="right" class="departement"> Département INF &nbsp;</div>
+          </td>
+          <td rowspan="2" valign="bottom" width="6%" align="right"><img src="./Diagramme d’objets_files/logotelecomsudparis-old.png" width="65" height="65" alt=""></td>
+        </tr>
+        <tr class="titre"> 
+          <td height="9" bgcolor="#FFFFFF"></td>
+          <td height="9"><img src="./Diagramme d’objets_files/puce_titre.gif" width="27" height="22" alt=""></td>
+          <td height="9" width="90%" class="titre_cours"><b>&nbsp;Conception et programmation orientées objet</b></td>
+        </tr>
+        <tr> 
+          <td colspan="4"> 
+            <p><img src="./Diagramme d’objets_files/espaceur.gif" width="20" height="31" alt=""></p></td>
+        </tr>
+        <tr> 
+          <td valign="top" rowspan="2"><img src="./Diagramme d’objets_files/espaceur.gif" width="10" height="500" alt=""></td>
+          <td valign="top" align="right" rowspan="2"><img src="./Diagramme d’objets_files/angle_titre.gif" width="20" height="17" alt=""></td>
+          <td valign="top" width="90%" class="fond" rowspan="2"><br>
+
+<h4 class="subsectionHead"><span class="titlemark">4.3</span> <a id="x52-510004.3" name="x52-510004.3"></a>Diagramme d’objets</h4>
+
+<ul class="itemize1">
+<li class="itemize">Illustration des liens entre objets dans un scénario / une
+configuration donnée</li>
+</ul>
+
+<div class="center">
+<!--l. 925-->
+
+<p class="noindent"><!--l. 926--></p>
+
+<p class="noindent"><img src="./Diagramme d’objets_files/liens_entre_objets.png" alt="Figures/liens_entre_objets"></p>
+</div><a id="x52-51001" name="x52-51001"></a> <a id="x52-51002" name="x52-51002"></a> <a id="x52-51003" name="x52-51003"></a> <a id="x52-51004" name="x52-51004"></a> <a id="x52-51005" name="x52-51005"></a> <a id="x52-51006" name="x52-51006"></a> <a id="x52-51007" name="x52-51007"></a>
+
+<p>&nbsp;&nbsp;&nbsp;<a href="http://www-inf.it-sudparis.eu/COURS/CSC4002/EnLigne/Cours/CoursUML/5.14.30.html"><span class="crosslink">&nbsp;précédent&nbsp;</span></a>&nbsp;&nbsp;&nbsp;<a href="http://www-inf.it-sudparis.eu/COURS/CSC4002/EnLigne/Cours/CoursUML/5.16.html"><span class="crosslink">&nbsp;suivant&nbsp;</span></a> 
+<!--l. 936--></p>
+
+<p class="indent"></p>
+<hr width="60%">
+
+<p><!--l. 939--></p>
+
+<p class="indent">Un diagramme d’objets est particulièrement utile quand
+vous voulez décrire comment les objets dans le système
+«&nbsp;travaillent&nbsp;» ensemble dans un scénario donné. Un diagramme
+d’objets représente une configuration donnée. La notation UML de
+l’objet est très simple. Un objet est un rectangle avec le nom de
+l’objet et le nom de la classe séparés par le signe «&nbsp;:&nbsp;» et
+soulignés. Le nom de l’objet est facultatif : sans nom d’objet,
+l’objet est dit «&nbsp;anonyme&nbsp;». Lorsque deux classes sont reliées
+par deux associations, le nom de l’instance d’association dessinée
+doit être précisée pour lever l’ambiguïté. Clairement, un diagramme
+d’objets doit respecter les contraintes d’un diagramme de classes :
+par exemple ne pas tracer de liens entre deux objets dont les classes ne sont
+pas reliées dans le diagramme de classes. <!--l. 954--></p>
+
+<p class="indent"><!--l. 957--></p>
+
+<p class="noindent"><span class="basdepage">D. Conan, C. Taconet, C. Bac,
+Télécom SudParis, CSC&nbsp;4002, Octobre 2011<img align="right" src="./Diagramme d’objets_files/angle_titre.gif" width="20" height="17" alt=""><a id="tail5.15.html" name="tail5.15.html"></a></span></p>
+	  </td>
+          <td width="6%" align="left" valign="bottom"></td>
+        </tr>
+        <tr>
+          <td width="6%" align="left" valign="bottom"></td>
+        </tr>
+        <tr> 
+          <td valign="top"></td>
+          <td valign="top" align="right"></td>
+          <td valign="top" width="90%" class="fond"><img src="./Diagramme d’objets_files/espaceur.gif" width="600" height="10" alt=""></td>
+          <td align="left" valign="bottom"></td>
+        </tr>
+      </tbody></table>
+    </td>
+  </tr>
+</tbody></table>
+
+
+</body></html>

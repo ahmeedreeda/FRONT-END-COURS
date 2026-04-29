@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script
+      crossorigin
+      src="https://unpkg.com/react@16/umd/react.development.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@16/umd/react-dom.development.js"
+    ></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  </head>
+  <body>
+    <div id="like_button_container"></div>
+    <div id="root"></div>
+
+    <!-- Load our React component. -->
+    <script type="text/babel">
+      class LoggingButton extends React.Component {
+        // Cette syntaxe nous assure que `this` est bien lié dans la méthode handleClick.
+        // Attention : cette syntaxe est encore *expérimentale*.
+        constructor(props) {
+          super(props);
+          this.handleClick = this.handleClick.bind(this);
+        }
+        handleClick() {
+          console.log("this vaut :" + this.toString());
+        }
+        render() {
+          return <button onClick={this.handleClick}>Clique ici</button>;
+        }
+      }
+
+      class Clock extends React.Component {
+        constructor(props) {
+          super(props);
+          this.state = { date: new Date() };
+        }
+        render() {
+          return (
+            <div>
+              <h1>Bonjour, monde !</h1>
+              <h2>Il est {this.state.date.toLocaleTimeString()}.</h2>
+              <LoggingButton />
+            </div>
+          );
+        }
+        componentDidMount() {
+          this.cptID = setInterval(() => this.tick(), 1000);
+        }
+        componentWillUnmount() {
+          clearInterval(this.cptID);
+        }
+
+        tick() {
+          this.setState(() => ({ date: new Date() }));
+        }
+      }
+
+      function FormattedDate(props) {
+        return <h2>Il est {props.date.toLocaleTimeString()}.</h2>;
+      }
+      //************** render
+      ReactDOM.render(<Clock />, document.getElementById("root"));
+
+      // Un composant peut choisir de passer son état à ses enfants via des props :
+    </script>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+{
+  "pays": [
+    {
+      "code": "mr",
+      "name": "maroc",
+      "continent": "afrique",
+      "surfaceArea": 254300,
+      "image": "logo",
+      "indepYear": 1956,
+      "population": 40000000,
+      "cities": [
+        {
+          "name": "rabat",
+          "district": "rabat sallé",
+          "population": 325146,
+          "capital": true
+        },
+        {
+          "name": "casa",
+          "district": "casa-settat",
+          "population": 63524174,
+          "capital": false
+        }
+      ]
+    },
+    {
+      "code": "fr",
+      "name": "France",
+      "continent": "Europe",
+      "surfaceArea": 635241,
+      "image": "logo",
+      "indepYear": 1945,
+      "population": 63524178,
+      "cities": [
+        {
+          "name": "paris",
+          "district": "dist paris",
+          "population": 635241,
+          "capital": true
+        },
+        {
+          "name": "bordeaux",
+          "district": "dist bordeaux",
+          "population": 555555,
+          "capital": false
+        }
+      ]
+    },
+    {
+      "code": "ca",
+      "name": "canada",
+      "continent": "Amerique",
+      "surfaceArea": 96857423,
+      "image": "logo",
+      "indepYear": 1960,
+      "population": 85471236,
+      "cities": [
+        {
+          "name": "otawa",
+          "district": "dist otawa",
+          "population": 968532154,
+          "capital": true
+        },
+        {
+          "name": "ville2",
+          "district": "dist 2",
+          "population": 6356241,
+          "capital": false
+        }
+      ]
+    }
+  ]
+}

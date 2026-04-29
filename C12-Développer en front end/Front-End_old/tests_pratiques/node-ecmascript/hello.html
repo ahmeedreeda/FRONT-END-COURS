@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>View results on the browser's Console window</h3>
+
+<script type="text/javascript">
+const inscriptions=[ 
+    {id:10,nom:'Rami',filiere:'DEV'}, 
+    {id:11,nom:'Kamali',filiere:'DEV'}, 
+    {id:12,nom:'Fahmi',filiere:'DEV'}, 
+    {id:13,nom:'Chaouki',filiere:'DEV'} 
+];
+function addInscription(insc)
+{
+    const lesInsc =[...inscriptions, insc];
+    return lesInsc;
+}
+
+let uneInsc = {id:14,nom:'Said',filiere:'DD'}
+console.log(addInscription(uneInsc));
+
+console.log(inscriptions)
+
+const personne={ nom:"fatihi", age:23, adresse:{rue:14,ville:"casa"} }
+const {nom,age,adresse:{rue},adresse:{ville}}=personne
+console.log(nom,age,rue,ville)
+
+</script>
+</body>
+</html>

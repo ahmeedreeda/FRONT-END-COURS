@@ -1,0 +1,590 @@
+<html><head><title>Nouveautés UML 2.0 : Diagrammes de classes et Diagrammes d'architecture - Club d'entraide des développeurs francophones</title>
+
+  
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+  <meta name="generator" content="developpez-com">
+  <meta name="description" content="UML 2.0 : Nouveautés des diagrammes de classes et diagrammes d'architecture">
+  <meta name="keywords" content="Article, UML2, UML2.0, nouveautés, classe, architecture, diagramme, structure, composite, port, interfaces, comportement, connecteurs, signal">
+  <meta name="MS.LOCALE" content="fr-FR">
+  <link rel="stylesheet" type="text/css" href="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/mainstyle.css">
+  <link rel="stylesheet" type="text/css" media="print" href="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/printer.css">  
+  <link rel="stylesheet" type="text/css" media="screen" href="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/article.css"></head><body> <table cellspacing="5" width="100%">
+  <tbody><tr>
+    <td align="center">
+     <table cellpadding="0" cellspacing="0" width="100%">
+     <tbody><tr><td>
+      <table cellspacing="0" width="100%">
+      <tbody><tr>
+        <td>
+          <a href="http://www.developpez.com/"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/logo.gif" alt="Accueil"></a>
+        </td>
+        <td align="center" valign="middle">
+     <span class="cachee">
+	  <!--JavaScript Tag // Tag for network 224: Hi-Media France // Website: zzz - developpez.com -->
+     <script type="text/javascript"><!--
+     document.write('<scr'+'ipt language="javascript1.1"     src="http://adserver.adtech.de/addyn|3.0|224|1409203|0|1|ADTECH;loc=100;target=_blank; grp=1;misc='+new	  Date().getTime()+'"></scri'+'pt>');
+     //-->
+     </script><script language="javascript1.1" src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/addyn3.js"></script><a href="http://adserver.adtech.de/adlink%7C224%7C1409203%7C0%7C1%7CAdId=1491195;BnId=3;itime=194797853;nodecode=yes;link=http://www.developpez.com" target="_blank"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bigbanner-dev-site-n4.gif" alt="click here" border="0"></a>
+<noscript><div><a
+href="http://adserver.adtech.de/adlink|3.0|224|1409203|0|1|ADTECH;loc=300;grp=1"><img
+src="http://adserver.adtech.de/adserv|3.0|224|1409203|0|1|ADTECH;loc=300;grp=1"
+alt="" /></a></div></noscript>
+     <!-- End of JavaScript Tag -->
+     </span>
+        </td>
+      </tr>
+      </tbody></table>
+      <table cellspacing="0" width="100%">
+      <tbody><tr>
+          <td class="tdha"></td>
+          <td valign="top">
+	     <div class="cachee">
+             <form method="get" action="http://www.google.com/custom">
+             <div><b>Rechercher:</b>
+             <input name="q" size="20" maxlength="255" value="" type="text">
+             <input name="sa" value="Go" type="submit"><br>
+             <input name="cof" value="L:http://www.developpez.com/template/logo.gif;AH:center;GL:0;S:http://www.developpez.com;AWFID:466bd8f66d98f56f;" type="hidden">
+             <input name="domains" value="developpez.com;developpez.net" type="hidden">
+             <input name="sitesearch" value="developpez.com" checked="checked" type="radio"><span class="dev">sur developpez.com</span>
+             <input name="sitesearch" value="developpez.net" type="radio"><span class="dev">sur les forums</span>
+             </div></form>
+	     </div>
+          </td>
+          <td align="right">
+             <span class="cachee">
+              <a href="http://www.developpez.net/forums/index.php" onclick="window.open(this.href); return false;" class="ntdrub">Forums</a>&nbsp;|&nbsp;<a href="http://general.developpez.com/cours/" class="ntdrub">Tutoriels</a>&nbsp;|&nbsp;<a href="http://general.developpez.com/faq/" class="ntdrub">F.A.Q's</a>&nbsp;|&nbsp;<a href="http://club.developpez.com/redaction/" class="ntdrub">Participez</a>&nbsp;|&nbsp;<a href="http://www.developpez.com/hebergement/" class="ntdrub">Hébergement</a>&nbsp;|&nbsp;<a href="http://club.developpez.com/contacts/" class="ntdrub">Contacts</a>
+             </span>
+          </td>
+          <td class="tdha"></td>
+      </tr>
+      <tr><td class="tdhb"></td></tr>
+      </tbody></table>
+    </td>
+  </tr>
+  <tr>
+    <td>
+    <table class="cachee" cellpadding="0" cellspacing="0" width="100%">
+    <tbody><tr>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/begh.gif" alt=""></td>
+      <td class="bgmarron"><a href="http://www.developpez.com/" class="ntdrub">Accueil</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bdh_002.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bgh.gif" alt=""></td>
+      <td class="bgjaune"><a href="http://conception.developpez.com/" class="ntdrub">Conception</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bdh.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bgh.gif" alt=""></td>
+      <td class="bgjaune"><a href="http://java.developpez.com/" class="ntdrub">Java</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bdh.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bgh.gif" alt=""></td>
+      <td class="bgjaune"><a href="http://dotnet.developpez.com/" class="ntdrub">DotNET</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bdh.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bgh.gif" alt=""></td>
+      <td class="bgjaune"><a href="http://vb.developpez.com/" class="ntdrub">Visual&nbsp;Basic</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bdh.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bgh.gif" alt=""></td>
+      <td class="bgjaune"><a href="http://c.developpez.com/" class="ntdrub">&nbsp;C&nbsp;</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bdh.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bgh.gif" alt=""></td>
+      <td class="bgjaune"><a href="http://cpp.developpez.com/" class="ntdrub">C++</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bdh.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bgh.gif" alt=""></td>
+      <td class="bgjaune"><a href="http://delphi.developpez.com/" class="ntdrub">Delphi</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bdh.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bgh.gif" alt=""></td>
+      <td class="bgjaune"><a href="http://office.developpez.com/" class="ntdrub">MS-Office</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bdh.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bgh.gif" alt=""></td>
+      <td class="bgjaune"><a href="http://sgbd.developpez.com/" class="ntdrub">SQL&nbsp;&amp;&nbsp;SGBD</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bdh.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bgh.gif" alt=""></td>
+      <td class="bgjaune"><a href="http://oracle.developpez.com/" class="ntdrub">Oracle</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bdh.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bgh.gif" alt=""></td>
+      <td class="bgjaune"><a href="http://4d.developpez.com/" class="ntdrub">&nbsp;4D&nbsp;</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bdh.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bgh.gif" alt=""></td>
+      <td class="bgjaune"><a href="http://business-intelligence.developpez.com/" class="ntdrub">Business&nbsp;Intelligence</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bdh.gif" alt=""></td>
+   </tr>
+   </tbody></table>
+   </td></tr>
+   <tr><td>
+    <table class="cachee" cellpadding="0" cellspacing="0" width="100%">
+  <tbody><tr>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/beg.gif" alt=""></td>
+      <td class="bgmarron"><a href="http://blog.developpez.com/?blog=18" class="ntdrub">Club</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bd_003.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bg_002.gif" alt=""></td>
+      <td class="bgmarron"><a href="http://emploi.developpez.com/" class="ntdrub">Emploi</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bd_003.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bg_002.gif" alt=""></td>
+      <td class="bgmarron"><a href="http://blog.developpez.com/" class="ntdrub">Blogs</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bd_003.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bg_002.gif" alt=""></td>
+      <td class="bgmarron"><a href="http://www.developpez.tv/" class="ntdrub">&nbsp;&nbsp;TV&nbsp;&nbsp;</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bd_003.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bg.gif" alt=""></td>
+      <td class="bgjaune"><a href="http://web.developpez.com/" class="ntdrub">Dév.&nbsp;Web</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bd.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bg.gif" alt=""></td>
+      <td class="bgjaune"><a href="http://php.developpez.com/" class="ntdrub">PHP</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bd.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bg.gif" alt=""></td>
+      <td class="bgjaune"><a href="http://xml.developpez.com/" class="ntdrub">XML</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bd.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bg.gif" alt=""></td>
+      <td class="bgjaune"><a href="http://python.developpez.com/" class="ntdrub">Python</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bd.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bg.gif" alt=""></td>
+      <td class="bgjaune"><a href="http://general.developpez.com/cours/" class="ntdrub">Autres</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bd.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bg_003.gif" alt=""></td>
+      <td class="bgvert"><a href="http://jeux.developpez.com/" class="ntdrub">2D-3D-Jeux</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bd_002.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bg_003.gif" alt=""></td>
+      <td class="bgvert"><a href="http://securite.developpez.com/" class="ntdrub">Sécurité</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bd_002.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bg_003.gif" alt=""></td>
+      <td class="bgvert"><a href="http://windows.developpez.com/" class="ntdrub">Windows</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bd_002.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bg_003.gif" alt=""></td>
+      <td class="bgvert"><a href="http://linux.developpez.com/" class="ntdrub">Linux</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bd_002.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bg_003.gif" alt=""></td>
+      <td class="bgvert"><a href="http://hardware.developpez.com/" class="ntdrub">PC</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bd_002.gif" alt=""></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bg_003.gif" alt=""></td>
+      <td class="bgvert"><a href="http://mac.developpez.com/" class="ntdrub">Mac</a></td>
+      <td class="iongl"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/bed.gif" alt=""></td>
+  </tr>
+   </tbody></table>
+   </td>
+   </tr>
+    <tr>
+      <td class="trbleu">
+      <table class="cachee bleufo" cellpadding="0" cellspacing="0">
+       <tbody><tr>
+       <td><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/btg.gif" alt=""></td>
+       <td class="intbt"><a href="http://uml.developpez.com/" class="narub">ACCUEIL&nbsp;UML</a></td>
+       <td><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/btd.gif" alt=""></td>
+       <td><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/btg.gif" alt=""></td>
+       <td class="intbt"><a href="http://www.developpez.net/forums/forumdisplay.php?f=253" class="narub">FORUM&nbsp;UML</a></td>
+       <td><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/btd.gif" alt=""></td>
+       <td><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/btg.gif" alt=""></td>
+       <td class="intbt"><a href="http://uml.developpez.com/faq/" class="narub">F.A.Q&nbsp;UML</a></td>
+       <td><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/btd.gif" alt=""></td>
+       <td><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/btg.gif" alt=""></td>
+       <td class="intbt"><a href="http://uml.developpez.com/cours/" class="narub">TUTORIELS&nbsp;UML</a></td>
+       <td><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/btd.gif" alt=""></td>
+       <td><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/btg.gif" alt=""></td>
+       <td class="intbt"><a href="http://conception.developpez.com/livres/?page=livresUML" class="narub">LIVRES&nbsp;UML</a></td>
+       <td><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/btd.gif" alt=""></td>
+       <td><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/btg.gif" alt=""></td>
+       <td class="intbt"><a href="http://uml.developpez.com/outils/" class="narub">LES&nbsp;OUTILS&nbsp;UML</a></td>
+       <td><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/btd.gif" alt=""></td>
+       </tr>
+       </tbody></table>
+     </td>
+    </tr>
+    <tr valign="top">
+    <td class="fondart" valign="top">
+    <table class="tbnoir" cellspacing="1" width="100%">
+    <tbody><tr><td class="fondart">
+<!--          <link REL="stylesheet" TYPE="text/css" HREF="./article.css">-->
+          <table class="cadrearticle" cellpadding="10" cellspacing="0" width="90%">
+            <tbody><tr>
+              <td>
+        <br><h1>Nouveautés UML 2.0 : Diagrammes de classes et Diagrammes d'architecture</h1><p class="dateArticle">06/11/03</p><p align="center">
+        Par
+        <a class="auteur" href="http://www.developpez.net/forums/profile.php?mode=viewprofile&amp;u=5921">Cian</a> <a class="homepage" href="http://uml.developpez.com/"> (Autres articles)</a><br>&nbsp;</p><p class="synopsis">
+
+	Cet article présente les nouveautés UML2.0 (noté également U2, UML2) en
+
+        ce qui concerne le diagramme de classes et le diagramme d'architecture.
+
+        Le diagramme d'architecture,aussi appelé diagramme structure composite,
+
+        est un tout nouveau diagramme introduit par le standard UML2.0.  <br>
+
+        Cet article groupe les deux diagrammes car certains concepts peuvent
+
+        être utilisés dans les deux diagrammes. Les notions abordées dans cet
+
+        article sur les nouveautés UML2.0 sont principalement les ports,
+
+        les interfaces, les connecteurs, les parts. <br></p><br><a class="summaryIndent0" href="#L0">Avant-Propos</a><br><a class="summaryIndent0" href="#L1">1. Signaux<br></a><a class="summaryIndent1" href="#L1.1">1.1. Déclaration</a><br><a class="summaryIndent1" href="#L1.2">1.2. Utilisation</a><br><a class="summaryIndent0" href="#L2">2. Port<br></a><a class="summaryIndent1" href="#L2.1">2.1. Déclaration</a><br><a class="summaryIndent1" href="#L2.2">2.2. Utilisation<br></a><a class="summaryIndent2" href="#L2.2.1">2.2.1. Port protocole</a><br><a class="summaryIndent2" href="#L2.2.2">2.2.2. Port comportemental</a><br><a class="summaryIndent0" href="#L3">3. Parts (ou Partie ?)<br></a><a class="summaryIndent1" href="#L3.1">3.1. Déclaration</a><br><a class="summaryIndent1" href="#L3.2">3.2. Utilisation</a><br><a class="summaryIndent0" href="#L4">4. Connecteur<br></a><a class="summaryIndent1" href="#L4.1">4.1. Déclaration</a><br><a class="summaryIndent1" href="#L4.2">4.2. Exemple</a><br><br><br><a class="TitreSection0" name="L0"></a><div class="TitreSection0">Avant-Propos</div><br><br><div class="paragraph">
+
+		Avant de présenter les nouveaux concepts de ces deux diagrammes
+
+                (classe, architecture), je vous propose quelques rappels.<br><b>Diagramme de classes :</b><br>
+
+                Un diagramme de classes donne une vue statique du
+
+                système/logiciel. Il décrit les types et les objets du
+
+                système/logiciel. Typiquement il met en relation des classes
+
+                mais aussi des interfaces, des types de données,
+
+                des types énumérés...<br><b>Une classe :</b><br>
+
+                Une classe représente une entité, un groupe d'objets, qui
+
+                partagent des propriétés (attributs), un comportement
+
+                (méthodes), une structure et des interfaces communes.
+
+                Une classe est instanciée pour créer un objet en particulier.
+
+                Exemple classique : La classe Homme est instanciée en Adam.
+
+                La classe Femme est instanciée en Eve.
+
+        <br></div><br><br><a class="TitreSection0" name="L1"></a><div class="TitreSection0">1. Signaux</div><br><br><div class="paragraph">
+
+                Un <b>signal</b> est un type de message pouvant être échangé entre
+
+                deux objets. Il se distingue du concept d'opération : en effet,
+
+                le signal est <b>asynchrone</b>. Un signal peut transporter des données
+
+                : ces données sont spécifiées au moyen des <b>paramètres</b>
+
+                du signal.<br>
+
+                Le signal dispose donc de deux caractéristiques : son nom,
+
+                ses attributs (ou paramètres).  <br></div><br><br><a class="TitreSection1" name="L1.1"></a><div class="TitreSection1">1.1. Déclaration</div><br><br><div class="paragraph">
+
+			Le signal est déclaré de la même manière qu'une
+
+                        opération, une classe, une interface. Sa déclaration
+
+                        se fait dans un diagramme de classe au moyen
+
+                        d'un <b>symbole Classe stéréotypé "signal"</b>. <br>
+
+			Selon les outils, il pourra également être déclaré
+
+                        textuellement.<br>
+
+			Les signaux peuvent être regroupés (non obligatoire)
+
+                        dans des Interfaces. Dans ce cas, leur nom est préfixé
+
+                        par le nom de l'interface (dans la représentation
+
+                        sous forme de classe). Cette construction permet
+
+                        d'une part d'augmenter la lisibilité des diagrammes
+
+                        et d'autre part de spécifier les interfaces
+
+                        des classes.<br><br><i>Déclaration du signal ordre :</i></div><br><p class="image" align="center"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/signal_sansparam.gif"></p><div class="paragraph"><i>Déclaration du signal estOK qui transporte une donnée booléenne :</i></div><br><p class="image" align="center"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/signal_avecparam.gif"></p><div class="paragraph"><i>Exemple de possibilité de déclaration textuelle :</i></div><br><p class="image" align="center"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/signal_textuel.gif"></p><div class="paragraph"><i>Signaux faisant partie de l'interface IDemander:</i></div><br><p class="image" align="center"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/signal_dsInterface.gif"></p><br><a class="TitreSection1" name="L1.2"></a><div class="TitreSection1">1.2. Utilisation</div><br><br><div class="paragraph">
+
+			Les signaux sont utilisés pour représenter les événements
+
+      asynchrones. L'objet expéditeur n'est alors
+
+			pas bloqué dans son flot d'exécution sur un retour du
+
+      destinataire. Au contraire, l'objet expéditeur
+
+			continue son activité.<br></div><br><p class="image" align="center"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/seq_asynchrone.gif"></p><div class="paragraph">
+
+			Les signaux sont utilisés dans :<br></div><br><p class="liste"></p><ul><li>- les diagrammes de séquences :
+
+                       pour représenter les interactions dynamiques
+
+                                 entre objets,
+
+                        </li><li>- les diagrammes de classes : pour les
+
+                        déclarations et au travers des interfaces et des ports,
+
+                        </li><li>- les diagrammes d'architecture : pour
+
+                        représenter les interconnexions entre les instances de
+
+                        classe,
+
+                        </li><li>- les diagrammes d'états : pour représenter
+
+                        les déclencheurs de transitions.
+
+                        </li></ul><p></p><br><a class="TitreSection0" name="L2"></a><div class="TitreSection0">2. Port</div><br><br><div class="paragraph">
+
+                Un port permet de spécifier les <b>points d'intéractions</b> d'un objet :
+
+                soit entre l'objet et son environnement, soit entre l'objet et
+
+                sa décomposition interne.
+
+                Les ports sont reliés au moyen de connecteurs sur lesquels
+
+                transitent les messages
+
+                permettant de déclencher le comportement des objets.<br>
+
+                Un port indique les <b>interfaces</b> proposées par l'objet (realized)
+
+                ainsi que les interfaces requises (required). De manière
+
+                simplifiée, on peut dire que les interfaces "realized" sont
+
+                des ENTREES (in) alors que les interfaces "required" sont
+
+                des SORTIES.<br>
+
+                Les ports sont typiquement indiqués sur les classes
+
+                actives.<br></div><br><br><a class="TitreSection1" name="L2.1"></a><div class="TitreSection1">2.1. Déclaration</div><br><br><div class="paragraph">
+
+			Un port est déclaré sur une classe, en général,
+
+                        sur une classe active. Il porte un nom.<br>
+
+                        Il existe deux types de ports : les ports dits
+
+                        "protocole" et les ports dits "comportementaux".<br><br>
+
+                        - Un <b>port comportemental</b> (Behaviour port) est
+
+                        directement associé à la machine à étatq
+
+                        de la classe active qui porte ce port. Tous les messages
+
+                         envoyés sur ce port sont consommés
+
+                        par la machine à étatq de la classe.<br></div><br><div class="paragraph"><i> Notation d'un port comportemental :</i></div><br><p class="image" align="left"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/port_comportemental01.gif"></p><div class="paragraph">
+
+                        - Un <b>port protocole</b> (Protocol port) sert à décrire
+
+                        la connectique interne et externe de la classe.<br></div><br><div class="paragraph"><i> Notation d'un port protocole :</i></div><br><p class="image" align="left"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/port_protocol.gif"></p><br><a class="TitreSection1" name="L2.2"></a><div class="TitreSection1">2.2. Utilisation</div><br><br><div class="paragraph">
+
+			Les ports apparaissent essentiellement dans les
+
+                        diagrammes de <b>classes</b> et d'<b>architecture</b>.
+
+			Un port peut être placé sur :    <br>
+
+                        - une classe  <br>
+
+                        - un part   <br>
+
+                        - sur le pourtour (frame) d'un diagramme
+
+                        d'état d'une classe active       <br>
+
+                        - sur le pourtour (frame) d'un diagramme
+
+                        d'architecture       <br></div><br><br><a class="TitreSection2" name="L2.2.1"></a><div class="TitreSection2">2.2.1. Port protocole</div><br><br><div class="paragraph">
+
+			Dans le schéma ci-dessous, le <b>port client</b> est
+
+                        typiquement un port protocole. En effet, il traduit
+
+                        le point d'entrée dans le système automateBillet pour
+
+                        les interfaces Client et comment ce point
+
+                        d'entrée se distribue sur les composants de
+
+                        l'automateBillet. Il n'a aucune signification
+
+                        comportementale (d'autant plus que la classe active
+
+                        AutomateBillet ne contient pas de diagramme d'état).<br></div><br><div class="paragraph"><i> Premier niveau d'architecture :
+
+			Notez que les ports n'ont pas forcément besoin d'être reliés par des connecteurs.
+
+			Dès l'instant où deux ports se complètent, "s'emboîtent", l'outil considère
+
+			qu'ils sont connectés.
+
+			</i></div><br><p class="image" align="center"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/port_decomposition01.gif"></p><div class="paragraph"><i> Décomposition de la classe active AutomateBillet : Notez l'utilisation conjointe des notations avec/sans connecteurs. </i></div><br><p class="image" align="center"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/port_decomposition02.gif"></p><br><a class="TitreSection2" name="L2.2.2"></a><div class="TitreSection2">2.2.2. Port comportemental</div><br><br><div class="paragraph">
+
+			Dans le schéma ci-dessous, le <b>port DAB</b> de la classe
+
+                        active Client est un port comportemental.
+
+                        Il traduit le point d'entrée de la classe, mais surtout
+
+                        indique que les interactions font vivre
+
+                        la machine à états qui décrit le comportement typique
+
+                        d'un client de distributeur automatique.
+
+                        La classe Client contient la description d'une machine
+
+                        à états.<br></div><br><div class="paragraph"><i> Utilisation d'un port comportemental : </i></div><br><p class="image" align="center"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/port_comportemental02.gif"></p><div class="paragraph"><i> Hierarchie du modèle : machine à états</i></div><br><p class="image" align="center"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/port_comportemental03.gif"></p><br><a class="TitreSection0" name="L3"></a><div class="TitreSection0">3. Parts (ou Partie ?)</div><br><br><div class="paragraph">
+
+                Un Part (appelons-le ainsi en attendant une traduction adéquate)
+
+                désigne une ou plusieurs instances qui
+
+                compose(nt) une classe.<br></div><br><br><a class="TitreSection1" name="L3.1"></a><div class="TitreSection1">3.1. Déclaration</div><br><br><div class="paragraph">
+
+			Un part est une instanciation d'une classe. Le terme de
+
+                        "déclaration" ne s'applique donc pas vraiment à
+
+			un part.<br>
+
+			Un part est représenté dans un diagramme d'<b>architecture</b>
+
+                        (nouveau diagramme proposé par UML2.0). Ce diagramme est également
+
+												appelé diagramme structure composite.<br>
+
+			Un part représente une ou plusieurs instances d'une
+
+                        classe grâce à des contraintes de multiplicité.
+
+                        Les multiplicités sont importantes à préciser d'abord
+
+                        dans un but descriptif mais également pour avoir
+
+                        une simulation réaliste lorsque l'outil propose la
+
+                        fonctionnalité de simulation du modèle.
+
+                        Un part est considéré comme un attribut de la classe
+
+                        active qui le contient.<br>
+
+			Ci-dessous l'exemple d'un part sans multiplicité.
+
+                        Dans ce cas, l'objet est construit dès que le
+
+			part est construit.
+
+			</div><br><p class="image" align="center"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/part01.gif"></p><div class="paragraph">
+
+			Ci-dessous l'exemple d'un part avec multiplicité.
+
+                        La multiplicité s'exprime ainsi
+
+                        [ cardinalité_minimale..cardinalité_maximale ]
+
+                         / cardinalité_initiale.
+
+                        La cardinalité initiale représente le nombre d'instances
+
+                         créées automatiquement lors de la création de la classe
+
+                         contenant le part.
+
+                        </div><br><div class="paragraph"><i> Exemple de Part - DAB est une instance de  la classe
+
+												active AutomateBillet :</i></div><br><p class="image" align="center"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/part02.gif"></p><div class="paragraph"><i> Ci-dessous l'exemple d'une classe active contenant des parts :</i></div><br><p class="image" align="center"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/part03.gif"></p><br><a class="TitreSection1" name="L3.2"></a><div class="TitreSection1">3.2. Utilisation</div><br><br><div class="paragraph">
+
+			Les parts sont représentés dans les diagrammes
+
+                        d'architecture. Ils décrivent comment est stucturée une
+
+                         classe ainsi que les connexions entre les parts
+
+                         composants. Ils peuvent porter des ports reliés par
+
+                         des connecteurs.
+
+                        </div><br><p class="image" align="center"><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/part04.gif"></p><br><a class="TitreSection0" name="L4"></a><div class="TitreSection0">4. Connecteur</div><br><br><div class="paragraph">
+
+                Les connecteurs sont identifiés comme un nouveau concept.
+
+                Mais cela peut facilement s'apparenter aux associations.
+
+                <br>
+
+                Ils indiquent un lien, une communication entre deux parts
+
+                (au contraire des associations qui relient des
+
+                classes).<br></div><br><br><a class="TitreSection1" name="L4.1"></a><div class="TitreSection1">4.1. Déclaration</div><br><br><div class="paragraph">
+
+                        Les connecteurs relient des parts : ils sont donc
+
+                        rattachés à la
+
+                        notion de diagramme d'architecture. Les connecteurs font
+
+                        transiter les messages, par exemple les signaux.
+
+                        Les connecteurs portent des noms.<br></div><br><br><a class="TitreSection1" name="L4.2"></a><div class="TitreSection1">4.2. Exemple</div><br><br><div class="paragraph">
+
+			Dans le diagramme ci-dessus illustant l'utilisation
+
+                        des parts, on identifie aff2ver et cai2ver
+
+                        comme connecteurs.
+
+                        </div><br><br><table class="noteBasPage"></table><hr>
+      </td>
+        </tr>
+      </tbody></table>
+      <p class="licence">Copyright © 2004 Cian. Aucune reproduction, même partielle, ne peut être faite 
+de ce site et de l'ensemble de son contenu : textes, documents, images, etc 
+sans l'autorisation expresse de l'auteur. 
+Sinon vous encourez selon la loi jusqu'à 3 ans de prison et jusqu'à 300&nbsp;000&nbsp;E 
+de dommages et intérêts. 
+Cette page est déposée à la 
+<a href="http://www.sacd.fr/" onclick="window.open(this.href); return false;">SACD</a>.</p>        
+</td></tr>
+       <tr>
+       <td class="trbleu cachee">
+         Responsable bénévole de la rubrique <b>UML</b> :         <a href="http://www.developpez.net/forums/member.php?u=67935" class="narub" onclick="window.open(this.href); return false;">Miles</a>         - Contacter par EMail :
+          <script type="text/javascript">
+          <!--
+          Ch=new Array(4);Res=new Array(4);
+          Ch[0]='le_club_des_developeur';Ch[1]='ÙÆÈÏàä';
+          Ch[2]='¬×ÄÇÍØÖÈÓÓ';Ch[3]='ÐÊÕÈØäÒÏÉß¡ÂÓÒ';
+          for(y=1;y<4;y++){Res[y]="";for(x=0;x<Ch[y].length;x++)
+          Res[y]+=String.fromCharCode(Ch[y].charCodeAt(x)-Ch[0].charCodeAt(x));}
+          document.write('<a href="'+Res[1]+':uml'+Res[2]+'-'+Res[3]+'" class="narub">uml'+Res[2]+'-'+Res[3]+'</a>');
+          //-->
+          </script><a href="mailto:uml@redaction-developpez.com" class="narub">uml@redaction-developpez.com</a></td></tr>
+
+     </tbody></table>
+    </td>
+   </tr>
+   </tbody></table>
+   </td>
+  </tr>
+  <tr>
+    <td>
+      <table class="cachee" cellpadding="4" width="100%">
+      <tbody><tr>
+        <td class="titrepied" align="center">
+          Vos questions techniques : <b><a href="http://www.developpez.net/forums/forumdisplay.php?f=253" onclick="window.open(this.href); return false;">forum d'entraide UML</a></b> - Publiez vos articles, tutoriels et cours<br>
+          et rejoignez-nous dans l'équipe de rédaction du club d'entraide des développeurs francophones <br> <a href="http://club.developpez.com/contacts/">Nous contacter</a>
+          - Copyright © 2000-2008 www.developpez.com -           <a href="http://www.developpez.com/legal/">Legal informations</a>.        </td>
+    <td align="center">
+      <script type="text/javascript">
+      <!--
+      xtn2 = "17";
+      //-->
+      </script>
+<br>
+<script type="text/javascript"> 
+<!-- 
+xtnv = document;
+xtsd = "http://logc15"; 
+xtsite = "203548"; 
+xtpage = "";
+xtdmc = "";
+xtprm = "";
+//--> 
+</script> 
+<script type="text/javascript" src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/xtexpert.js"></script><img src="UML-Diagrammes%20de%20classes%20et%20Diagrammes%20d%27architecture_fichiers/hit.gif" height="1" width="1"> 
+<noscript> 
+<img width="1" alt="" height="1" src="http://logc15.xiti.com/hit.xiti?s=203548&p=&" > 
+</noscript>
+                     
+        </td>       
+      </tr>
+      </tbody></table>
+    </td>
+  </tr>
+  </tbody></table>
+</body></html>

@@ -1,0 +1,7 @@
+npx create-react-app mon-app
+cd mon-app
+npm start
+
+
+npx sur la première ligne n’est pas une faute de frappe — 
+c’est un exécuteur de paquets qui est inclus dans npm 5.2+

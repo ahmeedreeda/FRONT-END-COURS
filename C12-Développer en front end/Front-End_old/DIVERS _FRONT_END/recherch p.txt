@@ -1,0 +1,7 @@
+<div class="product">
+  <img src="example-product-image.jpg" alt="Product Image">
+  <h2>Product Name</h2>
+  <p>Description of the product.</p>
+  <span class="price">$9.99</span>
+  <button class="add-to-cart">Add to Cart</button>
+</div>
